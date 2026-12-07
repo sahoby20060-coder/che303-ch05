@@ -4,11 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="application-name" content="CHE 303 Ch 05">
+<meta name="format-detection" content="telephone=no">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="CHE 303 Ch 05">
 <meta name="theme-color" content="#0f292f">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230f292f'/%3E%3Cstop offset='100%25' stop-color='%23115e59'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='128' height='128' rx='28' fill='url(%23g)'/%3E%3Crect x='10' y='10' width='108' height='108' rx='20' fill='none' stroke='%23f59e0b' stroke-width='5'/%3E%3Ctext x='64' y='60' font-family='system-ui,sans-serif' font-size='32' font-weight='900' fill='%23fbbf24' text-anchor='middle'%3EKFU%3C/text%3E%3Ctext x='64' y='92' font-family='system-ui,sans-serif' font-size='21' font-weight='700' fill='%23f0fdfa' text-anchor='middle'%3ECh 05%3C/text%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230f292f'/%3E%3Cstop offset='100%25' stop-color='%23115e59'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='128' height='128' rx='28' fill='url(%23g)'/%3E%3Crect x='10' y='10' width='108' height='108' rx='20' fill='none' stroke='%23f59e0b' stroke-width='5'/%3E%3Ctext x='64' y='60' font-family='system-ui,sans-serif' font-size='32' font-weight='900' fill='%23fbbf24' text-anchor='middle'%3EKFU%3C/text%3E%3Ctext x='64' y='92' font-family='system-ui,sans-serif' font-size='21' font-weight='700' fill='%23f0fdfa' text-anchor='middle'%3ECh 05%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
 <title>CHE 303: Separation Processes I — Ch 05: Fluidization</title>
 <style>
   :root {
@@ -219,7 +222,7 @@
   ul.clean li { margin-bottom: 8px; }
   ul.clean li::marker { color: var(--accent); }
 
-  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 22px; }
   .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 14px; }
   .grid-2 > *, .grid-4 > * { min-width: 0; }
 
@@ -253,14 +256,18 @@
   .eq-box.eq-amber { border-left-color: var(--accent); background: var(--accent-soft); }
   .eq-box.eq-indigo { border-left-color: var(--indigo); background: var(--indigo-soft); }
 
-  .math { font-family: "Cambria Math", "STIX Two Math", "Times New Roman", Georgia, serif; font-size: 1.12rem; line-height: 1.9; display: inline-block; text-align: center; }
+  .math { white-space: nowrap; font-family: "Cambria Math", "STIX Two Math", "Times New Roman", Georgia, serif; font-size: 1.12rem; line-height: 1.9; display: inline-block; text-align: center; }
   .rm { font-style: normal; }
   .op { margin: 0 .28em; }
   .v { font-style: italic; font-family: "Cambria Math", "Times New Roman", Georgia, serif; }
   .ov { text-decoration: overline; }
   .frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 3px; line-height: 1.15; }
   .frac .num { border-bottom: 1.5px solid currentColor; padding: 0 5px 2px; }
-  .frac .den { padding: 2px 5px 0; }
+  .frac .den { padding: 6px 5px 0; }
+  .frac.sm { font-size: .8em; margin: 0 1px; line-height: 1.05; }
+  .frac.sm .num { padding: 0 2px 1px; border-bottom-width: 1px; }
+  .frac.sm .den { padding: 1px 2px 0; }
+  .eq-box { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .sqrt { display: inline-flex; align-items: center; }
   .sqrt .rad { font-size: 1.3em; margin-right: 1px; line-height: 1; }
   .sqrt .body { border-top: 1.5px solid currentColor; padding: 2px 4px 0; }
@@ -414,6 +421,10 @@
     header { padding: 14px 16px; }
     nav { top: 108px; }
     .card { padding: 18px; }
+    .math { font-size: 1rem; }
+    table { font-size: 0.8rem; }
+    th, td { padding: 8px 5px; }
+    canvas { max-width: 100%; height: auto; }
   }
   @media print {
     .header-actions, nav, .modal-backdrop, .btn, .qbar { display: none !important; }
@@ -477,7 +488,7 @@
 
     <div class="card">
       <div class="sec-head">
-        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Interactive 3D Fluidized Bed Simulator (Velocity, Bed Height <span class="v">l</span> / <span class="v">h</span><sub>bed</sub> &amp; Static Head <span class="v">h</span>)</h2></div>
+        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Interactive 3D Fluidized Bed Simulator (Velocity, Bed Heights <span class="v">l</span>, <span class="v">h</span><sub>bed</sub> &amp; Static Head <span class="v">h</span>)</h2></div>
         <span class="sec-pill">Live Physics</span>
       </div>
 
@@ -494,13 +505,13 @@
             <div class="grid-2" style="gap:14px; margin-bottom:12px;">
               <div class="ctrl" style="margin-bottom:0;">
                 <label>
-                  <span>Superficial Velocity (<span class="v">V</span><sub>o</sub> / <span class="v">V</span><sub>oMF</sub>)</span>
+                  <span>Velocity Ratio <span class="tex math" style="font-size:1rem;">\frac{\bar{V}_{o}}{\bar{V}_{oMF}}</span></span>
                   <span id="sim-badge" class="badge b-teal">0.30 &times; <span class="v">V</span><sub>oMF</sub></span>
                 </label>
                 <input type="range" id="sim-vo" min="0" max="2.50" step="0.05" value="0.30" oninput="onVoSlide()">
               </div>
               <div class="ctrl" style="margin-bottom:0;">
-                <label><span>Particle / Fluid System</span><span class="badge b-indigo">Preset</span></label>
+                <label><span>Particle and Fluid System</span><span class="badge b-indigo">Preset</span></label>
                 <select id="sim-preset" onchange="updateBedSim()">
                   <option value="ex1">Air @ 2 atm + Catalyst (&rho;p=1000, &rho;=2.374)</option>
                   <option value="ex2">Water @ 20&deg;C + Glass (&rho;p=1240, &rho;=1000)</option>
@@ -560,8 +571,8 @@
       <h3>General Sequence (Increasing Velocity):</h3>
       <div class="grid-4" style="margin-bottom:16px;">
         <div class="stat-card"><div class="lbl">(A) Fixed bed</div><div style="font-size:0.86rem; margin-top:3px;">Gas or liquid (low velocity), height <span class="v">l</span></div></div>
-        <div class="stat-card"><div class="lbl">(B) Incipient / Minimum</div><div style="font-size:0.86rem; margin-top:3px;">Gas or liquid, height <span class="v">l</span><sub>mf</sub></div></div>
-        <div class="stat-card"><div class="lbl">(C) Aggregative / Bubbling</div><div style="font-size:0.86rem; margin-top:3px;">Gas, height <span class="v">h</span><sub>bed</sub></div></div>
+        <div class="stat-card"><div class="lbl">(B) Incipient (Minimum)</div><div style="font-size:0.86rem; margin-top:3px;">Gas or liquid, height <span class="v">l</span><sub>mf</sub></div></div>
+        <div class="stat-card"><div class="lbl">(C) Aggregative (Bubbling)</div><div style="font-size:0.86rem; margin-top:3px;">Gas, height <span class="v">h</span><sub>bed</sub></div></div>
         <div class="stat-card"><div class="lbl">(D) Slugging &amp; (E) Lean phase</div><div style="font-size:0.86rem; margin-top:3px;">Slugging (Gas) &rarr; Lean phase fluidisation with pneumatic transport (high velocity)</div></div>
       </div>
       <h3>Gas-Solid Fluidization Progression (Increasing Gas Velocity):</h3>
@@ -744,14 +755,15 @@
         <div>
           <h3>Key Points on Operating Curve:</h3>
           <ul class="clean" style="font-size:0.92rem;">
-            <li><strong>A:</strong> &Delta;<span class="v">P</span> counter-balances the force of gravity (slight overshoot hump on startup due to inter-particle friction).</li>
+            <li><strong>A:</strong> &Delta;<span class="v">P</span> counter-balances the force of gravity.</li>
             <li><strong>B:</strong> The particles become separated enough to move (<span class="v ov">V</span><sub>0M</sub> &equiv; <span class="v ov">V</span><sub>oMF</sub>).</li>
             <li><strong>B &rarr; C:</strong> Bed height <span class="v">L</span> expands steadily while &Delta;<span class="v">p</span> stays constant (Weight of bed per unit area).</li>
           </ul>
           <h3>Bed Height &amp; Voidage Conservation:</h3>
           <div class="eq-box">
-            <span class="tex math">m_{s}=LA_{c}(1-\varepsilon)\rho_{p}=\mathrm{constant}\quad\rightarrow\quad L_{1}A_{c}(1-\varepsilon_{1})\rho_{p}=L_{2}A_{c}(1-\varepsilon_{2})\rho_{p}</span><br>
-            <span class="tex math">\frac{L_{1}}{L_{2}}=\frac{(1-\varepsilon_{2})}{(1-\varepsilon_{1})}</span>
+            <span class="tex math">m_{s}=LA_{c}(1-\varepsilon)\rho_{p}=\mathrm{constant}</span><br>
+            <span class="tex math">L_{1}A_{c}(1-\varepsilon_{1})\rho_{p}=L_{2}A_{c}(1-\varepsilon_{2})\rho_{p}</span><br>
+            <span class="tex math">\frac{L_{1}}{L_{2}}=\frac{1-\varepsilon_{2}}{1-\varepsilon_{1}}</span>
           </div>
           <h3>Force Balance &amp; Pressure Drop:</h3>
           <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-bottom:6px;">
@@ -799,7 +811,8 @@
             <span class="tex math">\frac{1.75}{\varepsilon_{MF}^{3}\phi_{s}}\lp\frac{D_{p}\bar{V}_{oMF}\rho}{\mu}\rp^{2}+150\frac{(1-\varepsilon_{MF})}{\varepsilon_{MF}^{3}\phi_{s}^{2}}\frac{D_{p}\bar{V}_{oMF}\rho}{\mu}-\frac{D_{p}^{3}\rho(\rho_{p}-\rho)g}{\mu^{2}}=0</span>
           </div>
           <div class="eq-box eq-indigo">
-            <span class="tex math">\frac{1.75}{\varepsilon_{MF}^{3}\phi_{s}}(\mathrm{Re}_{MF})^{2}+150\frac{(1-\varepsilon_{MF})}{\varepsilon_{MF}^{3}\phi_{s}^{2}}\mathrm{Re}_{MF}-\mathrm{Ar}=0\quad|\quad\mathrm{Ar}\equiv\frac{D_{p}^{3}\rho(\rho_{p}-\rho)g}{\mu^{2}}</span>
+            <span class="tex math">\frac{1.75}{\varepsilon_{MF}^{3}\phi_{s}}(\mathrm{Re}_{MF})^{2}+150\frac{(1-\varepsilon_{MF})}{\varepsilon_{MF}^{3}\phi_{s}^{2}}\mathrm{Re}_{MF}-\mathrm{Ar}=0</span><br>
+            <span class="tex math">\mathrm{Ar}=\frac{D_{p}^{3}\rho(\rho_{p}-\rho)g}{\mu^{2}}</span>
           </div>
 
           <h3>Special Cases:</h3>
@@ -816,7 +829,8 @@
 
           <h3>B. Wen &amp; Yu (<span class="v">D</span><sub>p</sub> &gt; 100 &mu;m) &amp; C. Baeyens &amp; Geldart (<span class="v">D</span><sub>p</sub> &lt; 100 &mu;m):</h3>
           <div class="eq-box">
-            <span class="tex math">\phi_{s}\varepsilon_{MF}^{3}\cong\frac{1}{14},\quad\frac{1-\varepsilon_{MF}}{\varepsilon_{MF}^{3}\phi_{s}^{2}}\cong 11\quad\rightarrow\quad\mathrm{Re}_{MF}=33.7\lb(1+3.59\times 10^{-5}\mathrm{Ar})^{0.5}-1\rb</span>
+            <span class="tex math">\phi_{s}\varepsilon_{MF}^{3}\cong\frac{1}{14}\quad\mathrm{and}\quad\frac{1-\varepsilon_{MF}}{\varepsilon_{MF}^{3}\phi_{s}^{2}}\cong 11</span><br>
+            <span class="tex math">\mathrm{Re}_{MF}=33.7\lb(1+3.59\times 10^{-5}\mathrm{Ar})^{0.5}-1\rb</span>
           </div>
           <div class="eq-box">
             <strong>Baeyens &amp; Geldart:</strong>&nbsp;
@@ -825,8 +839,8 @@
 
           <h3>Operating Velocity Window:</h3>
           <div class="eq-box eq-rose"><span class="tex math">\bar{V}_{oMF}&lt;\bar{V}_{o}&lt;u_{t}</span></div>
-          <div class="eq-box"><div style="margin-bottom:6px;"><strong>1. For Re<sub>p</sub> &lt; 1 (small particles):</strong></div><span class="tex math">u_{t}=\frac{g(\rho_{p}-\rho)D_{p}^{2}}{18\mu},\quad\frac{u_{t}}{\bar{V}_{oMF}}=\frac{8.33(1-\varepsilon_{MF})}{\phi_{s}^{2}\varepsilon_{MF}^{3}}</span></div>
-          <div class="eq-box"><div style="margin-bottom:6px;"><strong>2. For Re<sub>p</sub> &gt; 1000 (large particles):</strong></div><span class="tex math">u_{t}=1.75\sqrt{\frac{gD_{p}(\rho_{p}-\rho)}{\rho}},\quad\frac{u_{t}}{\bar{V}_{oMF}}=\frac{2.32}{\varepsilon_{MF}^{\frac{3}{2}}}</span></div>
+          <div class="eq-box"><div style="margin-bottom:6px;"><strong>1. For Re<sub>p</sub> &lt; 1 (small particles):</strong></div><span class="tex math">u_{t}=\frac{g(\rho_{p}-\rho)D_{p}^{2}}{18\mu}</span><br><span class="tex math">\frac{u_{t}}{\bar{V}_{oMF}}=\frac{8.33(1-\varepsilon_{MF})}{\phi_{s}^{2}\varepsilon_{MF}^{3}}</span></div>
+          <div class="eq-box"><div style="margin-bottom:6px;"><strong>2. For Re<sub>p</sub> &gt; 1000 (large particles):</strong></div><span class="tex math">u_{t}=1.75\sqrt{\frac{gD_{p}(\rho_{p}-\rho)}{\rho}}</span><br><span class="tex math">\frac{u_{t}}{\bar{V}_{oMF}}=\frac{2.32}{\varepsilon_{MF}^{3/2}}</span></div>
         </div>
 
         <div class="ctrl-panel" style="margin-bottom:0;">
@@ -851,7 +865,7 @@
             <label><span>Gravity <span class="v">g</span> (m&middot;s<sup>&minus;2</sup>)</span></label>
             <select id="c1-g" onchange="calcVomf()">
               <option value="9.81" selected>9.81 m·s⁻² (Standard SI)</option>
-              <option value="9.80">9.80 m·s⁻² (Lecture Slide Value)</option>
+              <option value="9.80">9.80 m·s⁻² (Lecture value)</option>
             </select>
           </div>
           <div id="c1-out" style="margin-top:12px;"></div>
@@ -898,7 +912,7 @@
           <h3>Interactive Figure 7.11 &mdash; Bed Expansion in Particulate Fluidization:</h3>
           <div class="ctrl">
             <label>
-              <span>Slide <span class="v ov">V</span><sub>0</sub> (0 &ndash; 16 mm&middot;s<sup>&minus;1</sup>)</span>
+              <span>Adjust <span class="v ov">V</span><sub>o</sub> (0 &ndash; 16 mm&middot;s<sup>&minus;1</sup>)</span>
               <span id="fig711-readout" class="badge b-teal">V̄<sub>0</sub> = 8.0 mm&middot;s<sup>&minus;1</sup></span>
             </label>
             <input type="range" id="fig711-vo" min="0" max="16" step="0.2" value="8.0" oninput="updateFig711()">
@@ -919,7 +933,7 @@
             <text x="44" y="124.6" font-size="9" text-anchor="end" fill="currentColor">0.4</text>
             <text x="44" y="105.4" font-size="9" text-anchor="end" fill="currentColor">0.6</text>
             <text x="44" y="86.2" font-size="9" text-anchor="end" fill="currentColor">0.8</text>
-            <text x="14" y="92" font-size="10" text-anchor="middle" fill="var(--indigo)" font-weight="bold" transform="rotate(-90 14,92)">ε³/(1−ε)</text>
+            <g transform="rotate(-90 14,92)" fill="var(--indigo)" font-weight="bold" font-size="10" text-anchor="middle"><text x="14" y="89">ε³</text><line x1="3" y1="92" x2="25" y2="92" stroke="var(--indigo)" stroke-width="1"></line><text x="14" y="102">1 − ε</text></g>
             <!-- Right axis: L (m) 0 to 0.30 -->
             <text x="350" y="163" font-size="9" text-anchor="start" fill="currentColor">0</text>
             <text x="350" y="134.2" font-size="9" text-anchor="start" fill="currentColor">0.06</text>
@@ -933,8 +947,8 @@
             <polyline points="50,90.4 77.8,90.4 311.3,32.8" fill="none" stroke="var(--primary)" stroke-width="2.6"></polyline>
             <!-- Theory line: ε³/(1-ε) = 0 at V0=0 to 0.825 (y=80.8) at V0=16 (x=311.3) -->
             <line x1="50" y1="160" x2="311.3" y2="80.8" stroke="var(--indigo)" stroke-width="2.3" stroke-dasharray="6,4"></line>
-            <text x="242" y="48" font-size="10" fill="var(--primary)" font-weight="bold" font-style="italic">L (m)</text>
-            <text x="232" y="97" font-size="9.5" fill="var(--indigo)" font-weight="bold">Theory: ε³/(1−ε)</text>
+            <text x="238" y="34" font-size="10" fill="var(--primary)" font-weight="bold" font-style="italic">L (m)</text>
+            <text x="252" y="126" font-size="9.5" fill="var(--indigo)" font-weight="bold">Theory</text>
             <line id="fig711-line" x1="180.7" y1="16" x2="180.7" y2="160" stroke="var(--accent-bright)" stroke-width="1.8"></line>
             <circle id="fig711-dotL" cx="180.7" cy="65" r="5" fill="var(--primary)" stroke="#fff" stroke-width="1.5"></circle>
             <circle id="fig711-dotE" cx="180.7" cy="120" r="5" fill="var(--indigo)" stroke="#fff" stroke-width="1.5"></circle>
@@ -942,13 +956,13 @@
 
           <h3>Expanded Bed Height &amp; Lewis Correlation:</h3>
           <div class="eq-box eq-amber">
-            <span class="tex math">L=L_{MF}\frac{(1-\varepsilon_{MF})}{(1-\varepsilon)}\quad|\quad\frac{\bar{V}_{o}}{\bar{V}_{oMF}}=\lp\frac{\varepsilon}{\varepsilon_{MF}}\rp^{m}</span>
+            <span class="tex math">L=L_{MF}\frac{1-\varepsilon_{MF}}{1-\varepsilon}</span><br><span class="tex math">\frac{\bar{V}_{o}}{\bar{V}_{oMF}}=\lp\frac{\varepsilon}{\varepsilon_{MF}}\rp^{m}</span>
           </div>
 
           <h3>Interactive Figure 7.15 (<span class="v">m</span> vs. Re<sub>MF</sub>):</h3>
           <div class="ctrl">
             <label>
-              <span>Slide Re<sub>MF</sub> (Log Scale 0.1 &ndash; 1000)</span>
+              <span>Adjust Re<sub>MF</sub> (Log Scale 0.1 &ndash; 1000)</span>
               <span id="fig715-readout" class="badge b-teal">Re<sub>MF</sub> = 2.65 &rarr; <span class="v">m</span> &approx; 3.90</span>
             </label>
             <input type="range" id="fig715-log" min="-1" max="3" step="0.001" value="0.423" oninput="updateFig715()">
@@ -1043,7 +1057,7 @@
         </div>
         <div class="step-box"><div class="st-title">Step 1 &mdash; Solids volume &amp; bed length</div><span class="tex math">V_{s}=\frac{m_{s}}{\rho_{p}}=0.3~\mathrm{m^{3}}\ \rightarrow\ V_{s}=L_{MF}A_{c}(1-\varepsilon_{MF})\ \rightarrow\ L_{MF}=1.724~\mathrm{m}</span></div>
         <div class="step-box"><div class="st-title">Step 2 &mdash; Pressure drop</div><span class="tex math">\frac{\Delta P}{L_{MF}}=(1-\varepsilon_{MF})(\rho_{p}-\rho)g\ \rightarrow\ \Delta P=0.0978\times 10^{5}~\mathrm{Pa}</span></div>
-        <div class="note" style="font-size:0.8rem;">Using <span class="v">g</span> = 9.80 m&middot;s<sup>&minus;2</sup> gives &Delta;P = 0.0978 &times; 10<sup>5</sup> Pa (matching lecture slides); with <span class="v">g</span> = 9.81 m&middot;s<sup>&minus;2</sup>, &Delta;P = 0.0979 &times; 10<sup>5</sup> Pa.</div>
+        <div class="note" style="font-size:0.8rem;">Using <span class="v">g</span> = 9.80 m&middot;s<sup>&minus;2</sup> gives &Delta;P = 0.0978 &times; 10<sup>5</sup> Pa (lecture value); with <span class="v">g</span> = 9.81 m&middot;s<sup>&minus;2</sup>, &Delta;P = 0.0979 &times; 10<sup>5</sup> Pa.</div>
         <div class="step-box step-indigo"><div class="st-title">Step 3a &mdash; Using Ergun equation</div><span class="tex math">\bar{V}_{oMF}=0.00503~\mathrm{m\cdot s^{-1}}</span></div>
         <div class="step-box step-amber"><div class="st-title">Step 3b &mdash; Using Wen and Yu correlation</div><span class="tex math">\bar{V}_{oMF}=0.0046~\mathrm{m\cdot s^{-1}}</span></div>
       </div>
@@ -1061,7 +1075,7 @@
           <canvas id="ex2Canvas" width="460" height="245"></canvas>
         </div>
         <div class="step-box"><div class="st-title">Part 1 &mdash; Ergun equation &amp; Re<sub>MF</sub></div><span class="tex math">\bar{V}_{oMF}=0.194~\mathrm{cm\cdot s^{-1}}\ \rightarrow\ \mathrm{Re}_{MF}=\frac{D_{p}\bar{V}_{oMF}\rho}{\mu}=2.65</span></div>
-        <div class="note" style="font-size:0.8rem;"><strong>Numerical Note:</strong> Direct CGS substitution (<span class="v">D</span><sub>p</sub> = 0.11 cm, <span class="v ov">V</span><sub>oMF</sub> = 0.194 cm&middot;s<sup>&minus;1</sup>, <span class="v">&rho;</span> = 1 g&middot;cm<sup>&minus;3</sup>, <span class="v">&mu;</span> = 0.01 Poise) yields Re<sub>MF</sub> &approx; 2.13 (shifting <em>m</em> from &approx;3.9 to &approx;4.0 and final <span class="v ov">V</span><sub>o</sub> from 0.54 to &approx;0.55 cm&middot;s<sup>&minus;1</sup>). Lecture slide values are preserved above.</div>
+        <div class="note" style="font-size:0.8rem;"><strong>Numerical Note:</strong> Direct CGS substitution (<span class="v">D</span><sub>p</sub> = 0.11 cm, <span class="v ov">V</span><sub>oMF</sub> = 0.194 cm&middot;s<sup>&minus;1</sup>, <span class="v">&rho;</span> = 1 g&middot;cm<sup>&minus;3</sup>, <span class="v">&mu;</span> = 0.01 Poise) yields Re<sub>MF</sub> &approx; 2.13 (shifting <em>m</em> from &approx;3.9 to &approx;4.0 and final <span class="v ov">V</span><sub>o</sub> from 0.54 to &approx;0.55 cm&middot;s<sup>&minus;1</sup>). The lecture values are preserved above.</div>
         <div class="step-box step-indigo"><div class="st-title">Part 2 &mdash; Voidage at 25% expansion</div><span class="tex math">L=1.25L_{MF}\ \rightarrow\ 1.25=\frac{1-0.4}{1-\varepsilon}\ \rightarrow\ \varepsilon=0.52</span></div>
         <div class="step-box step-amber"><div class="st-title">Part 3 &mdash; Lewis correlation (Fig. 7.15)</div><span class="tex math">m\approx 3.9\ \rightarrow\ \frac{\bar{V}_{o}}{0.194}=\lp\frac{0.52}{0.4}\rp^{3.9}\ \rightarrow\ \bar{V}_{o}=0.54~\mathrm{cm\cdot s^{-1}}</span></div>
       </div>
@@ -1073,7 +1087,7 @@
     <div class="card">
       <div class="sec-head">
         <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Ch 05 Concept Check Quiz</h2></div>
-        <span id="quiz-score" class="sec-pill">Score: 0 / 15</span>
+        <span id="quiz-score" class="sec-pill">Score: 0 of 15</span>
       </div>
       <div id="quiz-container"></div>
       <button class="btn btn-amber" onclick="resetQuiz()">Reset Quiz</button>
@@ -1098,7 +1112,7 @@
 
 <footer>
   King Faisal University &bull; College of Engineering &bull; CHE 303: Separation Processes I &mdash; Ch 05: Fluidization<br>
-  Prepared by: Sahib Abass Al Herz (222425362) &bull; Instructor: Mohammed Younes
+  Prepared by: Sahib Abass Al Herz &bull; Student ID: 222425362 &bull; Instructor: Mohammed Younes
 </footer>
 
 <script>
@@ -1119,6 +1133,7 @@ function M(s,up){
       const m=/^\\([A-Za-z]+)/.exec(s.slice(i));
       if(!m){ o+= s[i+1]==='%' ? '%' : '&nbsp;'; i+=2; continue; }
       const cmd=m[1]; i+=m[0].length;
+      if(s[i]===' ' && SYM[cmd]) i++;
       if(cmd==='frac'){ let [a,j]=mgrp(s,i),b; [b,i]=mgrp(s,j); o+='<span class="frac"><span class="num">'+M(a,up)+'</span><span class="den">'+M(b,up)+'</span></span>'; }
       else if(cmd==='bar'){ let [a,j]=mgrp(s,i); i=j; o+='<span class="v ov">'+a+'</span>'; }
       else if(cmd==='sqrt'){ let [a,j]=mgrp(s,i); i=j; o+='<span class="sqrt"><span class="rad">√</span><span class="body">'+M(a,up)+'</span></span>'; }
@@ -1130,8 +1145,8 @@ function M(s,up){
     else if(c==='_'||c==='^'){
       let [a,j]=mgrp(s,i+1); i=j; let b=null;
       const c2=c==='_'?'^':'_';
-      if(s[i]===c2){ [b,i]=mgrp(s,i+1); const sub=c==='_'?a:b, sup=c==='_'?b:a; o+='<span class="ss"><span>'+M(sup,true)+'</span><span>'+M(sub,true)+'</span></span>'; }
-      else o+= c==='_' ? '<sub>'+M(a,true)+'</sub>' : '<sup>'+M(a,true)+'</sup>';
+      if(s[i]===c2){ [b,i]=mgrp(s,i+1); const sub=c==='_'?a:b, sup=c==='_'?b:a; const supH=/^\d+\/\d+$/.test(sup)?'<span class="frac sm"><span class="num">'+sup.split('/')[0]+'</span><span class="den">'+sup.split('/')[1]+'</span></span>':M(sup,true); o+='<span class="ss"><span>'+supH+'</span><span>'+M(sub,true)+'</span></span>'; }
+      else o+= c==='_' ? '<sub>'+M(a,true)+'</sub>' : '<sup>'+(/^[A-Za-z]$/.test(a)?M(a,false):/^\d+\/\d+$/.test(a)?'<span class="frac sm"><span class="num">'+a.split('/')[0]+'</span><span class="den">'+a.split('/')[1]+'</span></span>':M(a,true))+'</sup>';
     }
     else if(/[A-Za-z]/.test(c)){ o+= up ? c : '<span class="v">'+c+'</span>'; i++; }
     else if(c==='~'){ o+='&nbsp;'; i++; }
@@ -1295,10 +1310,10 @@ function updateBedSim() {
     titleEl.innerHTML = FX('(A) Fixed Bed (V_o < V_oMF)');
     descEl.innerHTML = FX('Fluid percolates through void spaces without moving particles; bed height stays fixed at l = ' + G.l.toFixed(2) + ' m.');
   } else if (activeReg === 'B') {
-    titleEl.innerHTML = FX('(B) Incipient / Minimum Fluidization (V_o = V_oMF)');
+    titleEl.innerHTML = FX('(B) Incipient (Minimum) Fluidization (V_o = V_oMF)');
     descEl.innerHTML = FX('Bed just begins to fluidize at height l_mf = ' + G.lmf.toFixed(2) + ' m. Upward drag force balances effective solid weight.');
   } else if (activeReg === 'C') {
-    titleEl.innerHTML = FX('(C) Aggregative / Bubbling Fluidization (V_oMF < V_o < u_t)');
+    titleEl.innerHTML = FX('(C) Aggregative (Bubbling) Fluidization (V_oMF < V_o < u_t)');
     descEl.innerHTML = FX('Expanded bed height h_bed = ' + G.h.toFixed(2) + ' m with rising gas bubbles; rapid solids mixing and high heat/mass transfer.');
   } else if (activeReg === 'D') {
     titleEl.innerHTML = FX('(D) Slugging (Narrow Beds)');
@@ -1317,7 +1332,7 @@ function updateBedSim() {
       <div class="tele-item"><div class="t-lbl">${FX(hLbl)}</div><div class="t-val" style="color:var(--primary);">${activeH.toFixed(2)} m</div></div>
       <div class="tele-item"><div class="t-lbl">Voidage &epsilon;</div><div class="t-val">${eps.toFixed(3)}</div></div>
       <div class="tele-item"><div class="t-lbl">${fluid ? '&Delta;P (Constant)' : '&Delta;P (Fixed Bed)'}</div><div class="t-val">${fluid ? (dPmf/1000).toFixed(2) + ' kPa' : '&lt; ' + (dPmf/1000).toFixed(2) + ' kPa'}</div></div>
-      <div class="tele-item"><div class="t-lbl">&Delta;P / L</div><div class="t-val">${fluid ? dPperL.toFixed(0) + ' Pa&middot;m<sup>&minus;1</sup>' : 'Rises w/ V₀'}</div></div>
+      <div class="tele-item"><div class="t-lbl">${Q(R`$\frac{\Delta P}{L}$`)}</div><div class="t-val">${fluid ? dPperL.toFixed(0) + ' Pa&middot;m<sup>&minus;1</sup>' : 'Rises with V̄ₒ'}</div></div>
       <div class="tele-item"><div class="t-lbl">Bulk &rho;<sub>bulk</sub></div><div class="t-val">${rhoBulk.toFixed(0)} kg&middot;m<sup>&minus;3</sup></div></div>
       <div class="tele-item"><div class="t-lbl">Static Head &rho;gh</div><div class="t-val" style="color:var(--accent);">${(staticHead/1000).toFixed(2)} kPa</div></div>
     `;
@@ -1585,7 +1600,7 @@ function updateOpCurve() {
     yL = yL_fixed - t * (yL_fixed - yL_B);
     yP = yP_hump + t * (yP_plat - yP_hump);
     label = 'Transition A → B';
-    note = 'Point A: ΔP counter-balances gravity (slight friction hump). Advancing toward Point B where particles separate enough to move.';
+    note = 'Point A: ΔP counter-balances gravity. Advancing toward Point B where particles separate enough to move.';
   } else {
     const t = (x - 166) / (344 - 166);
     yL = yL_B - t * (yL_B - yL_C);
@@ -1679,7 +1694,7 @@ function updateFig711() {
   document.getElementById('fig711-line').setAttribute('x1', px); document.getElementById('fig711-line').setAttribute('x2', px);
   document.getElementById('fig711-dotL').setAttribute('cx', px); document.getElementById('fig711-dotL').setAttribute('cy', pyL);
   document.getElementById('fig711-dotE').setAttribute('cx', px); document.getElementById('fig711-dotE').setAttribute('cy', pyE);
-  document.getElementById('fig711-readout').innerHTML = `V̄<sub>0</sub> = ${vo.toFixed(1)} mm&middot;s<sup>&minus;1</sup> &rarr; <em>L</em> = ${L.toFixed(3)} m | &epsilon;<sup>3</sup>/(1&minus;&epsilon;) = ${epsTerm.toFixed(2)}`;
+  document.getElementById('fig711-readout').innerHTML = `V̄<sub>o</sub> = ${vo.toFixed(1)} mm&middot;s<sup>&minus;1</sup> &rarr; <em>L</em> = ${L.toFixed(3)} m &nbsp;|&nbsp; ${Q(R`$\frac{\varepsilon^{3}}{1-\varepsilon}$`)} = ${epsTerm.toFixed(2)}`;
 }
 
 function drawFig715Curve() {
@@ -1797,15 +1812,15 @@ function gradeQuiz(qi,ok,card,btn){
   const fb=card.querySelector('.quiz-fb'); fb.style.display='block';
   if(ok){ qScore++; fb.style.color='#16a34a'; } else { if(btn) btn.classList.add('wrong'); fb.style.color='#dc2626'; }
   fb.innerHTML=(ok?'Correct: ':'Incorrect: ')+Q(it.e)+(it.type==='num'&&!ok?' Expected ≈ '+it.a+' '+it.u:'');
-  document.getElementById('quiz-score').textContent='Score: '+qScore+' / '+quizData.length;
+  document.getElementById('quiz-score').textContent='Score: '+qScore+' of '+quizData.length;
   document.getElementById('quiz-bar').style.width=(qDone.size/quizData.length*100)+'%';
   if(qDone.size===quizData.length){
     const p=Math.round(qScore/quizData.length*100), f=document.getElementById('quiz-final');
     f.style.display='block';
-    f.innerHTML='<strong>Final Score: '+qScore+' / '+quizData.length+' ('+p+'%)</strong>';
+    f.innerHTML='<strong>Final Score: '+qScore+' of '+quizData.length+' ('+p+'%)</strong>';
   }
 }
-function resetQuiz(){ qScore=0; qDone.clear(); document.getElementById('quiz-score').textContent='Score: 0 / '+quizData.length; renderQuiz(); }
+function resetQuiz(){ qScore=0; qDone.clear(); document.getElementById('quiz-score').textContent='Score: 0 of '+quizData.length; renderQuiz(); }
 
 if (window.CanvasRenderingContext2D && !CanvasRenderingContext2D.prototype.roundRect) {
   CanvasRenderingContext2D.prototype.roundRect = function(x, y, w, h, r) {
@@ -2121,7 +2136,7 @@ function renderEx1(ts) {
   drawArrow2D(c, 74, botY - bedH, 74, botY, roseCol, 1.6, 6);
   c.fillStyle = roseCol; c.font = 'bold 11px system-ui'; c.textAlign = 'right';
   drawSubText(c, 'L', 'MF', '', 66, botY - bedH / 2 - 4, roseCol, 'right');
-  c.fillText('1.724 m', 66, botY - bedH / 2 + 11);
+  c.textAlign = 'right'; c.fillText('1.724 m', 66, botY - bedH / 2 + 12); c.textAlign = 'left';
 
   // U-Tube Manometer on right
   const mx1 = 236, mx2 = 270, mBot = 192;
