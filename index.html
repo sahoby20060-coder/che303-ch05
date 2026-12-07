@@ -853,7 +853,7 @@
           </div>
           <div class="grid-2" style="gap:10px;">
             <div class="ctrl"><label><span><span class="v">D</span><sub>p</sub> (mm)</span></label><input type="number" id="c1-dp" value="0.12" step="0.01" oninput="calcVomf()"></div>
-            <div class="ctrl"><label><span><span class="v">&phi;</span><sub>s</sub> (Sphericity)</span></label><input type="number" id="c1-phi" value="0.88" step="0.01" oninput="calcVomf()"></div>
+            <div class="ctrl"><label><span><span class="v">&#981;</span><sub>s</sub> (Sphericity)</span></label><input type="number" id="c1-phi" value="0.88" step="0.01" oninput="calcVomf()"></div>
             <div class="ctrl"><label><span><span class="v">&rho;</span><sub>p</sub> (kg&middot;m<sup>&minus;3</sup>)</span></label><input type="number" id="c1-rhop" value="1000" step="10" oninput="calcVomf()"></div>
             <div class="ctrl"><label><span><span class="v">&epsilon;</span><sub>MF</sub></span></label><input type="number" id="c1-emf" value="0.42" step="0.01" oninput="calcVomf()"></div>
             <div class="ctrl"><label><span>Fluid <span class="v">&rho;</span> (kg&middot;m<sup>&minus;3</sup>)</span></label><input type="number" id="c1-rho" value="2.374" step="0.05" oninput="calcVomf()"></div>
@@ -1049,7 +1049,7 @@
           <span class="sec-pill">Example 1</span>
         </div>
         <p style="font-size:0.9rem;">
-          <strong>Given:</strong> Solid particles: <span class="v">D</span><sub>p</sub> = 0.12 mm, <span class="v">&phi;</span><sub>s</sub> = 0.88, <span class="v">&rho;</span><sub>p</sub> = 1000 kg&middot;m<sup>&minus;3</sup>, <span class="v">m</span><sub>s</sub> = 300 kg, <span class="v">A</span><sub>c</sub> = 0.3 m<sup>2</sup>, <span class="v">&epsilon;</span><sub>MF</sub> = 0.42.<br>
+          <strong>Given:</strong> Solid particles: <span class="v">D</span><sub>p</sub> = 0.12 mm, <span class="v">&#981;</span><sub>s</sub> = 0.88, <span class="v">&rho;</span><sub>p</sub> = 1000 kg&middot;m<sup>&minus;3</sup>, <span class="v">m</span><sub>s</sub> = 300 kg, <span class="v">A</span><sub>c</sub> = 0.3 m<sup>2</sup>, <span class="v">&epsilon;</span><sub>MF</sub> = 0.42.<br>
           <span class="hi-rose">For air @ 2 atm, 25 &deg;C: <span class="v">&rho;</span> = 2.374 kg&middot;m<sup>&minus;3</sup>, <span class="v">&mu;</span> = 1.845 &times; 10<sup>&minus;5</sup> Pa&middot;s</span>
         </p>
         <div style="margin:10px 0 12px;">
@@ -1068,7 +1068,7 @@
           <span class="sec-pill">Example 2</span>
         </div>
         <p style="font-size:0.9rem;">
-          <strong>Given:</strong> Fluidized bed of glass spheres: <span class="v">D</span><sub>p</sub> = 1.1 mm, <span class="v">&phi;</span><sub>s</sub> = 1, <span class="v">&rho;</span><sub>p</sub> = 1.24 g&middot;cm<sup>&minus;3</sup>, <span class="v">&epsilon;</span><sub>MF</sub> = 0.40.<br>
+          <strong>Given:</strong> Fluidized bed of glass spheres: <span class="v">D</span><sub>p</sub> = 1.1 mm, <span class="v">&#981;</span><sub>s</sub> = 1, <span class="v">&rho;</span><sub>p</sub> = 1.24 g&middot;cm<sup>&minus;3</sup>, <span class="v">&epsilon;</span><sub>MF</sub> = 0.40.<br>
           <span class="hi-rose">For water @ 20 &deg;C: <span class="v">&rho;</span> = 1 g&middot;cm<sup>&minus;3</sup>, <span class="v">&mu;</span> = 0.01 Poise</span>
         </p>
         <div style="margin:10px 0 12px;">
@@ -1117,7 +1117,7 @@
 
 <script>
 const PRISTINE = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
-const SYM={phi:'φ',rho:'ρ',mu:'μ',varepsilon:'ε',Delta:'Δ',cong:'≅',approx:'≈',rightarrow:'→',Rightarrow:'⇒',times:'×',cdot:'·',uparrow:'↑',downarrow:'↓',equiv:'≡'};
+const SYM={phi:'ϕ',rho:'ρ',mu:'μ',varepsilon:'ε',Delta:'Δ',cong:'≅',approx:'≈',rightarrow:'→',Rightarrow:'⇒',times:'×',cdot:'·',uparrow:'↑',downarrow:'↓',equiv:'≡'};
 
 function mgrp(s,i){
   if(s[i]!=='{') return [s[i],i+1];
@@ -1140,7 +1140,7 @@ function M(s,up){
       else if(cmd==='mathrm'){ let [a,j]=mgrp(s,i); i=j; o+='<span class="rm">'+M(a,true)+'</span>'; }
       else if(cmd==='lb'||cmd==='rb'||cmd==='lp'||cmd==='rp'){ o+='<span class="br">'+{lb:'[',rb:']',lp:'(',rp:')'}[cmd]+'</span>'; }
       else if(cmd==='quad'){ o+='<span style="display:inline-block;width:1.35em"></span>'; }
-      else if(SYM[cmd]){ const x=SYM[cmd]; o+= (!up && 'φρμε'.includes(x)) ? '<span class="v">'+x+'</span>' : (/[≅≈→⇒≡×]/.test(x)&&!up ? '<span class="op">'+x+'</span>' : x); }
+      else if(SYM[cmd]){ const x=SYM[cmd]; o+= (!up && 'ϕρμε'.includes(x)) ? '<span class="v">'+x+'</span>' : (/[≅≈→⇒≡×]/.test(x)&&!up ? '<span class="op">'+x+'</span>' : x); }
     }
     else if(c==='_'||c==='^'){
       let [a,j]=mgrp(s,i+1); i=j; let b=null;
@@ -1160,7 +1160,7 @@ function M(s,up){
 }
 const R=String.raw;
 function T(s){ return '<span class="math">'+M(s)+'</span>'; }
-function FX(s){ return s.replace(/([A-Za-zρφεμΔ])_([A-Za-z0-9]+)/g,'<span class="v">$1</span><sub>$2</sub>'); }
+function FX(s){ return s.replace(/([A-Za-zρϕεμΔ])_([A-Za-z0-9]+)/g,'<span class="v">$1</span><sub>$2</sub>'); }
 function Q(s){ return s.split('$').map((p,k)=>k%2?T(p):FX(p)).join(''); }
 
 /* Theme & Offline Export */
