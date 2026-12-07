@@ -6,83 +6,103 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="CHE 303 Ch 05">
-<meta name="theme-color" content="#0b2545">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='26' fill='%230b2545'/%3E%3Crect x='10' y='10' width='108' height='108' rx='20' fill='none' stroke='%23eab308' stroke-width='6'/%3E%3Ctext x='64' y='62' font-family='system-ui,sans-serif' font-size='34' font-weight='900' fill='%23facc15' text-anchor='middle'%3EKFU%3C/text%3E%3Ctext x='64' y='92' font-family='system-ui,sans-serif' font-size='20' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECh 05%3C/text%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='26' fill='%230b2545'/%3E%3Crect x='10' y='10' width='108' height='108' rx='20' fill='none' stroke='%23eab308' stroke-width='6'/%3E%3Ctext x='64' y='62' font-family='system-ui,sans-serif' font-size='34' font-weight='900' fill='%23facc15' text-anchor='middle'%3EKFU%3C/text%3E%3Ctext x='64' y='92' font-family='system-ui,sans-serif' font-size='20' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECh 05%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0f292f">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230f292f'/%3E%3Cstop offset='100%25' stop-color='%23115e59'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='128' height='128' rx='28' fill='url(%23g)'/%3E%3Crect x='10' y='10' width='108' height='108' rx='20' fill='none' stroke='%23f59e0b' stroke-width='5'/%3E%3Ctext x='64' y='60' font-family='system-ui,sans-serif' font-size='32' font-weight='900' fill='%23fbbf24' text-anchor='middle'%3EKFU%3C/text%3E%3Ctext x='64' y='92' font-family='system-ui,sans-serif' font-size='21' font-weight='700' fill='%23f0fdfa' text-anchor='middle'%3ECh 05%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230f292f'/%3E%3Cstop offset='100%25' stop-color='%23115e59'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='128' height='128' rx='28' fill='url(%23g)'/%3E%3Crect x='10' y='10' width='108' height='108' rx='20' fill='none' stroke='%23f59e0b' stroke-width='5'/%3E%3Ctext x='64' y='60' font-family='system-ui,sans-serif' font-size='32' font-weight='900' fill='%23fbbf24' text-anchor='middle'%3EKFU%3C/text%3E%3Ctext x='64' y='92' font-family='system-ui,sans-serif' font-size='21' font-weight='700' fill='%23f0fdfa' text-anchor='middle'%3ECh 05%3C/text%3E%3C/svg%3E">
 <title>CHE 303: Separation Processes I — Ch 05: Fluidization</title>
 <style>
   :root {
-    --navy: #0b2545;
-    --navy-2: #133c68;
-    --gold: #eab308;
-    --gold-dark: #ca8a04;
-    --gold-soft: #fef9c3;
-    --blue: #2563eb;
-    --blue-soft: #eff6ff;
-    --teal: #0d9488;
-    --teal-soft: #f0fdfa;
-    --red: #dc2626;
-    --red-soft: #fef2f2;
-    --bg: #f1f5f9;
+    --primary: #0f766e;
+    --primary-dark: #0f292f;
+    --primary-mid: #134e4a;
+    --primary-soft: #e6f7f5;
+    --accent: #d97706;
+    --accent-bright: #f59e0b;
+    --accent-soft: #fef3c7;
+    --indigo: #4338ca;
+    --indigo-soft: #eef2ff;
+    --rose: #be123c;
+    --rose-soft: #fff1f2;
+    --emerald: #059669;
+    --bg: #f3f7f6;
     --surface: #ffffff;
-    --surface-2: #f8fafc;
-    --text: #0f172a;
-    --muted: #475569;
-    --border: #cbd5e1;
-    --shadow: 0 6px 20px rgba(11, 37, 69, 0.08);
-    --radius: 14px;
+    --surface-2: #f8fbfa;
+    --ink: #0f292f;
+    --text: #162a2e;
+    --muted: #526b70;
+    --border: #d5e2e0;
+    --shadow: 0 10px 30px rgba(15, 41, 47, 0.06);
+    --shadow-sm: 0 4px 12px rgba(15, 41, 47, 0.05);
+    --radius: 16px;
+    --svg-stroke: #134e4a;
+    --svg-sand: #fcd34d;
+    --svg-sand-2: #fef3c7;
+    --svg-cap: #e2f1ef;
   }
   [data-theme="dark"] {
-    --navy: #0f172a;
-    --navy-2: #1e293b;
-    --gold: #facc15;
-    --gold-dark: #eab308;
-    --gold-soft: #422006;
-    --blue: #60a5fa;
-    --blue-soft: #172554;
-    --teal: #2dd4bf;
-    --teal-soft: #042f2e;
-    --red: #f87171;
-    --red-soft: #450a0a;
-    --bg: #0b1120;
-    --surface: #131c31;
-    --surface-2: #1e293b;
-    --text: #f1f5f9;
-    --muted: #94a3b8;
-    --border: #334155;
-    --shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    --primary: #2dd4bf;
+    --primary-dark: #061316;
+    --primary-mid: #0d2b30;
+    --primary-soft: #0c2e2c;
+    --accent: #fbbf24;
+    --accent-bright: #f59e0b;
+    --accent-soft: #33240a;
+    --indigo: #818cf8;
+    --indigo-soft: #1e1b4b;
+    --rose: #fb7185;
+    --rose-soft: #3b0d19;
+    --emerald: #34d399;
+    --bg: #081215;
+    --surface: #0f1f24;
+    --surface-2: #162b31;
+    --ink: #e8f5f3;
+    --text: #e8f5f3;
+    --muted: #93b3b8;
+    --border: #244047;
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.3);
+    --svg-stroke: #99d5ce;
+    --svg-sand: #d97706;
+    --svg-sand-2: #78350f;
+    --svg-cap: #1e3a40;
   }
+
   * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
   body {
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     line-height: 1.65;
-    transition: background 0.25s, color 0.25s;
+    transition: background 0.25s ease, color 0.25s ease;
     overflow-x: hidden;
   }
+
+  /* Top Student Attribution Bar */
   .id-bar {
-    background: #071930;
-    color: #e2e8f0;
-    font-size: 0.82rem;
-    padding: 7px 20px;
-    border-bottom: 1px solid rgba(250, 204, 21, 0.35);
+    background: #07191d;
+    color: #cde3e0;
+    font-size: 0.8rem;
+    padding: 7px 18px;
+    border-bottom: 1px solid rgba(45, 212, 191, 0.22);
     text-align: center;
-    letter-spacing: 0.2px;
+    letter-spacing: 0.25px;
   }
-  .id-bar strong { color: #facc15; font-weight: 700; }
+  .id-bar strong { color: #fbbf24; font-weight: 700; }
+
+  /* Modern Hero Header */
   header {
-    background: linear-gradient(135deg, #0b2545 0%, #163e6c 100%);
+    background: linear-gradient(135deg, #0b2228 0%, #11403e 55%, #0f5c56 100%);
     color: #ffffff;
-    padding: 16px 24px;
-    border-bottom: 4px solid var(--gold);
+    padding: 18px 24px;
     position: sticky;
     top: 0;
-    z-index: 60;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    z-index: 70;
+    box-shadow: 0 6px 24px rgba(7, 25, 29, 0.25);
+    border-bottom: 3px solid var(--accent-bright);
   }
   .header-inner {
-    max-width: 1220px;
+    max-width: 1240px;
     margin: 0 auto;
     display: flex;
     flex-wrap: wrap;
@@ -92,117 +112,151 @@
   }
   .brand { display: flex; align-items: center; gap: 14px; }
   .kfu-emblem {
-    width: 48px; height: 48px; border-radius: 12px;
-    background: linear-gradient(135deg, #facc15, #ca8a04);
-    color: #0b2545; font-weight: 900; font-size: 0.95rem;
+    width: 48px; height: 48px; border-radius: 13px;
+    background: linear-gradient(135deg, #fbbf24, #d97706);
+    color: #0b2228; font-weight: 900; font-size: 0.94rem;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    line-height: 1.05; box-shadow: 0 3px 10px rgba(0,0,0,0.25); flex-shrink: 0;
+    line-height: 1.02; box-shadow: 0 4px 12px rgba(245, 158, 11, 0.35); flex-shrink: 0;
   }
-  .brand h1 { font-size: 1.2rem; font-weight: 800; letter-spacing: 0.2px; }
-  .brand .sub { font-size: 0.82rem; color: #cbd5e1; margin-top: 2px; }
+  .brand h1 { font-size: 1.18rem; font-weight: 800; letter-spacing: 0.2px; color: #ffffff; }
+  .brand .sub { font-size: 0.81rem; color: #b6ded9; margin-top: 2px; }
+
   .header-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .hdr-btn {
-    padding: 8px 14px; border-radius: 9px; font-size: 0.84rem; font-weight: 700;
-    cursor: pointer; border: 1px solid rgba(255,255,255,0.28);
-    background: rgba(255,255,255,0.12); color: #fff;
+    padding: 8px 14px; border-radius: 10px; font-size: 0.83rem; font-weight: 700;
+    cursor: pointer; border: 1px solid rgba(255,255,255,0.22);
+    background: rgba(255,255,255,0.10); color: #f0fdfa;
     display: inline-flex; align-items: center; gap: 6px; transition: all 0.2s;
+    backdrop-filter: blur(6px);
   }
-  .hdr-btn:hover { background: rgba(255,255,255,0.22); }
-  .hdr-btn.gold { background: var(--gold); color: #0b2545; border-color: var(--gold); }
-  .hdr-btn.gold:hover { background: #fde047; }
+  .hdr-btn:hover { background: rgba(255,255,255,0.20); transform: translateY(-1px); }
+  .hdr-btn.accent {
+    background: linear-gradient(135deg, #fbbf24, #d97706);
+    color: #0b2228; border-color: transparent;
+  }
+  .hdr-btn.accent:hover { filter: brightness(1.06); }
+
+  /* Pill Navigation Bar */
   nav {
     background: var(--surface);
     border-bottom: 1px solid var(--border);
     position: sticky;
-    top: 84px;
-    z-index: 50;
+    top: 86px;
+    z-index: 60;
+    box-shadow: var(--shadow-sm);
   }
   .nav-inner {
-    max-width: 1220px;
+    max-width: 1240px;
     margin: 0 auto;
     display: flex;
     overflow-x: auto;
-    gap: 6px;
-    padding: 8px 16px;
+    gap: 8px;
+    padding: 10px 18px;
     scrollbar-width: none;
   }
+  .nav-inner::-webkit-scrollbar { display: none; }
   .nav-btn {
-    background: transparent; border: none; padding: 9px 15px; border-radius: 9px;
-    cursor: pointer; font-size: 0.87rem; font-weight: 700; color: var(--muted);
-    white-space: nowrap; transition: all 0.2s;
+    background: transparent; border: 1px solid transparent; padding: 8px 16px; border-radius: 999px;
+    cursor: pointer; font-size: 0.86rem; font-weight: 700; color: var(--muted);
+    white-space: nowrap; transition: all 0.2s ease;
   }
-  .nav-btn:hover { background: var(--surface-2); color: var(--text); }
-  .nav-btn.active { background: #0b2545; color: #ffffff; }
-  [data-theme="dark"] .nav-btn.active { background: var(--gold); color: #0b2545; }
-  main { max-width: 1220px; margin: 24px auto; padding: 0 16px 64px; }
-  .tab-panel { display: none; animation: fadeIn 0.22s ease; }
+  .nav-btn:hover { background: var(--primary-soft); color: var(--primary); }
+  .nav-btn.active {
+    background: var(--primary);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(15, 118, 110, 0.28);
+  }
+  [data-theme="dark"] .nav-btn.active { background: var(--primary); color: #061316; }
+
+  /* Main Container */
+  main { max-width: 1240px; margin: 26px auto; padding: 0 18px 72px; }
+  .tab-panel { display: none; animation: fadeIn 0.24s ease; }
   .tab-panel.active { display: block; }
-  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* Cards & Refined Section Headers */
   .card {
     background: var(--surface);
     border-radius: var(--radius);
-    padding: 22px;
+    padding: 24px;
     box-shadow: var(--shadow);
     border: 1px solid var(--border);
-    margin-bottom: 22px;
+    margin-bottom: 24px;
     max-width: 100%;
   }
-  .banner {
-    background: linear-gradient(90deg, var(--gold) 0%, #f59e0b 100%);
-    color: #0b2545;
-    font-weight: 800;
-    font-size: 1.12rem;
-    padding: 10px 18px;
-    border-radius: 10px;
-    margin-bottom: 16px;
+  .sec-head {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid var(--border);
   }
+  .sec-title-wrap { display: flex; align-items: center; gap: 12px; }
+  .sec-bar {
+    width: 5px; height: 26px; border-radius: 99px;
+    background: linear-gradient(180deg, var(--primary), var(--accent-bright));
+    flex-shrink: 0;
+  }
+  .sec-head h2 { font-size: 1.16rem; font-weight: 800; color: var(--ink); margin: 0; }
   .sec-pill {
-    font-size: 0.75rem;
-    background: rgba(11, 37, 69, 0.14);
-    color: #0b2545;
-    padding: 3px 10px;
-    border-radius: 99px;
+    font-size: 0.74rem;
+    background: var(--primary-soft);
+    color: var(--primary);
+    border: 1px solid rgba(15, 118, 110, 0.2);
+    padding: 4px 11px;
+    border-radius: 999px;
     font-weight: 800;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
     white-space: nowrap;
   }
-  h2 { font-size: 1.1rem; color: var(--text); margin-bottom: 10px; }
-  h3 { font-size: 0.98rem; color: var(--blue); margin: 14px 0 8px; }
-  p { margin-bottom: 8px; }
+
+  h3 { font-size: 0.98rem; font-weight: 800; color: var(--primary); margin: 16px 0 9px; }
+  p { margin-bottom: 10px; }
   ul.clean { padding-left: 20px; }
-  ul.clean li { margin-bottom: 7px; }
-  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px; }
-  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 12px; }
+  ul.clean li { margin-bottom: 8px; }
+  ul.clean li::marker { color: var(--accent); }
+
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 14px; }
   .grid-2 > *, .grid-4 > * { min-width: 0; }
+
+  /* KPI / Metric Cards */
   .stat-card {
     background: var(--surface-2);
     border: 1px solid var(--border);
-    border-left: 4px solid var(--blue);
-    padding: 12px 14px;
-    border-radius: 10px;
+    border-top: 3px solid var(--primary);
+    padding: 14px 16px;
+    border-radius: 12px;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
   }
-  .stat-card .lbl { font-size: 0.78rem; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; }
-  .stat-card .val { font-size: 1.04rem; font-weight: 800; color: var(--red); margin-top: 3px; }
+  .stat-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+  .stat-card.accent-left { border-top: 1px solid var(--border); border-left: 4px solid var(--primary); }
+  .stat-card.amber-left { border-top: 1px solid var(--border); border-left: 4px solid var(--accent); }
+  .stat-card .lbl { font-size: 0.75rem; color: var(--muted); font-weight: 800; text-transform: uppercase; letter-spacing: 0.45px; }
+  .stat-card .val { font-size: 1.08rem; font-weight: 800; color: var(--accent); margin-top: 4px; }
+
+  /* Equation Boxes & Native Math Typesetting */
   .eq-box {
     background: var(--surface-2);
-    border: 1.5px solid var(--border);
-    border-left: 4px solid var(--blue);
-    border-radius: 10px;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 12px;
     padding: 14px 16px;
-    margin: 10px 0;
+    margin: 11px 0;
     overflow-x: auto;
     text-align: center;
   }
-  .eq-box.eq-red { border-left-color: var(--red); background: var(--red-soft); }
-  .eq-box.eq-gold { border-left-color: var(--gold-dark); }
+  .eq-box.eq-rose { border-left-color: var(--rose); background: var(--rose-soft); }
+  .eq-box.eq-amber { border-left-color: var(--accent); background: var(--accent-soft); }
+  .eq-box.eq-indigo { border-left-color: var(--indigo); background: var(--indigo-soft); }
+
   .math { font-family: "Cambria Math", "STIX Two Math", "Times New Roman", Georgia, serif; font-size: 1.12rem; line-height: 1.9; display: inline-block; text-align: center; }
   .rm { font-style: normal; }
   .op { margin: 0 .28em; }
   .v { font-style: italic; font-family: "Cambria Math", "Times New Roman", Georgia, serif; }
-  .u { font-style: normal; font-family: system-ui, -apple-system, sans-serif; font-size: 0.88em; }
   .ov { text-decoration: overline; }
   .frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 3px; line-height: 1.15; }
   .frac .num { border-bottom: 1.5px solid currentColor; padding: 0 5px 2px; }
@@ -213,51 +267,160 @@
   .br { font-size: 1.45em; font-weight: 300; line-height: 1; vertical-align: middle; }
   .ss { display: inline-flex; flex-direction: column; vertical-align: middle; line-height: 1.05; font-size: .72em; text-align: left; }
   .ss > span { display: block; }
-  .note { font-size: .84rem; background: var(--gold-soft); border-left: 4px solid var(--gold-dark); border-radius: 8px; padding: 8px 12px; margin: 8px 0; }
-  .chk { color: #16a34a; font-weight: 800; }
-  .qbar { height: 8px; background: var(--border); border-radius: 99px; overflow: hidden; margin-bottom: 14px; }
-  .qbar > div { height: 100%; width: 0; background: var(--teal); transition: width .3s; }
-  .qnum { display: flex; gap: 8px; margin-top: 8px; }
-  .qnum input { max-width: 170px; }
   sub, sup { font-size: 0.72em; line-height: 0; }
-  .sim-layout { display: grid; grid-template-columns: 300px 1fr; gap: 22px; align-items: start; }
-  @media (max-width: 820px) { .sim-layout { grid-template-columns: 1fr; } }
-  canvas { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); background: var(--surface-2); display: block; }
-  .ctrl { margin-bottom: 12px; }
-  .ctrl label { display: flex; justify-content: space-between; align-items: center; font-size: 0.84rem; font-weight: 700; margin-bottom: 5px; color: var(--text); }
-  input[type="range"] { width: 100%; accent-color: var(--blue); cursor: pointer; }
-  input[type="number"] { width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.92rem; font-weight: 600; }
-  .btn { background: #0b2545; color: #fff; border: none; padding: 8px 14px; border-radius: 8px; font-size: 0.84rem; font-weight: 700; cursor: pointer; transition: all 0.2s; }
-  .btn:hover { opacity: 0.9; transform: translateY(-1px); }
-  .btn-gold { background: var(--gold); color: #0b2545; }
-  .btn-outline { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
-  .btn-outline:hover, .btn-outline.active { background: var(--blue); color: #fff; border-color: var(--blue); }
-  .badge { display: inline-block; padding: 3px 10px; border-radius: 99px; font-size: 0.78rem; font-weight: 700; }
-  .b-blue { background: var(--blue-soft); color: var(--blue); }
-  .b-teal { background: var(--teal-soft); color: var(--teal); }
-  .b-red { background: var(--red-soft); color: var(--red); }
-  .b-gold { background: var(--gold-soft); color: var(--gold-dark); }
-  table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.92rem; }
-  th, td { padding: 10px 12px; border: 1px solid var(--border); text-align: center; }
-  th { background: #0b2545; color: #fff; font-weight: 700; }
-  [data-theme="dark"] th { background: #1e3a5f; }
+
+  .note {
+    font-size: 0.84rem;
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin: 10px 0;
+  }
+
+  /* Simulator & Controls */
+  .sim-layout { display: grid; grid-template-columns: 320px 1fr; gap: 24px; align-items: start; }
+  @media (max-width: 860px) { .sim-layout { grid-template-columns: 1fr; } }
+
+  canvas {
+    width: 100%; height: auto;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    display: block;
+    box-shadow: inset 0 2px 8px rgba(0,0,0,0.03);
+  }
+  .ctrl-panel {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-bottom: 14px;
+  }
+  .ctrl { margin-bottom: 13px; }
+  .ctrl:last-child { margin-bottom: 0; }
+  .ctrl label {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.84rem; font-weight: 700; margin-bottom: 6px; color: var(--text); gap: 8px;
+  }
+  input[type="range"] {
+    width: 100%; height: 6px; border-radius: 99px;
+    accent-color: var(--primary); cursor: pointer;
+  }
+  input[type="number"], select {
+    width: 100%; padding: 8px 11px; border-radius: 9px;
+    border: 1px solid var(--border); background: var(--surface);
+    color: var(--text); font-size: 0.9rem; font-weight: 600;
+    transition: border-color 0.15s;
+  }
+  input[type="number"]:focus, select:focus { outline: none; border-color: var(--primary); }
+
+  /* Buttons & Badges */
+  .btn {
+    background: var(--primary); color: #fff; border: none;
+    padding: 8px 15px; border-radius: 9px; font-size: 0.84rem; font-weight: 700;
+    cursor: pointer; transition: all 0.18s ease;
+  }
+  [data-theme="dark"] .btn { color: #061316; }
+  .btn:hover { filter: brightness(1.07); transform: translateY(-1px); }
+  .btn-amber { background: linear-gradient(135deg, #fbbf24, #d97706); color: #0b2228 !important; }
+  .btn-outline {
+    background: var(--surface); color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .btn-outline:hover, .btn-outline.active {
+    background: var(--primary); color: #ffffff; border-color: var(--primary);
+  }
+  [data-theme="dark"] .btn-outline:hover, [data-theme="dark"] .btn-outline.active { color: #061316; }
+
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.77rem; font-weight: 700; }
+  .b-teal { background: var(--primary-soft); color: var(--primary); }
+  .b-indigo { background: var(--indigo-soft); color: var(--indigo); }
+  .b-rose { background: var(--rose-soft); color: var(--rose); }
+  .b-amber { background: var(--accent-soft); color: var(--accent); }
+
+  /* Tables */
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.92rem; border-radius: 10px; overflow: hidden; }
+  th, td { padding: 11px 13px; border: 1px solid var(--border); text-align: center; }
+  th { background: var(--primary-mid); color: #ffffff; font-weight: 700; }
   tr:nth-child(even) td { background: var(--surface-2); }
-  .step-box { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--teal); border-radius: 9px; padding: 10px 14px; margin-bottom: 8px; font-size: 0.88rem; overflow-x: auto; }
-  .step-box .st-title { font-weight: 800; color: var(--teal); font-size: 0.8rem; text-transform: uppercase; }
-  .quiz-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 14px; }
-  .quiz-head { display: flex; justify-content: space-between; align-items: start; gap: 10px; margin-bottom: 8px; }
-  .quiz-opt { display: block; width: 100%; text-align: left; padding: 9px 13px; margin-top: 7px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); cursor: pointer; font-size: 0.9rem; transition: all 0.15s; }
-  .quiz-opt:hover:not(:disabled) { border-color: var(--blue); background: var(--blue-soft); }
+
+  /* Step Boxes */
+  .step-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 10px;
+    padding: 11px 15px;
+    margin-bottom: 9px;
+    font-size: 0.88rem;
+    overflow-x: auto;
+  }
+  .step-box.step-amber { border-left-color: var(--accent); }
+  .step-box.step-indigo { border-left-color: var(--indigo); }
+  .step-box .st-title { font-weight: 800; color: var(--primary); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.35px; margin-bottom: 3px; }
+
+  /* Telemetry Readout Grid */
+  .tele-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 9px; margin-top: 10px; }
+  .tele-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 11px;
+  }
+  .tele-item .t-lbl { font-size: 0.71rem; color: var(--muted); font-weight: 700; text-transform: uppercase; }
+  .tele-item .t-val { font-size: 0.95rem; font-weight: 800; color: var(--ink); margin-top: 2px; }
+
+  /* Quiz */
+  .qbar { height: 9px; background: var(--border); border-radius: 99px; overflow: hidden; margin-bottom: 16px; }
+  .qbar > div { height: 100%; width: 0; background: linear-gradient(90deg, var(--primary), var(--accent-bright)); transition: width .3s ease; }
+  .quiz-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 13px; padding: 17px; margin-bottom: 14px; }
+  .quiz-head { display: flex; justify-content: space-between; align-items: start; gap: 10px; margin-bottom: 9px; }
+  .quiz-opt {
+    display: block; width: 100%; text-align: left; padding: 10px 14px; margin-top: 7px;
+    border: 1px solid var(--border); border-radius: 9px; background: var(--surface);
+    color: var(--text); cursor: pointer; font-size: 0.9rem; transition: all 0.15s;
+  }
+  .quiz-opt:hover:not(:disabled) { border-color: var(--primary); background: var(--primary-soft); }
   .quiz-opt.correct { background: #dcfce7; border-color: #16a34a; color: #14532d; font-weight: 700; }
   .quiz-opt.wrong { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
-  .quiz-fb { margin-top: 9px; font-size: 0.86rem; font-weight: 600; display: none; }
-  .modal-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.72); display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px; }
+  .quiz-fb { margin-top: 10px; font-size: 0.86rem; font-weight: 600; display: none; }
+  .qnum { display: flex; gap: 8px; margin-top: 9px; }
+  .qnum input { max-width: 190px; }
+
+  /* Modal */
+  .modal-backdrop { position: fixed; inset: 0; background: rgba(6, 19, 22, 0.72); display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px; backdrop-filter: blur(4px); }
   .modal-backdrop.open { display: flex; }
-  .modal-box { background: var(--surface); color: var(--text); max-width: 520px; width: 100%; border-radius: 14px; padding: 24px; border: 1px solid var(--border); box-shadow: 0 20px 50px rgba(0,0,0,0.35); }
-  .hi-red { color: var(--red); font-weight: 700; }
-  .hi-blue { color: var(--blue); font-weight: 700; }
-  footer { text-align: center; padding: 20px; color: var(--muted); font-size: 0.82rem; border-top: 1px solid var(--border); background: var(--surface); }
-  @media print { .header-actions, nav, .modal-backdrop, .btn, .qbar { display: none !important; } .tab-panel { display: block !important; page-break-inside: auto; } .card { box-shadow: none; break-inside: avoid; } body { background: #fff; } }
+  .modal-box { background: var(--surface); color: var(--text); max-width: 520px; width: 100%; border-radius: 16px; padding: 24px; border: 1px solid var(--border); box-shadow: 0 24px 60px rgba(0,0,0,0.4); }
+
+  .hi-rose { color: var(--rose); font-weight: 700; }
+  .hi-teal { color: var(--primary); font-weight: 700; }
+  .hi-amber { color: var(--accent); font-weight: 700; }
+
+  /* Theme-aware SVG classes */
+  .svg-frame { width: 100%; background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; display: block; }
+  .svg-wall { stroke: var(--svg-stroke); }
+  .svg-sand { fill: var(--svg-sand); }
+  .svg-sand-soft { fill: var(--svg-sand-2); }
+  .svg-cap { fill: var(--svg-cap); }
+  .svg-ink { fill: var(--ink); }
+
+  footer {
+    text-align: center; padding: 22px 16px; color: var(--muted); font-size: 0.82rem;
+    border-top: 1px solid var(--border); background: var(--surface);
+  }
+
+  @media (max-width: 600px) {
+    header { padding: 14px 16px; }
+    nav { top: 108px; }
+    .card { padding: 18px; }
+  }
+  @media print {
+    .header-actions, nav, .modal-backdrop, .btn, .qbar { display: none !important; }
+    .tab-panel { display: block !important; page-break-inside: auto; }
+    .card { box-shadow: none; break-inside: avoid; }
+    body { background: #fff; }
+  }
 </style>
 </head>
 <body>
@@ -269,39 +432,39 @@
 <header>
   <div class="header-inner">
     <div class="brand">
-      <div class="kfu-emblem"><span>KFU</span><span style="font-size:0.62rem;">ENG</span></div>
+      <div class="kfu-emblem"><span>KFU</span><span style="font-size:0.61rem;">ENG</span></div>
       <div>
-        <h1>CHE 303: SEPARATION PROCESSES I &mdash; Ch 05: Fluidization</h1>
+        <h1>CHE 303: Separation Processes I &mdash; Ch 05: Fluidization</h1>
         <div class="sub">King Faisal University &bull; College of Engineering &bull; Department of Chemical Engineering</div>
       </div>
     </div>
     <div class="header-actions">
       <button id="theme-btn" class="hdr-btn" onclick="toggleTheme()">🌙 Dark Mode</button>
-      <button class="hdr-btn gold" onclick="downloadForEmail()">⬇ Save Offline Copy</button>
+      <button class="hdr-btn accent" onclick="downloadForEmail()">⬇ Save Offline Copy</button>
     </div>
   </div>
 </header>
 
 <nav>
   <div class="nav-inner">
-    <button class="nav-btn active" onclick="switchTab('tab-1', this)">1. Intro &amp; 3D Bed Simulator</button>
-    <button class="nav-btn" onclick="switchTab('tab-2', this)">2. Behavior &amp; Applications</button>
-    <button class="nav-btn" onclick="switchTab('tab-3', this)">3. &Delta;P, Operating Curve &amp; <span class="v ov">V</span><sub>oMF</sub></button>
+    <button class="nav-btn active" onclick="switchTab('tab-1', this)">1. Intro &amp; Bed Height Simulator</button>
+    <button class="nav-btn" onclick="switchTab('tab-2', this)">2. Behavior, Head (<span class="v">h</span>) &amp; Apps</button>
+    <button class="nav-btn" onclick="switchTab('tab-3', this)">3. &Delta;P, Curve &amp; <span class="v ov">V</span><sub>oMF</sub></button>
     <button class="nav-btn" onclick="switchTab('tab-4', this)">4. Expanded Beds &amp; Examples</button>
     <button class="nav-btn" onclick="switchTab('tab-5', this)">5. Concept Check Quiz</button>
   </div>
 </nav>
 
 <main>
-  <!-- TAB 1 -->
+  <!-- ==================== TAB 1 ==================== -->
   <section id="tab-1" class="tab-panel active">
     <div class="card">
-      <div class="banner">
-        <span>Introduction to Fluidization</span>
+      <div class="sec-head">
+        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Introduction to Fluidization</h2></div>
         <span class="sec-pill">Section 1</span>
       </div>
       <p style="font-size:1.05rem;">
-        <strong>Fluidization:</strong> <span class="hi-blue">Is the operation by which solid particles are transformed into a <em>fluid-like state</em> through suspension in a fluid (gas or liquid).</span>
+        <strong>Fluidization:</strong> <span class="hi-teal">Is the operation by which solid particles are transformed into a <em>fluid-like state</em> through suspension in a fluid (gas or liquid).</span>
       </p>
       <h3>Fluidization in Practical Applications:</h3>
       <div class="grid-4">
@@ -313,111 +476,182 @@
     </div>
 
     <div class="card">
-      <div class="banner">
-        <span>3D Cylindrical Fluidized Bed Simulator (Regimes vs. Velocity)</span>
-        <span class="sec-pill">Interactive</span>
+      <div class="sec-head">
+        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Interactive 3D Fluidized Bed Simulator (Velocity, Bed Height <span class="v">l</span> / <span class="v">h</span><sub>bed</sub> &amp; Static Head <span class="v">h</span>)</h2></div>
+        <span class="sec-pill">Live Physics</span>
       </div>
+
       <div class="sim-layout">
         <div>
-          <canvas id="bedCanvas" width="300" height="390"></canvas>
+          <canvas id="bedCanvas" width="320" height="430"></canvas>
+          <div style="text-align:center; font-size:0.78rem; color:var(--muted); margin-top:7px;">
+            Live 0&ndash;3.0 m column ruler &bull; Red marker tracks active height (<span class="v">l</span>, <span class="v">l</span><sub>mf</sub>, or <span class="v">h</span><sub>bed</sub>)
+          </div>
         </div>
+
         <div>
-          <div class="ctrl">
-            <label>
-              <span>Superficial Velocity Ratio (<span class="v">V</span><sub>o</sub> &divide; <span class="v">V</span><sub>oMF</sub>)</span>
-              <span id="sim-badge" class="badge b-blue">0.30 &times; <span class="v">V</span><sub>oMF</sub></span>
-            </label>
-            <input type="range" id="sim-vo" min="0" max="2.5" step="0.05" value="0.30" oninput="updateBedSim()">
+          <div class="ctrl-panel">
+            <div class="grid-2" style="gap:14px; margin-bottom:12px;">
+              <div class="ctrl" style="margin-bottom:0;">
+                <label>
+                  <span>Superficial Velocity (<span class="v">V</span><sub>o</sub> / <span class="v">V</span><sub>oMF</sub>)</span>
+                  <span id="sim-badge" class="badge b-teal">0.30 &times; <span class="v">V</span><sub>oMF</sub></span>
+                </label>
+                <input type="range" id="sim-vo" min="0" max="2.50" step="0.05" value="0.30" oninput="onVoSlide()">
+              </div>
+              <div class="ctrl" style="margin-bottom:0;">
+                <label><span>Particle / Fluid System</span><span class="badge b-indigo">Preset</span></label>
+                <select id="sim-preset" onchange="updateBedSim()">
+                  <option value="ex1">Air @ 2 atm + Catalyst (&rho;p=1000, &rho;=2.374)</option>
+                  <option value="ex2">Water @ 20&deg;C + Glass (&rho;p=1240, &rho;=1000)</option>
+                  <option value="sand">Air @ 1 atm + Silica Sand (&rho;p=2650, &rho;=1.2)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid-2" style="gap:14px;">
+              <div class="ctrl" style="margin-bottom:0;">
+                <label>
+                  <span>Fixed-Bed Height <span class="v">l</span> (m)</span>
+                  <span id="sim-l-out" class="badge b-teal">0.80 m</span>
+                </label>
+                <input type="range" id="sim-l" min="0.30" max="1.50" step="0.05" value="0.80" oninput="onLSlide()">
+              </div>
+              <div class="ctrl" style="margin-bottom:0;">
+                <label>
+                  <span>Expanded Bed Height <span class="v">h</span><sub>bed</sub> (m)</span>
+                  <span id="sim-h-out" class="badge b-amber">1.35 m</span>
+                </label>
+                <input type="range" id="sim-h" min="0.40" max="2.80" step="0.05" value="1.35" oninput="onHSlide()">
+              </div>
+            </div>
           </div>
-          <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px;">
-            <button class="btn btn-outline" onclick="setSimVo(0.30)">(A) Fixed Bed</button>
-            <button class="btn btn-outline" onclick="setSimVo(1.00)">(B) Minimum (<span class="v">V</span><sub>oMF</sub>)</button>
-            <button class="btn btn-outline" onclick="setSimVo(1.45)">(C) Bubbling</button>
-            <button class="btn btn-outline" onclick="setSimVo(1.85)">(D) Slugging</button>
-            <button class="btn btn-outline" onclick="setSimVo(2.30)">(E) Pneumatic (<span class="v">V</span><sub>o</sub> &gt; <span class="v">u</span><sub>t</sub>)</button>
+
+          <div style="display:flex; flex-wrap:wrap; gap:7px; margin-bottom:14px;">
+            <button class="btn btn-outline" id="reg-btn-A" onclick="setSimVo(0.30)">(A) Fixed Bed</button>
+            <button class="btn btn-outline" id="reg-btn-B" onclick="setSimVo(1.00)">(B) Minimum (<span class="v">V</span><sub>oMF</sub>)</button>
+            <button class="btn btn-outline" id="reg-btn-C" onclick="setSimVo(1.45)">(C) Bubbling</button>
+            <button class="btn btn-outline" id="reg-btn-D" onclick="setSimVo(1.85)">(D) Slugging</button>
+            <button class="btn btn-outline" id="reg-btn-E" onclick="setSimVo(2.30)">(E) Pneumatic (<span class="v">V</span><sub>o</sub> &gt; <span class="v">u</span><sub>t</sub>)</button>
           </div>
-          <div class="stat-card" style="border-left-color: var(--teal); margin-bottom:14px;">
+
+          <div class="stat-card accent-left" style="margin-bottom:14px;">
             <div class="lbl" id="sim-title">(A) Fixed Bed</div>
-            <div id="sim-desc" style="font-size:0.92rem; margin-top:4px;"></div>
+            <div id="sim-desc" style="font-size:0.91rem; margin-top:4px;"></div>
+            <div class="tele-grid" id="sim-tele"></div>
+            <div id="sim-footnote" style="font-size:0.78rem; color:var(--muted); margin-top:9px;"></div>
           </div>
 
           <h3>Velocity Regimes &amp; Bed Behavior:</h3>
-          <ul class="clean" style="font-size:0.93rem;">
-            <li>When a fluid is passed upward through fine particles at a very low velocity, the fluid percolates through the void spaces without disturbing the bed. This is a <span class="hi-red">fixed bed process</span> &mdash; <strong>Fixed Bed, no movement of particles (<span class="v">V</span><sub>o</sub> &lt; <span class="v">V</span><sub>oMF</sub>)</strong>.</li>
-            <li>At an intermediate velocity, the particles mass expands into an <span class="hi-red">expanded state</span> supported by the drag force of the fluid and is called a <span class="hi-red">fluidized bed</span>. <span class="hi-blue"><em>There is a minimum fluidization velocity, <span class="v">V</span><sub>oMF</sub>, at which the bed just begins to fluidize</em></span> &mdash; <strong>Batch Fluidization, particles stay in bed (<span class="v">V</span><sub>oMF</sub> &lt; <span class="v">V</span><sub>o</sub> &lt; <span class="v">u</span><sub>t</sub>)</strong>.</li>
-            <li>If the velocity is very large, the bed is <span class="hi-red">mobilized</span> pneumatically and swept out of the process vessel &mdash; <strong>Mobilized bed, particles entrained (<span class="v">V</span><sub>o</sub> &gt; <span class="v">u</span><sub>t</sub>)</strong>.</li>
+          <ul class="clean" style="font-size:0.92rem;">
+            <li>When a fluid is passed upward through fine particles at a very low velocity, the fluid percolates through the void spaces without disturbing the bed. This is a <span class="hi-rose">fixed bed process</span> &mdash; <strong>Fixed Bed, no movement of particles (<span class="v">V</span><sub>o</sub> &lt; <span class="v">V</span><sub>oMF</sub>)</strong>.</li>
+            <li>At an intermediate velocity, the particles mass expands into an <span class="hi-rose">expanded state</span>. The particles have a mean free distance between them, are supported by the drag force of the fluid, and form a <span class="hi-rose">fluidized bed</span>. <span class="hi-teal"><em>There is a minimum fluidization velocity, <span class="v">V</span><sub>oMF</sub>, at which the bed just begins to fluidize</em></span> &mdash; <strong>Batch Fluidization, particles stay in bed (<span class="v">V</span><sub>oMF</sub> &lt; <span class="v">V</span><sub>o</sub> &lt; <span class="v">u</span><sub>t</sub>)</strong>.</li>
+            <li>If the velocity is very large, the bed is <span class="hi-rose">mobilized</span> pneumatically and may be swept out of the process vessel &mdash; <strong>Mobilized bed, particles entrained (<span class="v">V</span><sub>o</sub> &gt; <span class="v">u</span><sub>t</sub>)</strong>.</li>
           </ul>
         </div>
       </div>
     </div>
 
     <div class="card">
-      <div class="banner">
-        <span>Complete Fluidization Regime Progression</span>
+      <div class="sec-head">
+        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Complete Fluidization Regime Progression</h2></div>
         <span class="sec-pill">Flow Regimes</span>
       </div>
       <h3>General Sequence (Increasing Velocity):</h3>
-      <div class="grid-4" style="margin-bottom:14px;">
-        <div class="stat-card"><div class="lbl">(A) Fixed bed</div><div style="font-size:0.86rem;">Gas or liquid (low velocity), height <span class="v">l</span></div></div>
-        <div class="stat-card"><div class="lbl">(B) Incipient / Minimum</div><div style="font-size:0.86rem;">Gas or liquid, height <span class="v">l</span><sub>mf</sub></div></div>
-        <div class="stat-card"><div class="lbl">(C) Aggregative / Bubbling</div><div style="font-size:0.86rem;">Gas, height <span class="v">h</span><sub>bed</sub></div></div>
-        <div class="stat-card"><div class="lbl">(D) Slugging &amp; (E) Lean phase</div><div style="font-size:0.86rem;">Slugging (Gas) &rarr; Lean phase fluidisation with pneumatic transport (high velocity)</div></div>
+      <div class="grid-4" style="margin-bottom:16px;">
+        <div class="stat-card"><div class="lbl">(A) Fixed bed</div><div style="font-size:0.86rem; margin-top:3px;">Gas or liquid (low velocity), height <span class="v">l</span></div></div>
+        <div class="stat-card"><div class="lbl">(B) Incipient / Minimum</div><div style="font-size:0.86rem; margin-top:3px;">Gas or liquid, height <span class="v">l</span><sub>mf</sub></div></div>
+        <div class="stat-card"><div class="lbl">(C) Aggregative / Bubbling</div><div style="font-size:0.86rem; margin-top:3px;">Gas, height <span class="v">h</span><sub>bed</sub></div></div>
+        <div class="stat-card"><div class="lbl">(D) Slugging &amp; (E) Lean phase</div><div style="font-size:0.86rem; margin-top:3px;">Slugging (Gas) &rarr; Lean phase fluidisation with pneumatic transport (high velocity)</div></div>
       </div>
       <h3>Gas-Solid Fluidization Progression (Increasing Gas Velocity):</h3>
-      <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:0.86rem;">
-        <span class="badge b-blue">fixed bed</span> &rarr;
+      <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:0.85rem;">
+        <span class="badge b-indigo">fixed bed</span> &rarr;
         <span class="badge b-teal">homogeneous (only A powders at low gas velocity)</span> &rarr;
-        <span class="badge b-gold">bubbling</span> &rarr;
-        <span class="badge b-gold">slugging (only narrow beds)</span> &rarr;
-        <span class="badge b-red">turbulent (solids returns)</span> &rarr;
-        <span class="badge b-red">fast fluidization (solids returns)</span> &rarr;
-        <span class="badge b-red">pneumatic transport (solids returns)</span>
+        <span class="badge b-amber">bubbling</span> &rarr;
+        <span class="badge b-amber">slugging (only narrow beds)</span> &rarr;
+        <span class="badge b-rose">turbulent (solids returns)</span> &rarr;
+        <span class="badge b-rose">fast fluidization (solids returns)</span> &rarr;
+        <span class="badge b-rose">pneumatic transport (solids returns)</span>
       </div>
     </div>
   </section>
 
-  <!-- TAB 2 -->
+  <!-- ==================== TAB 2 ==================== -->
   <section id="tab-2" class="tab-panel">
     <div class="card">
-      <div class="banner">
-        <span>Liquid-Like Behavior of Solid Particles</span>
+      <div class="sec-head">
+        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Liquid-Like Behavior &amp; Interactive Static Pressure Head (<span class="v">&Delta;p = &rho;gh</span>)</h2></div>
         <span class="sec-pill">Section 2</span>
       </div>
       <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px;">
-        <button class="btn btn-outline active" onclick="selectBehavior(0, this)">1. Light Objects Float</button>
-        <button class="btn btn-outline" onclick="selectBehavior(1, this)">2. Horizontal Surface</button>
-        <button class="btn btn-outline" onclick="selectBehavior(2, this)">3. Flow Through Opening</button>
-        <button class="btn btn-outline" onclick="selectBehavior(3, this)">4. Levels Equalize</button>
-        <button class="btn btn-outline" onclick="selectBehavior(4, this)">5. Static Pressure Head</button>
+        <button class="btn btn-outline active" id="beh-b0" onclick="selectBehavior(0, this)">1. Light Objects Float</button>
+        <button class="btn btn-outline" id="beh-b1" onclick="selectBehavior(1, this)">2. Horizontal Surface</button>
+        <button class="btn btn-outline" id="beh-b2" onclick="selectBehavior(2, this)">3. Flow Through Opening</button>
+        <button class="btn btn-outline" id="beh-b3" onclick="selectBehavior(3, this)">4. Levels Equalize</button>
+        <button class="btn btn-outline" id="beh-b4" onclick="selectBehavior(4, this)">5. Static Pressure Head (<span class="v">&rho;gh</span>)</button>
       </div>
-      <div class="grid-2" style="align-items:center;">
+      <div class="grid-2" style="align-items:start;">
         <div>
-          <ul class="clean" style="font-size:0.96rem;">
-            <li>Light objects <span class="hi-red">float</span> on top of the bed (objects less dense than the bulk density of the bed).</li>
-            <li>The surface stays <span class="hi-red">horizontal</span> even in tilted beds.</li>
-            <li>The solids can <span class="hi-red">flow</span> through an opening in the vessel just like a liquid.</li>
-            <li>Levels between two similar fluidized beds <span class="hi-red">equalize</span> their static pressure heads.</li>
-            <li>Due to gravity, the beds have a <span class="hi-red">static</span> pressure head given by <span class="hi-blue v">&rho;gh</span>.</li>
+          <ul class="clean" style="font-size:0.95rem;">
+            <li>Light objects <span class="hi-rose">float</span> on top of the bed (i.e., objects less dense than the bulk density of the bed).</li>
+            <li>The surface stays <span class="hi-rose">horizontal</span> even in tilted beds.</li>
+            <li>The solids can <span class="hi-rose">flow</span> through an opening in the vessel just like a liquid.</li>
+            <li>Levels between two similar fluidized beds <span class="hi-rose">equalize</span> their static pressure heads.</li>
+            <li>Due to gravity, the beds have a <span class="hi-rose">static</span> pressure head given by <span class="hi-teal v">&rho;gh</span>.</li>
           </ul>
-          <div id="beh-caption" class="stat-card" style="margin-top:14px; border-left-color:var(--gold-dark);"></div>
+
+          <div id="beh-caption" class="stat-card amber-left" style="margin-top:14px; font-size:0.9rem;"></div>
+
+          <!-- Always-visible interactive controls for h and tilt -->
+          <div class="ctrl-panel" style="margin-top:14px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+              <strong style="font-size:0.86rem; color:var(--primary);">Interactive Bed Height (<span class="v">h</span>) &amp; Pressure Head Controls</strong>
+              <span id="beh-h-out" class="badge b-amber">&Delta;p = 5.70 kPa</span>
+            </div>
+            <div class="ctrl">
+              <label>
+                <span>Fluidized Bed Height <span class="v">h</span> (m)</span>
+                <span id="beh-h-val" class="badge b-teal">1.00 m</span>
+              </label>
+              <input type="range" id="beh-h" min="0.30" max="3.00" step="0.05" value="1.00" oninput="onBehHeadInput()">
+            </div>
+            <div class="grid-2" style="gap:10px;">
+              <div class="ctrl" style="margin-bottom:0;">
+                <label><span>Bulk Density <span class="v">&rho;</span> (kg&middot;m<sup>&minus;3</sup>)</span></label>
+                <input type="number" id="beh-rho" value="581" step="10" oninput="onBehHeadInput()">
+              </div>
+              <div class="ctrl" style="margin-bottom:0;">
+                <label><span>Vessel Tilt Angle (&deg;)</span><span id="beh-tilt-val" class="badge b-indigo">22&deg;</span></label>
+                <input type="range" id="beh-tilt" min="0" max="35" step="1" value="22" oninput="onBehTiltInput()">
+              </div>
+            </div>
+          </div>
         </div>
+
         <div style="text-align:center;">
-          <svg id="beh-svg" viewBox="0 0 340 240" style="width:100%; max-width:360px; background:var(--surface-2); border:1px solid var(--border); border-radius:12px;"></svg>
+          <svg id="beh-svg" viewBox="0 0 360 265" class="svg-frame" style="max-width:410px; margin:0 auto;"></svg>
         </div>
       </div>
     </div>
 
     <div class="grid-2">
       <div class="card">
-        <div class="banner"><span>Advantages of Fluidization</span><span class="sec-pill">Pros</span></div>
+        <div class="sec-head">
+          <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Advantages of Fluidization</h2></div>
+          <span class="sec-pill">Pros</span>
+        </div>
         <ul class="clean">
-          <li>Liquid-like behaviour of particles &rarr; <span class="hi-red"><em>easy to control and pump</em></span></li>
-          <li>Rapid and <span class="hi-red"><em>well mixing</em></span> of solids &rarr; <strong>Uniform temperature and concentrations within particles</strong></li>
-          <li>Heat and mass transfer <span class="hi-red"><em>rates are high</em></span></li>
+          <li>Liquid-like behaviour of particles &rarr; <span class="hi-rose"><em>easy to control and pump</em></span></li>
+          <li>Rapid and <span class="hi-rose"><em>well mixing</em></span> of solids &rarr; <strong>Uniform temperature and concentrations within particles</strong></li>
+          <li>Heat and mass transfer <span class="hi-rose"><em>rates are high</em></span></li>
         </ul>
       </div>
       <div class="card">
-        <div class="banner"><span>Disadvantages of Fluidization</span><span class="sec-pill">Cons</span></div>
+        <div class="sec-head">
+          <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Disadvantages of Fluidization</h2></div>
+          <span class="sec-pill">Cons</span>
+        </div>
         <ul class="clean">
           <li><strong>Bubbling beds</strong> (especially for fine particles) are difficult to predict</li>
           <li><strong>Particle breakup</strong></li>
@@ -427,7 +661,10 @@
     </div>
 
     <div class="card">
-      <div class="banner"><span>Industrial Applications of Fluidization</span><span class="sec-pill">Industrial</span></div>
+      <div class="sec-head">
+        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Industrial Applications of Fluidization</h2></div>
+        <span class="sec-pill">Industrial</span>
+      </div>
       <div class="grid-2" style="align-items:center;">
         <div>
           <ul class="clean" style="font-size:1rem; font-weight:700;">
@@ -440,227 +677,196 @@
             <li>Adsorption</li>
           </ul>
           <p style="margin-top:12px; font-size:0.9rem; color:var(--muted);">
-            <strong>Cooling of Solids by Fluidization:</strong> Hot solids enter on the left into a fluidized bed equipped with internal cooling water coils and an upward air distributor, exiting as cool solids on the right while heated air exits from the top.
+            <strong>Cooling of Solids by Fluidization:</strong> Hot solids enter on the left into a fluidized bed equipped with internal cooling water coils and an upward air distributor, exiting as cool solids on the right while heated air leaves from the top.
           </p>
         </div>
         <div>
-          <svg viewBox="0 0 400 225" style="width:100%; background:var(--surface-2); border:1px solid var(--border); border-radius:12px;">
-            <defs>
-              <linearGradient id="bedGrad" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stop-color="#fde68a"></stop><stop offset="50%" stop-color="#fef3c7"></stop><stop offset="100%" stop-color="#fcd34d"></stop>
-              </linearGradient>
-            </defs>
-            <rect x="65" y="60" width="230" height="108" rx="4" fill="url(#bedGrad)" stroke="#0b2545" stroke-width="2.2"></rect>
-            <line x1="65" y1="150" x2="295" y2="150" stroke="#0b2545" stroke-width="2.2" stroke-dasharray="6,3"></line>
-            <text x="180" y="166" font-size="11" text-anchor="middle" fill="#0b2545" font-weight="bold">Distributor</text>
-            <line x1="120" y1="195" x2="120" y2="158" stroke="#2563eb" stroke-width="3"></line>
-            <polygon points="120,154 115,163 125,163" fill="#2563eb"></polygon>
-            <line x1="240" y1="195" x2="240" y2="158" stroke="#2563eb" stroke-width="3"></line>
-            <polygon points="240,154 235,163 245,163" fill="#2563eb"></polygon>
-            <text x="120" y="210" font-size="10.5" text-anchor="middle" fill="#2563eb" font-weight="bold">Air in</text>
-            <text x="240" y="210" font-size="10.5" text-anchor="middle" fill="#2563eb" font-weight="bold">Air in</text>
-            <path d="M90,72 L90,130 C90,140 112,140 112,130 L112,88 C112,78 134,78 134,88 L134,130 C134,140 156,140 156,130 L156,88 C156,78 178,78 178,88 L178,130 C178,140 200,140 200,130 L200,88 C200,78 222,78 222,88 L222,130 C222,140 244,140 244,130 L244,72" fill="none" stroke="#0d9488" stroke-width="4.2"></path>
-            <text x="167" y="48" font-size="10.5" text-anchor="middle" fill="#0d9488" font-weight="bold">Cooling water</text>
-            <line x1="42" y1="22" x2="42" y2="66" stroke="#dc2626" stroke-width="5"></line>
-            <polygon points="42,74 35,62 49,62" fill="#dc2626"></polygon>
-            <text x="46" y="15" font-size="10.5" text-anchor="middle" fill="#dc2626" font-weight="bold">Hot solid in</text>
-            <line x1="268" y1="60" x2="268" y2="26" stroke="#2563eb" stroke-width="3.2"></line>
-            <polygon points="268,18 262,28 274,28" fill="#2563eb"></polygon>
-            <text x="268" y="14" font-size="10.5" text-anchor="middle" fill="#2563eb" font-weight="bold">Air out</text>
-            <line x1="320" y1="145" x2="320" y2="190" stroke="#0b2545" stroke-width="5"></line>
-            <polygon points="320,198 313,186 327,186" fill="#0b2545"></polygon>
-            <text x="332" y="213" font-size="10.5" text-anchor="middle" fill="#0b2545" font-weight="bold">Cool solids</text>
-            <text x="180" y="114" font-size="11.5" text-anchor="middle" fill="#78350f" font-weight="bold">Fluid bed</text>
-          </svg>
+          <canvas id="coolCanvas" width="460" height="270"></canvas>
+          <div style="text-align:center; font-size:0.77rem; color:var(--muted); margin-top:6px;">
+            Live simulation: Hot solids (red) cool progressively across water coils to cool solids (teal)
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- TAB 3 -->
+  <!-- ==================== TAB 3 ==================== -->
   <section id="tab-3" class="tab-panel">
     <div class="card">
-      <div class="banner">
-        <span>Operating Conditions, Bed Height &amp; Pressure Drop Upon Fluidization</span>
+      <div class="sec-head">
+        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Operating Conditions, Bed Height (<span class="v">L</span>) &amp; Pressure Drop (<span class="v">&Delta;P</span>)</h2></div>
         <span class="sec-pill">Section 3</span>
       </div>
       <div class="grid-2" style="align-items:start;">
         <div>
           <h3>Interactive Operating Curve Explorer:</h3>
-          <div class="ctrl">
-            <label>
-              <span>Inspect Superficial Velocity (<span class="v ov">V</span><sub>0</sub>)</span>
-              <span id="op-badge" class="badge b-blue">Point B (<span class="v ov">V</span><sub>0M</sub> &equiv; <span class="v ov">V</span><sub>oMF</sub>)</span>
-            </label>
-            <input type="range" id="op-slider" min="0" max="100" value="40" oninput="updateOpCurve()">
+          <div class="ctrl-panel">
+            <div class="ctrl">
+              <label>
+                <span>Inspect Superficial Velocity (<span class="v ov">V</span><sub>0</sub>)</span>
+                <span id="op-badge" class="badge b-teal">Point B (<span class="v ov">V</span><sub>0M</sub> &equiv; <span class="v ov">V</span><sub>oMF</sub>)</span>
+              </label>
+              <input type="range" id="op-slider" min="0" max="100" value="40" oninput="updateOpCurve()">
+            </div>
+            <div class="ctrl">
+              <label>
+                <span>Initial Fixed-Bed Height <span class="v">L</span><sub>0</sub> Scale</span>
+                <span id="op-l0-out" class="badge b-amber">1.00 m</span>
+              </label>
+              <input type="range" id="op-l0" min="0.50" max="1.60" step="0.05" value="1.00" oninput="updateOpCurve()">
+            </div>
           </div>
-          <svg id="op-svg" viewBox="0 0 380 270" style="width:100%; background:var(--surface-2); border:1px solid var(--border); border-radius:12px;">
-            <line x1="52" y1="230" x2="355" y2="230" stroke="currentColor" stroke-width="2"></line>
-            <line x1="52" y1="230" x2="52" y2="18" stroke="currentColor" stroke-width="2"></line>
-            <text x="204" y="255" font-size="11.5" text-anchor="middle" fill="currentColor" font-weight="bold">Superficial velocity, V̄₀</text>
-            <text x="18" y="125" font-size="11.5" text-anchor="middle" fill="currentColor" font-weight="bold" transform="rotate(-90 18,125)">Pressure drop and bed height</text>
-            <line x1="160" y1="22" x2="160" y2="230" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,4"></line>
-            <text x="166" y="218" font-size="11" fill="#dc2626" font-weight="bold">V̄₀M ≡ V̄oMF</text>
-            <text x="105" y="34" font-size="10.5" text-anchor="middle" fill="#64748b" font-weight="bold">&larr; Fixed bed</text>
-            <text x="240" y="34" font-size="10.5" text-anchor="middle" fill="#0d9488" font-weight="bold">Fluidized bed &rarr;</text>
-            <path d="M52,115 L136,115 Q150,111 160,100 L330,45" fill="none" stroke="#0d9488" stroke-width="2.6"></path>
-            <text x="136" y="131" font-size="11.5" font-style="italic" fill="currentColor" font-weight="bold">A</text>
-            <text x="164" y="92" font-size="11.5" font-style="italic" fill="currentColor" font-weight="bold">B</text>
-            <text x="324" y="64" font-size="11.5" font-style="italic" fill="currentColor" font-weight="bold">C</text>
-            <text x="248" y="64" font-size="12" font-style="italic" font-weight="bold" fill="#0d9488">L</text>
-            <path d="M52,230 L138,144 L160,152 L340,152" fill="none" stroke="#2563eb" stroke-width="2.6"></path>
-            <text x="242" y="144" font-size="11.5" font-weight="bold" fill="#2563eb">&Delta;p (Wt. of bed)</text>
-            <line id="op-vline" x1="160" y1="22" x2="160" y2="230" stroke="#eab308" stroke-width="2"></line>
-            <circle id="op-dot-l" cx="160" cy="100" r="5.5" fill="#0d9488" stroke="#fff" stroke-width="1.5"></circle>
-            <circle id="op-dot-p" cx="160" cy="152" r="5.5" fill="#2563eb" stroke="#fff" stroke-width="1.5"></circle>
+
+          <svg id="op-svg" viewBox="0 0 390 278" class="svg-frame">
+            <line x1="54" y1="234" x2="365" y2="234" stroke="currentColor" stroke-width="2"></line>
+            <line x1="54" y1="234" x2="54" y2="18" stroke="currentColor" stroke-width="2"></line>
+            <text x="210" y="262" font-size="11.5" text-anchor="middle" fill="currentColor" font-weight="bold">Superficial velocity, V̄₀</text>
+            <text x="19" y="128" font-size="11.5" text-anchor="middle" fill="currentColor" font-weight="bold" transform="rotate(-90 19,128)">Pressure drop and bed height</text>
+            <line x1="166" y1="22" x2="166" y2="234" stroke="var(--rose)" stroke-width="1.5" stroke-dasharray="5,4"></line>
+            <text x="172" y="222" font-size="11" fill="var(--rose)" font-weight="bold">V̄₀M ≡ V̄oMF</text>
+            <text x="110" y="34" font-size="10.5" text-anchor="middle" fill="var(--muted)" font-weight="bold">&larr; Fixed bed</text>
+            <text x="252" y="34" font-size="10.5" text-anchor="middle" fill="var(--primary)" font-weight="bold">Fluidized bed &rarr;</text>
+            <path id="op-path-l" d="" fill="none" stroke="var(--primary)" stroke-width="2.7"></path>
+            <path id="op-path-p" d="" fill="none" stroke="var(--indigo)" stroke-width="2.7"></path>
+            <path id="op-path-pdown" d="" fill="none" stroke="var(--indigo)" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.7"></path>
+            <text id="op-lbl-a" x="136" y="132" font-size="11.5" font-style="italic" fill="currentColor" font-weight="bold">A</text>
+            <text id="op-lbl-b" x="170" y="92" font-size="11.5" font-style="italic" fill="currentColor" font-weight="bold">B</text>
+            <text id="op-lbl-c" x="332" y="64" font-size="11.5" font-style="italic" fill="currentColor" font-weight="bold">C</text>
+            <text id="op-lbl-L" x="255" y="62" font-size="12" font-style="italic" font-weight="bold" fill="var(--primary)">L</text>
+            <text id="op-lbl-P" x="246" y="145" font-size="11.5" font-weight="bold" fill="var(--indigo)">&Delta;p (Wt. of bed)</text>
+            <line id="op-vline" x1="166" y1="22" x2="166" y2="234" stroke="var(--accent-bright)" stroke-width="2"></line>
+            <circle id="op-dot-l" cx="166" cy="100" r="5.5" fill="var(--primary)" stroke="#fff" stroke-width="1.5"></circle>
+            <circle id="op-dot-p" cx="166" cy="152" r="5.5" fill="var(--indigo)" stroke="#fff" stroke-width="1.5"></circle>
           </svg>
-          <div id="op-note" class="stat-card" style="margin-top:10px; border-left-color:var(--gold-dark); font-size:0.88rem;"></div>
+          <div id="op-note" class="stat-card amber-left" style="margin-top:11px; font-size:0.87rem;"></div>
         </div>
 
         <div>
-          <h3>Key Points:</h3>
+          <h3>Key Points on Operating Curve:</h3>
           <ul class="clean" style="font-size:0.92rem;">
-            <li><strong>A:</strong> &Delta;<span class="v">P</span> counter-balances the force of gravity.</li>
+            <li><strong>A:</strong> &Delta;<span class="v">P</span> counter-balances the force of gravity (slight overshoot hump on startup due to inter-particle friction).</li>
             <li><strong>B:</strong> The particles become separated enough to move (<span class="v ov">V</span><sub>0M</sub> &equiv; <span class="v ov">V</span><sub>oMF</sub>).</li>
+            <li><strong>B &rarr; C:</strong> Bed height <span class="v">L</span> expands steadily while &Delta;<span class="v">p</span> stays constant (Weight of bed per unit area).</li>
           </ul>
           <h3>Bed Height &amp; Voidage Conservation:</h3>
           <div class="eq-box">
-            <span class="math">
-              <span class="v">m</span><sub>s</sub> = <span class="v">L A</span><sub>c</sub> (1 &minus; <span class="v">&epsilon;</span>) <span class="v">&rho;</span><sub>p</sub> = constant
-              &nbsp;&rarr;&nbsp;
-              <span class="frac"><span class="num"><span class="v">L</span><sub>1</sub></span><span class="den"><span class="v">L</span><sub>2</sub></span></span>
-              =
-              <span class="frac"><span class="num">(1 &minus; <span class="v">&epsilon;</span><sub>2</sub>)</span><span class="den">(1 &minus; <span class="v">&epsilon;</span><sub>1</sub>)</span></span>
-            </span>
+            <span class="tex math">m_{s}=LA_{c}(1-\varepsilon)\rho_{p}=\mathrm{constant}\quad\rightarrow\quad L_{1}A_{c}(1-\varepsilon_{1})\rho_{p}=L_{2}A_{c}(1-\varepsilon_{2})\rho_{p}</span><br>
+            <span class="tex math">\frac{L_{1}}{L_{2}}=\frac{(1-\varepsilon_{2})}{(1-\varepsilon_{1})}</span>
           </div>
           <h3>Force Balance &amp; Pressure Drop:</h3>
           <div style="display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-bottom:6px;">
-            <div style="flex:1 1 240px;">
+            <div style="flex:1 1 235px;">
               <div class="eq-box" style="margin:0;">
-                <span class="math" style="font-size:0.98rem;">
-                  <span class="v">F</span><sub>D</sub> = &Delta;<span class="v">P A</span><sub>c</sub> , &nbsp;
-                  <span class="v">F</span><sub>g</sub> = (<span class="v">L A</span><sub>c</sub> (1 &minus; <span class="v">&epsilon;</span>)<span class="v">&rho;</span><sub>p</sub>)<span class="v">g</span><br>
-                  <span class="v">F</span><sub>B</sub> = (<span class="v">L A</span><sub>c</sub> (1 &minus; <span class="v">&epsilon;</span>)<span class="v">&rho;</span>)<span class="v">g</span> , &nbsp;
-                  <span class="v">F</span><sub>D</sub> = <span class="v">F</span><sub>g</sub> &minus; <span class="v">F</span><sub>B</sub>
-                </span>
+                <span class="tex math">F_{D}=\Delta P A_{c},\quad F_{g}=(LA_{c}(1-\varepsilon)\rho_{p})g</span><br>
+                <span class="tex math">F_{B}=(LA_{c}(1-\varepsilon)\rho)g,\quad F_{D}=F_{g}-F_{B}</span>
               </div>
             </div>
-            <svg viewBox="0 0 150 135" style="width:142px; flex-shrink:0; background:var(--surface-2); border:1px solid var(--border); border-radius:10px;">
+            <svg viewBox="0 0 150 135" class="svg-frame" style="width:142px; flex-shrink:0;">
               <text x="75" y="18" font-size="13" text-anchor="middle" fill="currentColor" font-family="Georgia,serif" font-style="italic" font-weight="bold">F<tspan dy="3" font-size="9" font-style="normal">g</tspan></text>
-              <line x1="75" y1="22" x2="75" y2="44" stroke="#dc2626" stroke-width="3"></line>
-              <polygon points="75,50 69,41 81,41" fill="#dc2626"></polygon>
-              <rect x="26" y="52" width="98" height="34" rx="4" fill="#cbd5e1" stroke="#475569" stroke-width="2"></rect>
-              <text x="75" y="73" font-size="10" text-anchor="middle" fill="#0f172a" font-weight="bold">Solid Bed</text>
-              <line x1="48" y1="112" x2="48" y2="92" stroke="#2563eb" stroke-width="3"></line>
-              <polygon points="48,86 42,95 54,95" fill="#2563eb"></polygon>
+              <line x1="75" y1="22" x2="75" y2="44" stroke="var(--rose)" stroke-width="3"></line>
+              <polygon points="75,50 69,41 81,41" fill="var(--rose)"></polygon>
+              <rect x="26" y="52" width="98" height="34" rx="5" fill="var(--svg-cap)" class="svg-wall" stroke-width="2"></rect>
+              <text x="75" y="73" font-size="10" text-anchor="middle" class="svg-ink" font-weight="bold">Solid Bed</text>
+              <line x1="48" y1="112" x2="48" y2="92" stroke="var(--indigo)" stroke-width="3"></line>
+              <polygon points="48,86 42,95 54,95" fill="var(--indigo)"></polygon>
               <text x="48" y="127" font-size="13" text-anchor="middle" fill="currentColor" font-family="Georgia,serif" font-style="italic" font-weight="bold">F<tspan dy="3" font-size="9" font-style="normal">D</tspan></text>
-              <line x1="102" y1="112" x2="102" y2="92" stroke="#0d9488" stroke-width="3"></line>
-              <polygon points="102,86 96,95 108,95" fill="#0d9488"></polygon>
+              <line x1="102" y1="112" x2="102" y2="92" stroke="var(--primary)" stroke-width="3"></line>
+              <polygon points="102,86 96,95 108,95" fill="var(--primary)"></polygon>
               <text x="102" y="127" font-size="13" text-anchor="middle" fill="currentColor" font-family="Georgia,serif" font-style="italic" font-weight="bold">F<tspan dy="3" font-size="9" font-style="normal">B</tspan></text>
             </svg>
           </div>
-          <div class="eq-box"><span class="tex math">\Rightarrow\quad\frac{\Delta P}{L}=(1-\varepsilon)(\rho_{P}-\rho)g</span></div>
-          <div class="eq-box eq-red">
-            <span class="math">
-              <strong>At minimum fluidization:</strong> &nbsp;
-              <span class="frac"><span class="num">&Delta;<span class="v">P</span></span><span class="den"><span class="v">L</span><sub>MF</sub></span></span>
-              = (1 &minus; <span class="v">&epsilon;</span><sub>MF</sub>)(<span class="v">&rho;</span><sub>p</sub> &minus; <span class="v">&rho;</span>)<span class="v">g</span>
-            </span>
+          <div class="eq-box"><span class="tex math">\Rightarrow\quad\frac{\Delta P}{L}=(1-\varepsilon)(\rho_{p}-\rho)g</span></div>
+          <div class="eq-box eq-rose">
+            <strong>At minimum fluidization:</strong> &nbsp;
+            <span class="tex math">\frac{\Delta P}{L_{MF}}=(1-\varepsilon_{MF})(\rho_{p}-\rho)g</span>
           </div>
         </div>
       </div>
     </div>
 
     <div class="card">
-      <div class="banner">
-        <span>Minimum Fluidization Velocity (<span class="v ov">V</span><sub>oMF</sub>) &mdash; Textbook Equations &amp; Step-by-Step Solver</span>
+      <div class="sec-head">
+        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Minimum Fluidization Velocity (<span class="v ov">V</span><sub>oMF</sub>) &mdash; Correlations &amp; Full Solver</h2></div>
         <span class="sec-pill">Correlations</span>
       </div>
       <div class="grid-2">
         <div>
           <h3>A. Ergun Equation:</h3>
           <div class="eq-box">
-            <span class="math" style="font-size:1.02rem;">
-              <span class="frac"><span class="num">&Delta;<span class="v">P</span></span><span class="den"><span class="v">L</span></span></span>
-              =
-              <span class="frac"><span class="num">150 <span class="v ov">V</span><sub>o</sub> <span class="v">&mu;</span> (1 &minus; <span class="v">&epsilon;</span>)<sup>2</sup></span><span class="den"><span class="v">&phi;</span><sub>s</sub><sup>2</sup> <span class="v">D</span><sub>p</sub><sup>2</sup> <span class="v">&epsilon;</span><sup>3</sup></span></span>
-              +
-              <span class="frac"><span class="num">1.75 <span class="v">&rho;</span> <span class="v ov">V</span><sub>o</sub><sup>2</sup></span><span class="den"><span class="v">&phi;</span><sub>s</sub> <span class="v">D</span><sub>p</sub></span></span>
-              <span class="frac"><span class="num">1 &minus; <span class="v">&epsilon;</span></span><span class="den"><span class="v">&epsilon;</span><sup>3</sup></span></span>
-            </span>
+            <span class="tex math">\frac{\Delta P}{L}=\frac{150\bar{V}_{o}\mu(1-\varepsilon)^{2}}{\phi_{s}^{2}D_{p}^{2}\varepsilon^{3}}+\frac{1.75\rho\bar{V}_{o}^{2}}{\phi_{s}D_{p}}\frac{1-\varepsilon}{\varepsilon^{3}}</span>
           </div>
-          <div class="eq-box"><span class="tex math">\frac{1.75}{\varepsilon_{MF}^{3}\phi_{s}}(\mathrm{Re}_{MF})^{2}+150\frac{(1-\varepsilon_{MF})}{\varepsilon_{MF}^{3}\phi_{s}^{2}}\mathrm{Re}_{MF}-\mathrm{Ar}=0\quad|\quad\mathrm{Ar}\equiv\frac{D_{p}^{3}\rho(\rho_{P}-\rho)g}{\mu^{2}}</span></div>
+          <div class="eq-box">
+            <span class="tex math">\frac{1.75}{\varepsilon_{MF}^{3}\phi_{s}}\lp\frac{D_{p}\bar{V}_{oMF}\rho}{\mu}\rp^{2}+150\frac{(1-\varepsilon_{MF})}{\varepsilon_{MF}^{3}\phi_{s}^{2}}\frac{D_{p}\bar{V}_{oMF}\rho}{\mu}-\frac{D_{p}^{3}\rho(\rho_{p}-\rho)g}{\mu^{2}}=0</span>
+          </div>
+          <div class="eq-box eq-indigo">
+            <span class="tex math">\frac{1.75}{\varepsilon_{MF}^{3}\phi_{s}}(\mathrm{Re}_{MF})^{2}+150\frac{(1-\varepsilon_{MF})}{\varepsilon_{MF}^{3}\phi_{s}^{2}}\mathrm{Re}_{MF}-\mathrm{Ar}=0\quad|\quad\mathrm{Ar}\equiv\frac{D_{p}^{3}\rho(\rho_{p}-\rho)g}{\mu^{2}}</span>
+          </div>
 
           <h3>Special Cases:</h3>
-          <div class="eq-box" style="font-size:0.96rem;">
+          <div class="eq-box">
             <div style="margin-bottom:8px;">
               <strong>1. For Re<sub>MF</sub> &lt; 1</strong> (Inertia term negligible):&nbsp;
-              <span class="math">
-                <span class="v ov">V</span><sub>oMF</sub> =
-                <span class="frac"><span class="num"><span class="v">g</span>(<span class="v">&rho;</span><sub>p</sub> &minus; <span class="v">&rho;</span>)</span><span class="den">150 <span class="v">&mu;</span></span></span>
-                <span class="frac"><span class="num"><span class="v">&epsilon;</span><sub>MF</sub><sup>3</sup></span><span class="den">1 &minus; <span class="v">&epsilon;</span><sub>MF</sub></span></span>
-                <span class="v">&phi;</span><sub>s</sub><sup>2</sup> <span class="v">D</span><sub>p</sub><sup>2</sup>
-              </span>
+              <span class="tex math">\bar{V}_{oMF}=\frac{g(\rho_{p}-\rho)}{150\mu}\frac{\varepsilon_{MF}^{3}}{1-\varepsilon_{MF}}\phi_{s}^{2}D_{p}^{2}</span>
             </div>
             <div>
               <strong>2. For Re<sub>MF</sub> &gt; 1000</strong> (Viscous term negligible):&nbsp;
-              <span class="math">
-                <span class="v ov">V</span><sub>oMF</sub> &cong;
-                <span class="br">[</span>
-                <span class="frac"><span class="num"><span class="v">&phi;</span><sub>s</sub> <span class="v">D</span><sub>p</sub> <span class="v">g</span> (<span class="v">&rho;</span><sub>p</sub> &minus; <span class="v">&rho;</span>) <span class="v">&epsilon;</span><sub>MF</sub><sup>3</sup></span><span class="den">1.75 <span class="v">&rho;</span></span></span>
-                <span class="br">]</span><sup><span class="frac" style="font-size:0.75em;"><span class="num">1</span><span class="den">2</span></span></sup>
-              </span>
+              <span class="tex math">\bar{V}_{oMF}\cong\lb\frac{\phi_{s}D_{p}g(\rho_{p}-\rho)\varepsilon_{MF}^{3}}{1.75\rho}\rb^{\frac{1}{2}}</span>
             </div>
           </div>
 
           <h3>B. Wen &amp; Yu (<span class="v">D</span><sub>p</sub> &gt; 100 &mu;m) &amp; C. Baeyens &amp; Geldart (<span class="v">D</span><sub>p</sub> &lt; 100 &mu;m):</h3>
           <div class="eq-box">
-            <span class="math" style="font-size:0.96rem;">
-              <span class="v">&phi;</span><sub>s</sub> <span class="v">&epsilon;</span><sub>MF</sub><sup>3</sup> &cong; <span class="frac"><span class="num">1</span><span class="den">14</span></span>, &nbsp;
-              <span class="frac"><span class="num">1 &minus; <span class="v">&epsilon;</span><sub>MF</sub></span><span class="den"><span class="v">&epsilon;</span><sub>MF</sub><sup>3</sup> <span class="v">&phi;</span><sub>s</sub><sup>2</sup></span></span> &cong; 11
-              &nbsp;&rarr;&nbsp;
-              Re<sub>MF</sub> = 33.7 <span class="br">[</span> (1 + 3.59 &times; 10<sup>&minus;5</sup> Ar)<sup>0.5</sup> &minus; 1 <span class="br">]</span>
-            </span>
+            <span class="tex math">\phi_{s}\varepsilon_{MF}^{3}\cong\frac{1}{14},\quad\frac{1-\varepsilon_{MF}}{\varepsilon_{MF}^{3}\phi_{s}^{2}}\cong 11\quad\rightarrow\quad\mathrm{Re}_{MF}=33.7\lb(1+3.59\times 10^{-5}\mathrm{Ar})^{0.5}-1\rb</span>
           </div>
           <div class="eq-box">
-            <span class="math" style="font-size:0.98rem;">
-              <strong>Baeyens &amp; Geldart:</strong>&nbsp;
-              <span class="v ov">V</span><sub>oMF</sub> =
-              <span class="frac"><span class="num"><span class="v">g</span><sup>0.934</sup> (<span class="v">&rho;</span><sub>p</sub> &minus; <span class="v">&rho;</span>)<sup>0.934</sup> <span class="v">D</span><sub>p</sub><sup>1.8</sup></span><span class="den">1110 <span class="v">&mu;</span><sup>0.87</sup> <span class="v">&rho;</span><sup>0.066</sup></span></span>
-            </span>
+            <strong>Baeyens &amp; Geldart:</strong>&nbsp;
+            <span class="tex math">\bar{V}_{oMF}=\frac{g^{0.934}(\rho_{p}-\rho)^{0.934}D_{p}^{1.8}}{1110\mu^{0.87}\rho^{0.066}}</span>
           </div>
 
           <h3>Operating Velocity Window:</h3>
-          <div class="eq-box eq-red"><span class="tex math">\bar{V}_{oMF}&lt;\bar{V}_{o}&lt;u_{t}</span></div>
+          <div class="eq-box eq-rose"><span class="tex math">\bar{V}_{oMF}&lt;\bar{V}_{o}&lt;u_{t}</span></div>
           <div class="eq-box"><div style="margin-bottom:6px;"><strong>1. For Re<sub>p</sub> &lt; 1 (small particles):</strong></div><span class="tex math">u_{t}=\frac{g(\rho_{p}-\rho)D_{p}^{2}}{18\mu},\quad\frac{u_{t}}{\bar{V}_{oMF}}=\frac{8.33(1-\varepsilon_{MF})}{\phi_{s}^{2}\varepsilon_{MF}^{3}}</span></div>
-          <div class="eq-box"><div style="margin-bottom:6px;"><strong>2. For Re<sub>p</sub> &gt; 1000 (large particles):</strong></div><span class="tex math">u_{t}=1.75\sqrt{\frac{gD_{p}(\rho_{p}-\rho)}{\rho}},\quad\frac{u_{t}}{\bar{V}_{oMF}}=\frac{2.32}{\varepsilon_{MF}^{3/2}}</span></div>
+          <div class="eq-box"><div style="margin-bottom:6px;"><strong>2. For Re<sub>p</sub> &gt; 1000 (large particles):</strong></div><span class="tex math">u_{t}=1.75\sqrt{\frac{gD_{p}(\rho_{p}-\rho)}{\rho}},\quad\frac{u_{t}}{\bar{V}_{oMF}}=\frac{2.32}{\varepsilon_{MF}^{\frac{3}{2}}}</span></div>
         </div>
 
-        <div style="background:var(--surface-2); padding:18px; border-radius:12px; border:1px solid var(--border);">
-          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
-            <h3 style="margin:0;">Step-by-Step <span class="v ov">V</span><sub>oMF</sub> &amp; &Delta;<span class="v">P</span> Calculator</h3>
-            <button class="btn btn-gold" onclick="loadEx1()">Load Example 1</button>
+        <div class="ctrl-panel" style="margin-bottom:0;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:14px;">
+            <h3 style="margin:0;">Step-by-Step <span class="v ov">V</span><sub>oMF</sub>, <span class="v">L</span><sub>MF</sub>, &Delta;<span class="v">P</span> &amp; <span class="v">u</span><sub>t</sub> Solver</h3>
+            <div style="display:flex; gap:6px;">
+              <button class="btn btn-amber" onclick="loadEx1()">Example 1</button>
+              <button class="btn btn-outline" onclick="loadEx2SI()">Example 2 (SI)</button>
+            </div>
           </div>
           <div class="grid-2" style="gap:10px;">
-            <div class="ctrl"><label><span class="v">D</span><sub>p</sub> (mm)</label><input type="number" id="c1-dp" value="0.12" step="0.01" oninput="calcVomf()"></div>
-            <div class="ctrl"><label><span class="v">&phi;</span><sub>s</sub> (Sphericity)</label><input type="number" id="c1-phi" value="0.88" step="0.01" oninput="calcVomf()"></div>
-            <div class="ctrl"><label><span class="v">&rho;</span><sub>p</sub> (kg&middot;m<sup>&minus;3</sup>)</label><input type="number" id="c1-rhop" value="1000" step="10" oninput="calcVomf()"></div>
-            <div class="ctrl"><label><span class="v">&epsilon;</span><sub>MF</sub></label><input type="number" id="c1-emf" value="0.42" step="0.01" oninput="calcVomf()"></div>
-            <div class="ctrl"><label>Fluid <span class="v">&rho;</span> (kg&middot;m<sup>&minus;3</sup>)</label><input type="number" id="c1-rho" value="2.374" step="0.05" oninput="calcVomf()"></div>
-            <div class="ctrl"><label>Fluid <span class="v">&mu;</span> (&times;10<sup>&minus;5</sup> Pa&middot;s)</label><input type="number" id="c1-mu" value="1.845" step="0.05" oninput="calcVomf()"></div>
-            <div class="ctrl"><label>Solids mass <span class="v">m</span><sub>s</sub> (kg)</label><input type="number" id="c1-ms" value="300" step="10" oninput="calcVomf()"></div>
-            <div class="ctrl"><label>Bed Area <span class="v">A</span><sub>c</sub> (m<sup>2</sup>)</label><input type="number" id="c1-ac" value="0.3" step="0.05" oninput="calcVomf()"></div>
+            <div class="ctrl"><label><span><span class="v">D</span><sub>p</sub> (mm)</span></label><input type="number" id="c1-dp" value="0.12" step="0.01" oninput="calcVomf()"></div>
+            <div class="ctrl"><label><span><span class="v">&phi;</span><sub>s</sub> (Sphericity)</span></label><input type="number" id="c1-phi" value="0.88" step="0.01" oninput="calcVomf()"></div>
+            <div class="ctrl"><label><span><span class="v">&rho;</span><sub>p</sub> (kg&middot;m<sup>&minus;3</sup>)</span></label><input type="number" id="c1-rhop" value="1000" step="10" oninput="calcVomf()"></div>
+            <div class="ctrl"><label><span><span class="v">&epsilon;</span><sub>MF</sub></span></label><input type="number" id="c1-emf" value="0.42" step="0.01" oninput="calcVomf()"></div>
+            <div class="ctrl"><label><span>Fluid <span class="v">&rho;</span> (kg&middot;m<sup>&minus;3</sup>)</span></label><input type="number" id="c1-rho" value="2.374" step="0.05" oninput="calcVomf()"></div>
+            <div class="ctrl"><label><span>Fluid <span class="v">&mu;</span> (&times;10<sup>&minus;5</sup> Pa&middot;s)</span></label><input type="number" id="c1-mu" value="1.845" step="0.05" oninput="calcVomf()"></div>
+            <div class="ctrl"><label><span>Solids mass <span class="v">m</span><sub>s</sub> (kg)</span></label><input type="number" id="c1-ms" value="300" step="10" oninput="calcVomf()"></div>
+            <div class="ctrl"><label><span>Bed Area <span class="v">A</span><sub>c</sub> (m<sup>2</sup>)</span></label><input type="number" id="c1-ac" value="0.3" step="0.05" oninput="calcVomf()"></div>
           </div>
-          <div id="c1-out" style="margin-top:10px;"></div>
+          <div class="ctrl" style="margin-top:8px;">
+            <label><span>Gravity <span class="v">g</span> (m&middot;s<sup>&minus;2</sup>)</span></label>
+            <select id="c1-g" onchange="calcVomf()">
+              <option value="9.81" selected>9.81 m·s⁻² (Standard SI)</option>
+              <option value="9.80">9.80 m·s⁻² (Lecture Slide Value)</option>
+            </select>
+          </div>
+          <div id="c1-out" style="margin-top:12px;"></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- TAB 4 -->
+  <!-- ==================== TAB 4 ==================== -->
   <section id="tab-4" class="tab-panel">
     <div class="card">
-      <div class="banner"><span>Types of Fluidization</span><span class="sec-pill">Section 4</span></div>
+      <div class="sec-head">
+        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Types of Fluidization</h2></div>
+        <span class="sec-pill">Section 4</span>
+      </div>
       <table>
         <thead>
           <tr><th>Characteristic</th><th>Smooth Fluidization</th><th>Non-Smooth Fluidization</th></tr>
@@ -669,71 +875,76 @@
           <tr><td><strong>Fluid</strong></td><td>Mainly liquid</td><td>Mainly gas</td></tr>
           <tr><td><strong>(<span class="v">&rho;</span><sub>p</sub> &minus; <span class="v">&rho;</span>)</strong></td><td>Small</td><td>Large</td></tr>
           <tr><td><strong><span class="v">D</span><sub>p</sub></strong></td><td>Small</td><td>Large</td></tr>
-          <tr><td><strong>Classification</strong></td><td><strong>Particulate Fluidization</strong></td><td><strong>Bubbling Fluidization</strong></td></tr>
+          <tr><td><strong>Classification</strong></td><td><span class="badge b-teal">Particulate Fluidization</span></td><td><span class="badge b-amber">Bubbling Fluidization</span></td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="card">
-      <div class="banner"><span>Expanded Solid Beds &mdash; a. Particulate Fluidization &amp; Lewis Correlation</span><span class="sec-pill">Particulate</span></div>
+      <div class="sec-head">
+        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Expanded Solid Beds &mdash; a. Particulate Fluidization &amp; Lewis Correlation</h2></div>
+        <span class="sec-pill">Particulate</span>
+      </div>
       <div class="grid-2">
         <div>
-          <p>The fluidized bed expands as the operating velocity increases:</p>
+          <p>The fluidized bed expands as the operating velocity increases. The expansion is uniform and the Ergun equation, which applies for fixed beds, holds approximately for the slightly expanded bed:</p>
           <div class="eq-box">
-            <span class="math" style="font-size:1rem;">
-              <span class="frac"><span class="num">&Delta;<span class="v">P</span></span><span class="den"><span class="v">L</span></span></span>
-              = (1 &minus; <span class="v">&epsilon;</span>)(<span class="v">&rho;</span><sub>p</sub> &minus; <span class="v">&rho;</span>)<span class="v">g</span>
-              &nbsp;&nbsp; as (<span class="v ov">V</span><sub>o</sub> &uarr;) &rarr; (<span class="v">&epsilon;</span> &uarr;, <span class="v">L</span> &uarr;) &rarr;
-              <span class="br">[</span><span class="frac"><span class="num">&Delta;<span class="v">P</span></span><span class="den"><span class="v">L</span></span></span> &darr;<span class="br">]</span>
-            </span>
+            <span class="tex math">\frac{\Delta P}{L}=(1-\varepsilon)(\rho_{p}-\rho)g\quad\mathrm{as}\ (\bar{V}_{o}\uparrow)\rightarrow(\varepsilon\uparrow, L\uparrow)\rightarrow\lb\frac{\Delta P}{L}\downarrow\rb</span>
           </div>
           <div class="eq-box">
-            <span class="math" style="font-size:0.98rem;">
-              <span class="frac"><span class="num"><span class="v">&epsilon;</span><sup>3</sup></span><span class="den">1 &minus; <span class="v">&epsilon;</span></span></span>
-              =
-              <span class="frac"><span class="num">150 <span class="v ov">V</span><sub>o</sub> <span class="v">&mu;</span></span><span class="den"><span class="v">g</span>(<span class="v">&rho;</span><sub>p</sub> &minus; <span class="v">&rho;</span>) <span class="v">&phi;</span><sub>s</sub><sup>2</sup> <span class="v">D</span><sub>p</sub><sup>2</sup></span></span>
-            </span>
+            <span class="tex math">\frac{\Delta P}{L}=\frac{150\bar{V}_{o}\mu(1-\varepsilon)^{2}}{\phi_{s}^{2}D_{p}^{2}\varepsilon^{3}}\quad\Rightarrow\quad\frac{\varepsilon^{3}}{1-\varepsilon}=\frac{150\bar{V}_{o}\mu}{g(\rho_{p}-\rho)\phi_{s}^{2}D_{p}^{2}}</span>
           </div>
+
           <h3>Interactive Figure 7.11 &mdash; Bed Expansion in Particulate Fluidization:</h3>
           <div class="ctrl">
             <label>
               <span>Slide <span class="v ov">V</span><sub>0</sub> (0 &ndash; 16 mm&middot;s<sup>&minus;1</sup>)</span>
-              <span id="fig711-readout" class="badge b-blue">V̄<sub>0</sub> = 8.0 mm&middot;s<sup>&minus;1</sup></span>
+              <span id="fig711-readout" class="badge b-teal">V̄<sub>0</sub> = 8.0 mm&middot;s<sup>&minus;1</sup></span>
             </label>
             <input type="range" id="fig711-vo" min="0" max="16" step="0.2" value="8.0" oninput="updateFig711()">
           </div>
-          <svg id="fig711-svg" viewBox="0 0 390 190" style="width:100%; background:var(--surface-2); border:1px solid var(--border); border-radius:10px; margin-bottom:10px;">
-            <line x1="48" y1="155" x2="342" y2="155" stroke="currentColor" stroke-width="1.8"></line>
-            <line x1="48" y1="155" x2="48" y2="16" stroke="currentColor" stroke-width="1.8"></line>
-            <line x1="342" y1="155" x2="342" y2="16" stroke="currentColor" stroke-width="1.8"></line>
-            <text x="42" y="158" font-size="9" text-anchor="end" fill="currentColor">0</text>
-            <text x="42" y="130" font-size="9" text-anchor="end" fill="currentColor">0.2</text>
-            <text x="42" y="102" font-size="9" text-anchor="end" fill="currentColor">0.4</text>
-            <text x="42" y="75" font-size="9" text-anchor="end" fill="currentColor">0.6</text>
-            <text x="14" y="88" font-size="10" text-anchor="middle" fill="#2563eb" font-weight="bold" transform="rotate(-90 14,88)">ε³/(1−ε)</text>
-            <text x="348" y="158" font-size="9" text-anchor="start" fill="currentColor">0</text>
-            <text x="348" y="112" font-size="9" text-anchor="start" fill="currentColor">0.10</text>
-            <text x="348" y="65" font-size="9" text-anchor="start" fill="currentColor">0.20</text>
-            <text x="348" y="20" font-size="9" text-anchor="start" fill="currentColor">0.30</text>
-            <text x="380" y="88" font-size="10.5" text-anchor="middle" fill="#0d9488" font-style="italic" font-weight="bold" transform="rotate(-90 380,88)">L, m</text>
-            <text x="195" y="180" font-size="10.5" text-anchor="middle" fill="currentColor" font-weight="bold">V̄₀, mm·s⁻¹ (0 — 18)</text>
-            <polyline points="48,87.8 75.8,87.8 314.2,31.3" fill="none" stroke="#0d9488" stroke-width="2.5"></polyline>
-            <line x1="48" y1="155" x2="314.2" y2="61.9" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="6,4"></line>
-            <line id="fig711-line" x1="178.7" y1="16" x2="178.7" y2="155" stroke="#eab308" stroke-width="1.8"></line>
-            <circle id="fig711-dotL" cx="178.7" cy="63" r="5" fill="#0d9488" stroke="#fff" stroke-width="1.5"></circle>
-            <circle id="fig711-dotE" cx="178.7" cy="108" r="5" fill="#2563eb" stroke="#fff" stroke-width="1.5"></circle>
+          <svg id="fig711-svg" viewBox="0 0 400 198" class="svg-frame" style="margin-bottom:12px;">
+            <!-- Axes -->
+            <line x1="50" y1="160" x2="344" y2="160" stroke="currentColor" stroke-width="1.8"></line>
+            <line x1="50" y1="160" x2="50" y2="16" stroke="currentColor" stroke-width="1.8"></line>
+            <line x1="344" y1="160" x2="344" y2="16" stroke="currentColor" stroke-width="1.8"></line>
+            <!-- Subtle horizontal grid matching 0..0.30 m (right) and 0..1.5 (left, 0.6 at 0.12 m) -->
+            <line x1="50" y1="131.2" x2="344" y2="131.2" stroke="var(--border)" stroke-width="0.8"></line>
+            <line x1="50" y1="102.4" x2="344" y2="102.4" stroke="var(--border)" stroke-width="0.8"></line>
+            <line x1="50" y1="73.6" x2="344" y2="73.6" stroke="var(--border)" stroke-width="0.8"></line>
+            <line x1="50" y1="44.8" x2="344" y2="44.8" stroke="var(--border)" stroke-width="0.8"></line>
+            <!-- Left axis: ε³/(1-ε), 0.2 per 0.04 m (= 19.2 px per 0.2) -->
+            <text x="44" y="163" font-size="9" text-anchor="end" fill="currentColor">0</text>
+            <text x="44" y="143.8" font-size="9" text-anchor="end" fill="currentColor">0.2</text>
+            <text x="44" y="124.6" font-size="9" text-anchor="end" fill="currentColor">0.4</text>
+            <text x="44" y="105.4" font-size="9" text-anchor="end" fill="currentColor">0.6</text>
+            <text x="44" y="86.2" font-size="9" text-anchor="end" fill="currentColor">0.8</text>
+            <text x="14" y="92" font-size="10" text-anchor="middle" fill="var(--indigo)" font-weight="bold" transform="rotate(-90 14,92)">ε³/(1−ε)</text>
+            <!-- Right axis: L (m) 0 to 0.30 -->
+            <text x="350" y="163" font-size="9" text-anchor="start" fill="currentColor">0</text>
+            <text x="350" y="134.2" font-size="9" text-anchor="start" fill="currentColor">0.06</text>
+            <text x="350" y="105.4" font-size="9" text-anchor="start" fill="currentColor">0.12</text>
+            <text x="350" y="76.6" font-size="9" text-anchor="start" fill="currentColor">0.18</text>
+            <text x="350" y="47.8" font-size="9" text-anchor="start" fill="currentColor">0.24</text>
+            <text x="350" y="19" font-size="9" text-anchor="start" fill="currentColor">0.30</text>
+            <text x="387" y="92" font-size="10.5" text-anchor="middle" fill="var(--primary)" font-style="italic" font-weight="bold" transform="rotate(-90 387,92)">L, m</text>
+            <text x="197" y="186" font-size="10.5" text-anchor="middle" fill="currentColor" font-weight="bold">V̄₀, mm·s⁻¹ (0 — 18)</text>
+            <!-- Curves: L starts at 0.145 m (y=90.4) to V0=1.7 (x=77.8), then linear to 0.265 m (y=32.8) at V0=16 (x=311.3) -->
+            <polyline points="50,90.4 77.8,90.4 311.3,32.8" fill="none" stroke="var(--primary)" stroke-width="2.6"></polyline>
+            <!-- Theory line: ε³/(1-ε) = 0 at V0=0 to 0.825 (y=80.8) at V0=16 (x=311.3) -->
+            <line x1="50" y1="160" x2="311.3" y2="80.8" stroke="var(--indigo)" stroke-width="2.3" stroke-dasharray="6,4"></line>
+            <text x="242" y="48" font-size="10" fill="var(--primary)" font-weight="bold" font-style="italic">L (m)</text>
+            <text x="232" y="97" font-size="9.5" fill="var(--indigo)" font-weight="bold">Theory: ε³/(1−ε)</text>
+            <line id="fig711-line" x1="180.7" y1="16" x2="180.7" y2="160" stroke="var(--accent-bright)" stroke-width="1.8"></line>
+            <circle id="fig711-dotL" cx="180.7" cy="65" r="5" fill="var(--primary)" stroke="#fff" stroke-width="1.5"></circle>
+            <circle id="fig711-dotE" cx="180.7" cy="120" r="5" fill="var(--indigo)" stroke="#fff" stroke-width="1.5"></circle>
           </svg>
+
           <h3>Expanded Bed Height &amp; Lewis Correlation:</h3>
-          <div class="eq-box eq-gold">
-            <span class="math">
-              <span class="v">L</span> = <span class="v">L</span><sub>MF</sub>
-              <span class="frac"><span class="num">(1 &minus; <span class="v">&epsilon;</span><sub>MF</sub>)</span><span class="den">(1 &minus; <span class="v">&epsilon;</span>)</span></span>
-              &nbsp;&nbsp;|&nbsp;&nbsp;
-              <span class="frac"><span class="num"><span class="v ov">V</span><sub>o</sub></span><span class="den"><span class="v ov">V</span><sub>oMF</sub></span></span>
-              =
-              <span class="br">(</span><span class="frac"><span class="num"><span class="v">&epsilon;</span></span><span class="den"><span class="v">&epsilon;</span><sub>MF</sub></span></span><span class="br">)</span><sup><span class="v">m</span></sup>
-            </span>
+          <div class="eq-box eq-amber">
+            <span class="tex math">L=L_{MF}\frac{(1-\varepsilon_{MF})}{(1-\varepsilon)}\quad|\quad\frac{\bar{V}_{o}}{\bar{V}_{oMF}}=\lp\frac{\varepsilon}{\varepsilon_{MF}}\rp^{m}</span>
           </div>
+
           <h3>Interactive Figure 7.15 (<span class="v">m</span> vs. Re<sub>MF</sub>):</h3>
           <div class="ctrl">
             <label>
@@ -742,39 +953,43 @@
             </label>
             <input type="range" id="fig715-log" min="-1" max="3" step="0.001" value="0.423" oninput="updateFig715()">
           </div>
-          <svg id="fig715-svg" viewBox="0 0 380 175" style="width:100%; background:var(--surface-2); border:1px solid var(--border); border-radius:10px;">
-            <line x1="45" y1="145" x2="360" y2="145" stroke="currentColor" stroke-width="1.8"></line>
+          <svg id="fig715-svg" viewBox="0 0 385 178" class="svg-frame">
+            <line x1="45" y1="145" x2="362" y2="145" stroke="currentColor" stroke-width="1.8"></line>
             <line x1="45" y1="145" x2="45" y2="15" stroke="currentColor" stroke-width="1.8"></line>
-            <text x="200" y="168" font-size="10.5" text-anchor="middle" fill="currentColor" font-weight="bold">Re<tspan dy="2" font-size="8">MF</tspan><tspan dy="-2"> (log scale): 0.1 — 1 — 10 — 10² — 10³</tspan></text>
+            <text x="203" y="168" font-size="10.5" text-anchor="middle" fill="currentColor" font-weight="bold">Re<tspan dy="2" font-size="8">MF</tspan><tspan dy="-2"> (log scale): 0.1 — 1 — 10 — 10² — 10³</tspan></text>
             <text x="15" y="80" font-size="11" text-anchor="middle" fill="currentColor" font-style="italic" font-weight="bold" transform="rotate(-90 15,80)">m</text>
             <text x="38" y="148" font-size="9.5" text-anchor="end" fill="currentColor">2</text>
             <text x="38" y="105" font-size="9.5" text-anchor="end" fill="currentColor">3</text>
             <text x="38" y="61" font-size="9.5" text-anchor="end" fill="currentColor">4</text>
             <text x="38" y="20" font-size="9.5" text-anchor="end" fill="currentColor">5</text>
-            <path id="fig715-curve" fill="none" stroke="#2563eb" stroke-width="2.6"></path>
-            <circle id="fig715-dot" cx="157" cy="63" r="5.5" fill="#dc2626" stroke="#fff" stroke-width="1.5"></circle>
+            <path id="fig715-curve" fill="none" stroke="var(--indigo)" stroke-width="2.7"></path>
+            <circle id="fig715-dot" cx="157" cy="63" r="5.5" fill="var(--rose)" stroke="#fff" stroke-width="1.5"></circle>
           </svg>
         </div>
 
-        <div style="background:var(--surface-2); padding:18px; border-radius:12px; border:1px solid var(--border);">
-          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
-            <h3 style="margin:0;">Lewis Expansion Step-by-Step Solver</h3>
-            <button class="btn btn-gold" onclick="loadEx2()">Load Example 2</button>
+        <div class="ctrl-panel" style="margin-bottom:0;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:14px;">
+            <h3 style="margin:0;">Lewis Bed Expansion &amp; Height Solver</h3>
+            <button class="btn btn-amber" onclick="loadEx2()">Load Example 2</button>
           </div>
           <div class="grid-2" style="gap:10px;">
-            <div class="ctrl"><label><span class="v ov">V</span><sub>oMF</sub> (cm&middot;s<sup>&minus;1</sup>)</label><input type="number" id="c2-vomf" value="0.194" step="0.01" oninput="calcLewis()"></div>
-            <div class="ctrl"><label><span class="v">&epsilon;</span><sub>MF</sub></label><input type="number" id="c2-emf" value="0.40" step="0.01" oninput="calcLewis()"></div>
-            <div class="ctrl"><label>Bed Expansion (%)</label><input type="number" id="c2-exp" value="25" step="5" oninput="calcLewis()"></div>
-            <div class="ctrl"><label>Exponent <span class="v">m</span> (Fig. 7.15)</label><input type="number" id="c2-m" value="3.9" step="0.1" oninput="calcLewis()"></div>
+            <div class="ctrl"><label><span><span class="v ov">V</span><sub>oMF</sub> (cm&middot;s<sup>&minus;1</sup>)</span></label><input type="number" id="c2-vomf" value="0.194" step="0.01" oninput="calcLewis()"></div>
+            <div class="ctrl"><label><span><span class="v">&epsilon;</span><sub>MF</sub></span></label><input type="number" id="c2-emf" value="0.40" step="0.01" oninput="calcLewis()"></div>
+            <div class="ctrl"><label><span>Bed Expansion (%)</span></label><input type="number" id="c2-exp" value="25" step="5" oninput="calcLewis()"></div>
+            <div class="ctrl"><label><span>Exponent <span class="v">m</span> (Fig. 7.15)</span></label><input type="number" id="c2-m" value="3.9" step="0.1" oninput="calcLewis()"></div>
+            <div class="ctrl"><label><span>Min. Bed Height <span class="v">L</span><sub>MF</sub> (m)</span></label><input type="number" id="c2-lmf" value="1.00" step="0.1" oninput="calcLewis()"></div>
           </div>
-          <button class="btn btn-outline" style="margin-bottom:12px; width:100%;" onclick="syncMFromChart()">Sync Exponent m from Figure 7.15 Above</button>
+          <button class="btn btn-outline" style="margin:8px 0 12px; width:100%;" onclick="syncMFromChart()">Sync Exponent m from Figure 7.15 Above</button>
           <div id="c2-out"></div>
         </div>
       </div>
     </div>
 
     <div class="card">
-      <div class="banner"><span>Expanded Solid Beds &mdash; b. Bubbling Fluidization</span><span class="sec-pill">Bubbling</span></div>
+      <div class="sec-head">
+        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Expanded Solid Beds &mdash; b. Bubbling Fluidization</h2></div>
+        <span class="sec-pill">Bubbling</span>
+      </div>
       <div class="grid-2">
         <div>
           <ul class="clean" style="font-size:0.93rem;">
@@ -783,93 +998,101 @@
             <li><strong><span class="v ov">u</span><sub>b</sub>:</strong> Average bubble velocity</li>
           </ul>
           <div class="eq-box">
-            <div style="margin-bottom:6px;"><strong>Gas phase balance:</strong> <span class="math"><span class="v">A</span><sub>c</sub><span class="v ov">V</span><sub>o</sub> = <span class="v">f</span><sub>b</sub><span class="v ov">u</span><sub>b</sub><span class="v">A</span><sub>c</sub> + (1 &minus; <span class="v">f</span><sub>b</sub>)<span class="v ov">V</span><sub>oMF</sub><span class="v">A</span><sub>c</sub></span></div>
-            <div style="margin-bottom:6px;"><strong>Particle phase balance:</strong> <span class="math"><span class="v">L</span><sub>MF</sub> = <span class="v">L</span>(1 &minus; <span class="v">f</span><sub>b</sub>)</span></div>
-            <div><strong>Combined:</strong>
-              <span class="math">
-                <span class="frac"><span class="num"><span class="v">L</span></span><span class="den"><span class="v">L</span><sub>MF</sub></span></span>
-                =
-                <span class="frac"><span class="num"><span class="v ov">u</span><sub>b</sub> &minus; <span class="v ov">V</span><sub>oMF</sub></span><span class="den"><span class="v ov">u</span><sub>b</sub> &minus; <span class="v ov">V</span><sub>o</sub></span></span>
-              </span>
-            </div>
+            <div style="margin-bottom:6px;"><strong>Mass balance for the gas phase:</strong> <span class="tex math">A_{c}\bar{V}_{o}=f_{b}\bar{u}_{b}A_{c}+(1-f_{b})\bar{V}_{oMF}A_{c}</span></div>
+            <div style="margin-bottom:6px;"><strong>Balance for the particle phase:</strong> <span class="tex math">L_{MF}=L(1-f_{b})</span></div>
+            <div><strong>Combining the above equations:</strong> <span class="tex math">\frac{L}{L_{MF}}=\frac{\bar{u}_{b}-\bar{V}_{oMF}}{\bar{u}_{b}-\bar{V}_{o}}</span></div>
           </div>
           <div class="eq-box">
-            <span class="math" style="font-size:1rem;">
-              <span class="v">u</span><sub>b</sub> &cong; 0.71 <span class="sqrt"><span class="rad">&radic;</span><span class="body"><span class="v">g D</span><sub>b</sub></span></span>
-              &nbsp;&nbsp;|&nbsp;&nbsp;
-              <span class="v">D</span><sub>b</sub> =
-              <span class="frac"><span class="num">0.54</span><span class="den"><span class="v">g</span><sup>0.2</sup></span></span>
-              (<span class="v ov">V</span><sub>o</sub> &minus; <span class="v ov">V</span><sub>oMF</sub>)<sup>0.4</sup> (<span class="v">z</span> + 4 <span class="v">N</span><sup>&minus;0.5</sup>)<sup>0.8</sup>
-            </span>
+            <span class="tex math">u_{b}\cong 0.71\sqrt{gD_{b}}\quad|\quad D_{b}=\frac{0.54}{g^{0.2}}(\bar{V}_{o}-\bar{V}_{oMF})^{0.4}(z+4N^{-0.5})^{0.8}</span>
           </div>
-          <p style="font-size:0.86rem;" class="hi-blue"><em>z: level in bed, m &nbsp;|&nbsp; N: number of holes in distributor per unit area, m<sup>&minus;2</sup></em></p>
+          <p style="font-size:0.86rem;" class="hi-teal"><em>z: level in bed, m &nbsp;|&nbsp; N: number of holes in distributor per unit area, m<sup>&minus;2</sup></em></p>
+          <div style="margin-top:12px;">
+            <canvas id="bubCanvas" width="480" height="265"></canvas>
+            <div style="text-align:center; font-size:0.77rem; color:var(--muted); margin-top:6px;">
+              Live two-phase model synced with calculator: rising bubbles grow with vertical level <span class="v">z</span>
+            </div>
+          </div>
         </div>
 
-        <div style="background:var(--surface-2); padding:18px; border-radius:12px; border:1px solid var(--border);">
-          <h3 style="margin-top:0;">Bubbling Bed Expansion Calculator</h3>
+        <div class="ctrl-panel" style="margin-bottom:0;">
+          <h3 style="margin-top:0;">Bubbling Bed Height &amp; Expansion Calculator</h3>
           <div class="grid-2" style="gap:10px;">
-            <div class="ctrl"><label><span class="v ov">V</span><sub>o</sub> (m&middot;s<sup>&minus;1</sup>)</label><input type="number" id="c3-vo" value="0.25" step="0.01" oninput="calcBubbling()"></div>
-            <div class="ctrl"><label><span class="v ov">V</span><sub>oMF</sub> (m&middot;s<sup>&minus;1</sup>)</label><input type="number" id="c3-vomf" value="0.05" step="0.01" oninput="calcBubbling()"></div>
-            <div class="ctrl"><label>Level <span class="v">z</span> (m)</label><input type="number" id="c3-z" value="1.0" step="0.1" oninput="calcBubbling()"></div>
-            <div class="ctrl"><label>Distributor holes <span class="v">N</span> (m<sup>&minus;2</sup>)</label><input type="number" id="c3-n" value="100" step="10" oninput="calcBubbling()"></div>
+            <div class="ctrl"><label><span><span class="v ov">V</span><sub>o</sub> (m&middot;s<sup>&minus;1</sup>)</span></label><input type="number" id="c3-vo" value="0.25" step="0.01" oninput="calcBubbling()"></div>
+            <div class="ctrl"><label><span><span class="v ov">V</span><sub>oMF</sub> (m&middot;s<sup>&minus;1</sup>)</span></label><input type="number" id="c3-vomf" value="0.05" step="0.01" oninput="calcBubbling()"></div>
+            <div class="ctrl"><label><span>Level <span class="v">z</span> (m)</span></label><input type="number" id="c3-z" value="1.0" step="0.1" oninput="calcBubbling()"></div>
+            <div class="ctrl"><label><span>Distributor holes <span class="v">N</span> (m<sup>&minus;2</sup>)</span></label><input type="number" id="c3-n" value="100" step="10" oninput="calcBubbling()"></div>
+            <div class="ctrl"><label><span>Min. Bed Height <span class="v">L</span><sub>MF</sub> (m)</span></label><input type="number" id="c3-lmf" value="1.20" step="0.1" oninput="calcBubbling()"></div>
           </div>
-          <div id="c3-out"></div>
+          <div id="c3-out" style="margin-top:10px;"></div>
         </div>
       </div>
     </div>
 
     <div class="grid-2">
       <div class="card">
-        <div class="banner"><span>Solved Example 1 (Air @ 2 atm, 25 &deg;C)</span><span class="sec-pill">Example 1</span></div>
+        <div class="sec-head">
+          <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Solved Example 1 (Air @ 2 atm, 25 &deg;C)</h2></div>
+          <span class="sec-pill">Example 1</span>
+        </div>
         <p style="font-size:0.9rem;">
           <strong>Given:</strong> Solid particles: <span class="v">D</span><sub>p</sub> = 0.12 mm, <span class="v">&phi;</span><sub>s</sub> = 0.88, <span class="v">&rho;</span><sub>p</sub> = 1000 kg&middot;m<sup>&minus;3</sup>, <span class="v">m</span><sub>s</sub> = 300 kg, <span class="v">A</span><sub>c</sub> = 0.3 m<sup>2</sup>, <span class="v">&epsilon;</span><sub>MF</sub> = 0.42.<br>
-          <span class="hi-red">For air @ 2 atm, 25 &deg;C: <span class="v">&rho;</span> = 2.374 kg&middot;m<sup>&minus;3</sup>, <span class="v">&mu;</span> = 1.845 &times; 10<sup>&minus;5</sup> Pa&middot;s</span>
+          <span class="hi-rose">For air @ 2 atm, 25 &deg;C: <span class="v">&rho;</span> = 2.374 kg&middot;m<sup>&minus;3</sup>, <span class="v">&mu;</span> = 1.845 &times; 10<sup>&minus;5</sup> Pa&middot;s</span>
         </p>
-        <div class="step-box"><div class="st-title">Step 1 &mdash; Solids volume &amp; bed length</div><span class="tex math">V_{s}=\frac{m_{s}}{\rho_{P}}=0.3~\mathrm{m^{3}}\ \rightarrow\ L_{MF}=1.724~\mathrm{m}</span></div>
-        <div class="step-box"><div class="st-title">Step 2 &mdash; Pressure drop</div><span class="tex math">\frac{\Delta P}{L_{MF}}=(1-\varepsilon_{MF})(\rho_{P}-\rho)g\ \rightarrow\ \Delta P=0.0978\times10^{5}~\mathrm{Pa}</span></div>
-        <div class="step-box"><div class="st-title">Step 3a &mdash; Using Ergun equation</div><span class="tex math">\bar{V}_{oMF}=0.00503~\mathrm{m\cdot s^{-1}}</span></div>
-        <div class="step-box"><div class="st-title">Step 3b &mdash; Using Wen and Yu correlation</div><span class="tex math">\bar{V}_{oMF}=0.0046~\mathrm{m\cdot s^{-1}}</span></div>
+        <div style="margin:10px 0 12px;">
+          <canvas id="ex1Canvas" width="460" height="245"></canvas>
+        </div>
+        <div class="step-box"><div class="st-title">Step 1 &mdash; Solids volume &amp; bed length</div><span class="tex math">V_{s}=\frac{m_{s}}{\rho_{p}}=0.3~\mathrm{m^{3}}\ \rightarrow\ V_{s}=L_{MF}A_{c}(1-\varepsilon_{MF})\ \rightarrow\ L_{MF}=1.724~\mathrm{m}</span></div>
+        <div class="step-box"><div class="st-title">Step 2 &mdash; Pressure drop</div><span class="tex math">\frac{\Delta P}{L_{MF}}=(1-\varepsilon_{MF})(\rho_{p}-\rho)g\ \rightarrow\ \Delta P=0.0978\times 10^{5}~\mathrm{Pa}</span></div>
+        <div class="note" style="font-size:0.8rem;">Using <span class="v">g</span> = 9.80 m&middot;s<sup>&minus;2</sup> gives &Delta;P = 0.0978 &times; 10<sup>5</sup> Pa (matching lecture slides); with <span class="v">g</span> = 9.81 m&middot;s<sup>&minus;2</sup>, &Delta;P = 0.0979 &times; 10<sup>5</sup> Pa.</div>
+        <div class="step-box step-indigo"><div class="st-title">Step 3a &mdash; Using Ergun equation</div><span class="tex math">\bar{V}_{oMF}=0.00503~\mathrm{m\cdot s^{-1}}</span></div>
+        <div class="step-box step-amber"><div class="st-title">Step 3b &mdash; Using Wen and Yu correlation</div><span class="tex math">\bar{V}_{oMF}=0.0046~\mathrm{m\cdot s^{-1}}</span></div>
       </div>
 
       <div class="card">
-        <div class="banner"><span>Solved Example 2 (Glass Spheres in Water @ 20 &deg;C)</span><span class="sec-pill">Example 2</span></div>
+        <div class="sec-head">
+          <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Solved Example 2 (Glass Spheres in Water @ 20 &deg;C)</h2></div>
+          <span class="sec-pill">Example 2</span>
+        </div>
         <p style="font-size:0.9rem;">
           <strong>Given:</strong> Fluidized bed of glass spheres: <span class="v">D</span><sub>p</sub> = 1.1 mm, <span class="v">&phi;</span><sub>s</sub> = 1, <span class="v">&rho;</span><sub>p</sub> = 1.24 g&middot;cm<sup>&minus;3</sup>, <span class="v">&epsilon;</span><sub>MF</sub> = 0.40.<br>
-          <span class="hi-red">For water @ 20 &deg;C: <span class="v">&rho;</span> = 1 g&middot;cm<sup>&minus;3</sup>, <span class="v">&mu;</span> = 0.01 Poise</span>
+          <span class="hi-rose">For water @ 20 &deg;C: <span class="v">&rho;</span> = 1 g&middot;cm<sup>&minus;3</sup>, <span class="v">&mu;</span> = 0.01 Poise</span>
         </p>
-        <div class="step-box"><div class="st-title">Part 1 &mdash; Ergun equation &amp; Re</div><span class="tex math">\bar{V}_{oMF}=0.194~\mathrm{cm\cdot s^{-1}}\ \rightarrow\ \mathrm{Re}_{MF}=\frac{D_{p}\bar{V}_{oMF}\rho}{\mu}=2.65</span></div>
-        <div class="note"><strong>Numerical Note:</strong> Direct substitution of <span class="v">D</span><sub>p</sub> = 0.11 cm, <span class="v ov">V</span><sub>oMF</sub> = 0.194 cm&middot;s<sup>&minus;1</sup>, <span class="v">&rho;</span> = 1 g&middot;cm<sup>&minus;3</sup>, <span class="v">&mu;</span> = 0.01 Poise gives Re<sub>MF</sub> &approx; 2.13 (shifting <em>m</em> from &approx;3.9 to &approx;4.0 and final <span class="v ov">V</span><sub>o</sub> from 0.54 to &approx;0.55 cm&middot;s<sup>&minus;1</sup>).</div>
-        <div class="step-box"><div class="st-title">Part 2 &mdash; Voidage at 25% expansion</div><span class="tex math">L=1.25L_{MF}\ \rightarrow\ 1.25=\frac{1-0.4}{1-\varepsilon}\ \rightarrow\ \varepsilon=0.52</span></div>
-        <div class="step-box"><div class="st-title">Part 3 &mdash; Lewis correlation (Fig. 7.15)</div><span class="tex math">m\approx3.9\ \rightarrow\ \frac{\bar{V}_{o}}{0.194}=\lp\frac{0.52}{0.4}\rp^{3.9}\ \rightarrow\ \bar{V}_{o}=0.54~\mathrm{cm\cdot s^{-1}}</span></div>
+        <div style="margin:10px 0 12px;">
+          <canvas id="ex2Canvas" width="460" height="245"></canvas>
+        </div>
+        <div class="step-box"><div class="st-title">Part 1 &mdash; Ergun equation &amp; Re<sub>MF</sub></div><span class="tex math">\bar{V}_{oMF}=0.194~\mathrm{cm\cdot s^{-1}}\ \rightarrow\ \mathrm{Re}_{MF}=\frac{D_{p}\bar{V}_{oMF}\rho}{\mu}=2.65</span></div>
+        <div class="note" style="font-size:0.8rem;"><strong>Numerical Note:</strong> Direct CGS substitution (<span class="v">D</span><sub>p</sub> = 0.11 cm, <span class="v ov">V</span><sub>oMF</sub> = 0.194 cm&middot;s<sup>&minus;1</sup>, <span class="v">&rho;</span> = 1 g&middot;cm<sup>&minus;3</sup>, <span class="v">&mu;</span> = 0.01 Poise) yields Re<sub>MF</sub> &approx; 2.13 (shifting <em>m</em> from &approx;3.9 to &approx;4.0 and final <span class="v ov">V</span><sub>o</sub> from 0.54 to &approx;0.55 cm&middot;s<sup>&minus;1</sup>). Lecture slide values are preserved above.</div>
+        <div class="step-box step-indigo"><div class="st-title">Part 2 &mdash; Voidage at 25% expansion</div><span class="tex math">L=1.25L_{MF}\ \rightarrow\ 1.25=\frac{1-0.4}{1-\varepsilon}\ \rightarrow\ \varepsilon=0.52</span></div>
+        <div class="step-box step-amber"><div class="st-title">Part 3 &mdash; Lewis correlation (Fig. 7.15)</div><span class="tex math">m\approx 3.9\ \rightarrow\ \frac{\bar{V}_{o}}{0.194}=\lp\frac{0.52}{0.4}\rp^{3.9}\ \rightarrow\ \bar{V}_{o}=0.54~\mathrm{cm\cdot s^{-1}}</span></div>
       </div>
     </div>
   </section>
 
-  <!-- TAB 5 -->
+  <!-- ==================== TAB 5 ==================== -->
   <section id="tab-5" class="tab-panel">
     <div class="card">
-      <div class="banner">
-        <span>Ch 05 Concept Check Quiz</span>
+      <div class="sec-head">
+        <div class="sec-title-wrap"><span class="sec-bar"></span><h2>Ch 05 Concept Check Quiz</h2></div>
         <span id="quiz-score" class="sec-pill">Score: 0 / 15</span>
       </div>
       <div id="quiz-container"></div>
-      <button class="btn btn-gold" onclick="resetQuiz()">Reset Quiz</button>
+      <button class="btn btn-amber" onclick="resetQuiz()">Reset Quiz</button>
     </div>
   </section>
 </main>
 
 <div id="share-modal" class="modal-backdrop" onclick="if(event.target===this) closeShareModal()">
   <div class="modal-box">
-    <h2 style="margin-bottom:10px;">Offline Copy &amp; Home Screen Guide</h2>
+    <h2 style="margin-bottom:10px; color:var(--ink);">Offline Copy &amp; Home Screen Guide</h2>
     <p style="font-size:0.9rem; color:var(--muted); margin-bottom:12px;">
-      A clean, 100% offline copy (<strong>CHE303_Ch05_Fluidization_Interactive_Final.html</strong>) has been downloaded with zero external dependencies.
+      A clean, 100% offline copy (<strong>CHE303_Ch05_Fluidization_Interactive.html</strong>) has been downloaded with zero external dependencies.
     </p>
     <ol style="padding-left:20px; font-size:0.9rem; margin-bottom:16px;">
-      <li style="margin-bottom:6px;"><strong>Share with Instructor:</strong> Attach directly to Blackboard or Email, or host it free on <em>Netlify Drop / GitHub Pages</em> for a permanent shareable link.</li>
-      <li style="margin-bottom:6px;"><strong>Pin to iPad / iPhone Home Screen:</strong> Once opened via a web link in Safari, tap <strong>Share &rarr; Add to Home Screen</strong> to launch it like a native app.</li>
-      <li><strong>Offline Use:</strong> Works 100% offline in Chrome, Safari, or Edge.</li>
+      <li style="margin-bottom:6px;"><strong>GitHub Pages / Instructor Submission:</strong> Upload as <code>index.html</code> to GitHub Pages or attach directly to Blackboard / Email.</li>
+      <li style="margin-bottom:6px;"><strong>iPad / iPhone App Mode:</strong> Open the link in Safari and tap <strong>Share &rarr; Add to Home Screen</strong>.</li>
+      <li><strong>Full Offline Support:</strong> Runs natively in Chrome, Safari, and Edge without internet access.</li>
     </ol>
-    <button class="btn btn-gold" style="width:100%;" onclick="closeShareModal()">Got it</button>
+    <button class="btn btn-amber" style="width:100%;" onclick="closeShareModal()">Got it</button>
   </div>
 </div>
 
@@ -881,7 +1104,13 @@
 <script>
 const PRISTINE = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
 const SYM={phi:'φ',rho:'ρ',mu:'μ',varepsilon:'ε',Delta:'Δ',cong:'≅',approx:'≈',rightarrow:'→',Rightarrow:'⇒',times:'×',cdot:'·',uparrow:'↑',downarrow:'↓',equiv:'≡'};
-function mgrp(s,i){ if(s[i]!=='{') return [s[i],i+1]; let d=0,j=i; for(;j<s.length;j++){ if(s[j]==='{')d++; else if(s[j]==='}'){d--; if(!d)break;} } return [s.slice(i+1,j),j+1]; }
+
+function mgrp(s,i){
+  if(s[i]!=='{') return [s[i],i+1];
+  let d=0,j=i;
+  for(;j<s.length;j++){ if(s[j]==='{')d++; else if(s[j]==='}'){d--; if(!d)break;} }
+  return [s.slice(i+1,j),j+1];
+}
 function M(s,up){
   let o='',i=0;
   while(i<s.length){
@@ -895,7 +1124,7 @@ function M(s,up){
       else if(cmd==='sqrt'){ let [a,j]=mgrp(s,i); i=j; o+='<span class="sqrt"><span class="rad">√</span><span class="body">'+M(a,up)+'</span></span>'; }
       else if(cmd==='mathrm'){ let [a,j]=mgrp(s,i); i=j; o+='<span class="rm">'+M(a,true)+'</span>'; }
       else if(cmd==='lb'||cmd==='rb'||cmd==='lp'||cmd==='rp'){ o+='<span class="br">'+{lb:'[',rb:']',lp:'(',rp:')'}[cmd]+'</span>'; }
-      else if(cmd==='quad'){ o+='<span style="display:inline-block;width:1.4em"></span>'; }
+      else if(cmd==='quad'){ o+='<span style="display:inline-block;width:1.35em"></span>'; }
       else if(SYM[cmd]){ const x=SYM[cmd]; o+= (!up && 'φρμε'.includes(x)) ? '<span class="v">'+x+'</span>' : (/[≅≈→⇒≡×]/.test(x)&&!up ? '<span class="op">'+x+'</span>' : x); }
     }
     else if(c==='_'||c==='^'){
@@ -919,11 +1148,12 @@ function T(s){ return '<span class="math">'+M(s)+'</span>'; }
 function FX(s){ return s.replace(/([A-Za-zρφεμΔ])_([A-Za-z0-9]+)/g,'<span class="v">$1</span><sub>$2</sub>'); }
 function Q(s){ return s.split('$').map((p,k)=>k%2?T(p):FX(p)).join(''); }
 
+/* Theme & Offline Export */
 function toggleTheme() {
   const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
   document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
   document.getElementById('theme-btn').textContent = isDark ? '🌙 Dark Mode' : '☀️ Light Mode';
-  try { localStorage.setItem('che303_theme', isDark ? 'light' : 'dark'); } catch (e) {}
+  try { localStorage.setItem('che303_theme_v2', isDark ? 'light' : 'dark'); } catch (e) {}
 }
 
 function downloadForEmail() {
@@ -932,7 +1162,7 @@ function downloadForEmail() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'CHE303_Ch05_Fluidization_Interactive_Final.html';
+    a.download = 'CHE303_Ch05_Fluidization_Interactive.html';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
@@ -949,136 +1179,422 @@ function switchTab(id, btn) {
   btn.classList.add('active');
 }
 
+/* ==================== TAB 1: 3D FLUIDIZED BED SIMULATOR ==================== */
 const canvas = document.getElementById('bedCanvas');
 const ctx = canvas.getContext('2d');
-let simRatio = 0.30;
-const particles = Array.from({length: 150}, () => ({ x: 75 + Math.random() * 150, y: 250 + Math.random() * 75, r: 2.3 + Math.random() * 1.1 }));
-const bubbles = [{x: 120, y: 295, r: 10}, {x: 175, y: 255, r: 13}, {x: 145, y: 215, r: 15}];
+const PRESETS = {
+  ex1: { name: 'Air @ 2 atm + Catalyst', rhop: 1000, rho: 2.374, epsF: 0.40, epsMF: 0.42 },
+  ex2: { name: 'Water @ 20°C + Glass Spheres', rhop: 1240, rho: 1000, epsF: 0.38, epsMF: 0.40 },
+  sand: { name: 'Air @ 1 atm + Silica Sand', rhop: 2650, rho: 1.20, epsF: 0.40, epsMF: 0.43 }
+};
+const GG = 9.81;
+const PX_PER_M = 104; // 3.0 m = 312 px (y=360 down to y=48)
+const BOT_Y = 362;
+const TOP_Y = 44;
 
-function setSimVo(val) { document.getElementById('sim-vo').value = val; updateBedSim(); }
+let simRatio = 0.30;
+let manualH = false;
+
+const particles = Array.from({length: 340}, () => ({
+  x: 76 + Math.random() * 158,
+  u: Math.random(),
+  y: 340,
+  r: 2.2 + Math.random() * 1.15
+}));
+const bubbles = [
+  {x: 122, y: 310, r: 9},
+  {x: 178, y: 265, r: 12},
+  {x: 148, y: 225, r: 14},
+  {x: 192, y: 190, r: 10}
+];
+
+function getPreset() { return PRESETS[document.getElementById('sim-preset').value]; }
+function getSimGeom() {
+  const pr = getPreset();
+  const l = parseFloat(document.getElementById('sim-l').value);
+  const lmf = l * (1 - pr.epsF) / (1 - pr.epsMF);
+  const h = Math.max(parseFloat(document.getElementById('sim-h').value), lmf * 1.02);
+  return { pr, l, lmf, h };
+}
+
+function autoHForVo(vo, lmf) {
+  // Smooth physical expansion with velocity in regimes C-D
+  if (vo <= 1.10) return Math.min(2.80, Math.max(lmf * 1.05, lmf * 1.25));
+  const factor = 1.05 + (vo - 1.10) * 0.72;
+  return Math.min(2.80, Math.round(lmf * factor * 20) / 20);
+}
+
+function onVoSlide() {
+  manualH = false;
+  simRatio = parseFloat(document.getElementById('sim-vo').value);
+  const g0 = getSimGeom();
+  if (simRatio > 1.10 && simRatio <= 2.05) {
+    document.getElementById('sim-h').value = autoHForVo(simRatio, g0.lmf).toFixed(2);
+  }
+  updateBedSim();
+}
+
+function onLSlide() {
+  const g0 = getSimGeom();
+  const hSlider = document.getElementById('sim-h');
+  const hmin = Math.ceil(g0.lmf * 1.03 * 20) / 20;
+  hSlider.min = hmin.toFixed(2);
+  if (!manualH && simRatio > 1.10 && simRatio <= 2.05) {
+    hSlider.value = autoHForVo(simRatio, g0.lmf).toFixed(2);
+  } else if (parseFloat(hSlider.value) < hmin) {
+    hSlider.value = hmin.toFixed(2);
+  }
+  updateBedSim();
+}
+
+function onHSlide() {
+  manualH = true;
+  if (simRatio < 1.12 || simRatio > 2.05) {
+    document.getElementById('sim-vo').value = 1.45;
+  }
+  updateBedSim();
+}
+
+function setSimVo(val) {
+  manualH = false;
+  document.getElementById('sim-vo').value = val;
+  onVoSlide();
+}
+
 function updateBedSim() {
   simRatio = parseFloat(document.getElementById('sim-vo').value);
+  const g0 = getSimGeom();
+  const hs = document.getElementById('sim-h');
+  const hmin = Math.ceil(g0.lmf * 1.03 * 20) / 20;
+  hs.min = hmin.toFixed(2);
+  if (parseFloat(hs.value) < hmin) hs.value = hmin.toFixed(2);
+
+  const G = getSimGeom();
+  const fluid = simRatio >= 0.95;
+  const ent = simRatio > 2.05;
+  const activeH = simRatio < 0.95 ? G.l : (simRatio <= 1.10 ? G.lmf : G.h);
+  const eps = simRatio < 0.95 ? G.pr.epsF : Math.min(0.95, 1 - (1 - G.pr.epsMF) * G.lmf / activeH);
+  const dPmf = (1 - G.pr.epsMF) * (G.pr.rhop - G.pr.rho) * GG * G.lmf;
+  const dPperL = (1 - eps) * (G.pr.rhop - G.pr.rho) * GG;
+  const rhoBulk = (1 - eps) * G.pr.rhop + eps * G.pr.rho;
+  const staticHead = rhoBulk * GG * activeH;
+
+  document.getElementById('sim-l-out').textContent = G.l.toFixed(2) + ' m';
+  document.getElementById('sim-h-out').textContent = G.h.toFixed(2) + ' m';
   document.getElementById('sim-badge').innerHTML = FX(simRatio.toFixed(2) + ' × V_oMF');
+
+  // Highlight active regime button
+  const activeReg = simRatio < 0.95 ? 'A' : (simRatio <= 1.10 ? 'B' : (simRatio <= 1.65 ? 'C' : (simRatio <= 2.05 ? 'D' : 'E')));
+  ['A','B','C','D','E'].forEach(k => {
+    document.getElementById('reg-btn-' + k).classList.toggle('active', k === activeReg);
+  });
+
   const titleEl = document.getElementById('sim-title');
   const descEl = document.getElementById('sim-desc');
-  if (simRatio < 0.95) {
+  if (activeReg === 'A') {
     titleEl.innerHTML = FX('(A) Fixed Bed (V_o < V_oMF)');
-    descEl.innerHTML = FX('Fluid percolates through void spaces without disturbing the bed. No movement of particles; bed height remains constant at l.');
-  } else if (simRatio <= 1.10) {
+    descEl.innerHTML = FX('Fluid percolates through void spaces without moving particles; bed height stays fixed at l = ' + G.l.toFixed(2) + ' m.');
+  } else if (activeReg === 'B') {
     titleEl.innerHTML = FX('(B) Incipient / Minimum Fluidization (V_o = V_oMF)');
-    descEl.innerHTML = FX('Bed just begins to fluidize at height l_mf. Upward drag force balances solid weight minus buoyancy.');
-  } else if (simRatio <= 1.65) {
+    descEl.innerHTML = FX('Bed just begins to fluidize at height l_mf = ' + G.lmf.toFixed(2) + ' m. Upward drag force balances effective solid weight.');
+  } else if (activeReg === 'C') {
     titleEl.innerHTML = FX('(C) Aggregative / Bubbling Fluidization (V_oMF < V_o < u_t)');
-    descEl.innerHTML = FX('Expanded bed height (h_bed) with rising gas bubbles; rapid mixing of solids and high heat/mass transfer rates.');
-  } else if (simRatio <= 2.05) {
+    descEl.innerHTML = FX('Expanded bed height h_bed = ' + G.h.toFixed(2) + ' m with rising gas bubbles; rapid solids mixing and high heat/mass transfer.');
+  } else if (activeReg === 'D') {
     titleEl.innerHTML = FX('(D) Slugging (Narrow Beds)');
-    descEl.innerHTML = FX('Large gas slugs span the column cross-section, lifting pockets of solid particles upward.');
+    descEl.innerHTML = FX('Large gas slugs span the column cross-section at expanded height h_bed = ' + G.h.toFixed(2) + ' m, lifting pockets of particles.');
   } else {
     titleEl.innerHTML = FX('(E) Lean Phase / Pneumatic Transport (V_o > u_t)');
-    descEl.innerHTML = FX('Velocity exceeds terminal velocity u_t; particles are mobilized pneumatically and entrained out of the vessel.');
+    descEl.innerHTML = FX('Velocity exceeds terminal velocity u_t; particles are mobilized pneumatically and swept out of the vessel.');
   }
+
+  const teleEl = document.getElementById('sim-tele');
+  if (ent) {
+    teleEl.innerHTML = `<div class="tele-item" style="grid-column:1/-1;"><div class="t-lbl">Status</div><div class="t-val" style="color:var(--rose);">Bed Entrained (V<sub>o</sub> &gt; u<sub>t</sub>) &mdash; Particles exit the column</div></div>`;
+  } else {
+    const hLbl = activeReg === 'A' ? 'Fixed Height l' : (activeReg === 'B' ? 'Incipient l_mf' : 'Expanded h_bed');
+    teleEl.innerHTML = `
+      <div class="tele-item"><div class="t-lbl">${FX(hLbl)}</div><div class="t-val" style="color:var(--primary);">${activeH.toFixed(2)} m</div></div>
+      <div class="tele-item"><div class="t-lbl">Voidage &epsilon;</div><div class="t-val">${eps.toFixed(3)}</div></div>
+      <div class="tele-item"><div class="t-lbl">${fluid ? '&Delta;P (Constant)' : '&Delta;P (Fixed Bed)'}</div><div class="t-val">${fluid ? (dPmf/1000).toFixed(2) + ' kPa' : '&lt; ' + (dPmf/1000).toFixed(2) + ' kPa'}</div></div>
+      <div class="tele-item"><div class="t-lbl">&Delta;P / L</div><div class="t-val">${fluid ? dPperL.toFixed(0) + ' Pa&middot;m<sup>&minus;1</sup>' : 'Rises w/ V₀'}</div></div>
+      <div class="tele-item"><div class="t-lbl">Bulk &rho;<sub>bulk</sub></div><div class="t-val">${rhoBulk.toFixed(0)} kg&middot;m<sup>&minus;3</sup></div></div>
+      <div class="tele-item"><div class="t-lbl">Static Head &rho;gh</div><div class="t-val" style="color:var(--accent);">${(staticHead/1000).toFixed(2)} kPa</div></div>
+    `;
+  }
+  document.getElementById('sim-footnote').innerHTML = FX(G.pr.name + ' | ε_MF = ' + G.pr.epsMF + ', l_mf = ' + G.lmf.toFixed(2) + ' m | Solids mass conserved: L·(1−ε) = const.');
 }
 
 function animateBed() {
   if (!canvas.offsetParent) { requestAnimationFrame(animateBed); return; }
   const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
   ctx.clearRect(0, 0, canvas.width, canvas.height);
-  const cylGrad = ctx.createLinearGradient(65, 0, 235, 0);
+
+  // Cylindrical vessel shading
+  const cylGrad = ctx.createLinearGradient(70, 0, 240, 0);
   if (isDark) {
-    cylGrad.addColorStop(0, 'rgba(30,58,95,0.45)'); cylGrad.addColorStop(0.35, 'rgba(148,163,184,0.12)');
-    cylGrad.addColorStop(0.7, 'rgba(30,58,95,0.28)'); cylGrad.addColorStop(1, 'rgba(15,23,42,0.55)');
+    cylGrad.addColorStop(0, 'rgba(15, 118, 110, 0.25)');
+    cylGrad.addColorStop(0.32, 'rgba(204, 251, 241, 0.08)');
+    cylGrad.addColorStop(0.72, 'rgba(15, 118, 110, 0.16)');
+    cylGrad.addColorStop(1, 'rgba(6, 19, 22, 0.55)');
   } else {
-    cylGrad.addColorStop(0, 'rgba(148,163,184,0.28)'); cylGrad.addColorStop(0.32, 'rgba(255,255,255,0.75)');
-    cylGrad.addColorStop(0.75, 'rgba(203,213,225,0.25)'); cylGrad.addColorStop(1, 'rgba(100,116,139,0.32)');
+    cylGrad.addColorStop(0, 'rgba(15, 118, 110, 0.16)');
+    cylGrad.addColorStop(0.30, 'rgba(255, 255, 255, 0.82)');
+    cylGrad.addColorStop(0.75, 'rgba(204, 251, 241, 0.28)');
+    cylGrad.addColorStop(1, 'rgba(15, 41, 47, 0.22)');
   }
-  ctx.fillStyle = cylGrad; ctx.fillRect(65, 36, 170, 294);
-  ctx.beginPath(); ctx.ellipse(150, 36, 85, 13, 0, 0, Math.PI * 2);
-  ctx.fillStyle = isDark ? 'rgba(30,41,59,0.7)' : 'rgba(226,232,240,0.7)'; ctx.fill();
-  ctx.strokeStyle = isDark ? '#94a3b8' : '#0b2545'; ctx.lineWidth = 2.4; ctx.stroke();
-  ctx.beginPath(); ctx.moveTo(65, 36); ctx.lineTo(65, 330); ctx.moveTo(235, 36); ctx.lineTo(235, 330); ctx.stroke();
-  ctx.beginPath(); ctx.ellipse(150, 330, 85, 13, 0, 0, Math.PI * 2);
-  ctx.fillStyle = isDark ? '#334155' : '#cbd5e1'; ctx.fill(); ctx.setLineDash([5, 4]); ctx.stroke(); ctx.setLineDash([]);
+  ctx.fillStyle = cylGrad;
+  ctx.fillRect(70, TOP_Y, 170, BOT_Y - TOP_Y);
 
-  let bedTop = 248;
-  if (simRatio >= 0.95 && simRatio <= 1.10) bedTop = 224;
-  else if (simRatio > 1.10 && simRatio <= 1.65) bedTop = 172;
-  else if (simRatio > 1.65 && simRatio <= 2.05) bedTop = 112;
-  else if (simRatio > 2.05) bedTop = 44;
+  // Top & Bottom ellipses and walls
+  const wallColor = isDark ? '#5eead4' : '#0f292f';
+  ctx.beginPath(); ctx.ellipse(155, TOP_Y, 85, 13, 0, 0, Math.PI * 2);
+  ctx.fillStyle = isDark ? 'rgba(22, 43, 49, 0.75)' : 'rgba(226, 241, 239, 0.8)'; ctx.fill();
+  ctx.strokeStyle = wallColor; ctx.lineWidth = 2.2; ctx.stroke();
 
-  ctx.strokeStyle = '#dc2626'; ctx.fillStyle = '#dc2626'; ctx.lineWidth = 1.6;
-  ctx.beginPath(); ctx.moveTo(38, 326); ctx.lineTo(38, bedTop + 4); ctx.moveTo(30, 330); ctx.lineTo(46, 330); ctx.moveTo(30, bedTop); ctx.lineTo(46, bedTop); ctx.stroke();
-  ctx.beginPath(); ctx.moveTo(38, bedTop); ctx.lineTo(34, bedTop + 7); ctx.lineTo(42, bedTop + 7); ctx.fill();
-  ctx.beginPath(); ctx.moveTo(38, 330); ctx.lineTo(34, 323); ctx.lineTo(42, 323); ctx.fill();
-  const midY = (330 + bedTop) / 2 + 4;
-  ctx.font = 'italic bold 14px Georgia, serif';
-  if (simRatio < 0.95) ctx.fillText('l', 18, midY);
-  else if (simRatio <= 1.10) { ctx.fillText('l', 11, midY); ctx.font = 'bold 9.5px Georgia, serif'; ctx.fillText('mf', 17, midY + 4); }
-  else ctx.fillText('L', 16, midY);
+  ctx.beginPath(); ctx.moveTo(70, TOP_Y); ctx.lineTo(70, BOT_Y); ctx.moveTo(240, TOP_Y); ctx.lineTo(240, BOT_Y); ctx.stroke();
+
+  // Distributor plate
+  ctx.beginPath(); ctx.ellipse(155, BOT_Y, 85, 13, 0, 0, Math.PI * 2);
+  ctx.fillStyle = isDark ? '#1e3a40' : '#cbe0dd'; ctx.fill();
+  ctx.setLineDash([5, 4]); ctx.stroke(); ctx.setLineDash([]);
+
+  // Scale ruler 0.0 to 3.0 m on right side
+  ctx.fillStyle = isDark ? '#93b3b8' : '#526b70';
+  ctx.strokeStyle = ctx.fillStyle; ctx.lineWidth = 1; ctx.font = 'bold 9.5px system-ui';
+  for (let k = 0; k <= 6; k++) {
+    const valM = k * 0.5;
+    const ty = BOT_Y - valM * PX_PER_M;
+    ctx.beginPath(); ctx.moveTo(240, ty); ctx.lineTo(247, ty); ctx.stroke();
+    ctx.fillText(valM.toFixed(1) + ' m', 251, ty + 3);
+  }
+
+  const G = getSimGeom();
+  const activeH = simRatio < 0.95 ? G.l : (simRatio <= 1.10 ? G.lmf : G.h);
+  const bedPx = Math.min(BOT_Y - TOP_Y - 12, activeH * PX_PER_M);
+  const bedTop = simRatio > 2.05 ? TOP_Y + 8 : BOT_Y - bedPx;
+
+  // Bed height reference line & dimension arrow on left
+  const dimCol = isDark ? '#fb7185' : '#be123c';
+  if (simRatio <= 2.05) {
+    ctx.setLineDash([4, 3]); ctx.strokeStyle = dimCol; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(70, bedTop); ctx.lineTo(240, bedTop); ctx.stroke(); ctx.setLineDash([]);
+
+    ctx.strokeStyle = dimCol; ctx.fillStyle = dimCol; ctx.lineWidth = 1.8;
+    ctx.beginPath();
+    ctx.moveTo(46, BOT_Y - 3); ctx.lineTo(46, bedTop + 3);
+    ctx.moveTo(38, BOT_Y); ctx.lineTo(54, BOT_Y);
+    ctx.moveTo(38, bedTop); ctx.lineTo(54, bedTop);
+    ctx.stroke();
+
+    ctx.beginPath(); ctx.moveTo(46, bedTop); ctx.lineTo(42, bedTop + 7); ctx.lineTo(50, bedTop + 7); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(46, BOT_Y); ctx.lineTo(42, BOT_Y - 7); ctx.lineTo(50, BOT_Y - 7); ctx.fill();
+
+    const midY = (BOT_Y + bedTop) / 2;
+    ctx.font = 'italic bold 14px Georgia, serif';
+    if (simRatio < 0.95) ctx.fillText('l', 18, midY - 2);
+    else if (simRatio <= 1.10) { ctx.fillText('l', 11, midY - 2); ctx.font = 'bold 9.5px Georgia, serif'; ctx.fillText('mf', 17, midY + 2); }
+    else { ctx.fillText('h', 9, midY - 2); ctx.font = 'bold 9px Georgia, serif'; ctx.fillText('bed', 16, midY + 2); }
+    ctx.font = 'bold 9.5px system-ui';
+    ctx.fillText(activeH.toFixed(2) + 'm', 6, midY + 15);
+  }
+
+  // Particles
+  const nP = Math.min(particles.length, Math.round(G.l * 210));
+  const rowsP = Math.ceil(nP / 15);
+  const spanP = Math.max(bedPx - 10, 10);
+  const pCol = simRatio < 0.95 ? '#4338ca' : (simRatio <= 1.10 ? '#059669' : (simRatio <= 2.05 ? '#d97706' : '#e11d48'));
 
   particles.forEach((p, idx) => {
-    if (simRatio < 0.95) { p.y = 250 + (idx % 10) * 7.6; p.x = 74 + Math.floor(idx / 10) * 10.6; }
-    else if (simRatio <= 2.05) {
-      const jit = (simRatio - 0.85) * 2.5;
-      p.x += (Math.random() - 0.5) * jit * 2.4; p.y += (Math.random() - 0.5) * jit * 2.4;
-      if (p.x < 72) p.x = 74; if (p.x > 228) p.x = 226; if (p.y > 322) p.y = 320; if (p.y < bedTop + 4) p.y = bedTop + 6;
+    if (idx >= nP) return;
+    if (simRatio <= 2.05) {
+      if (simRatio < 0.95) {
+        p.x = 79 + (idx % 15) * 10.8;
+        p.u = (Math.floor(idx / 15) + 0.5) / rowsP;
+      } else {
+        const j = (simRatio - 0.85) * 2.5;
+        p.x = Math.min(231, Math.max(79, p.x + (Math.random() - 0.5) * j * 2.5));
+        p.u = Math.min(1, Math.max(0, p.u + (Math.random() - 0.5) * 0.045 * j));
+      }
+      p.y = BOT_Y - 7 - p.u * spanP;
     } else {
-      p.y -= 2.4 + Math.random() * 1.8; p.x += (Math.random() - 0.5) * 2.0;
-      if (p.y < 36) p.y = 322; if (p.x < 72) p.x = 76; if (p.x > 228) p.x = 224;
+      p.y -= 2.6 + Math.random() * 2.0;
+      p.x += (Math.random() - 0.5) * 2.2;
+      if (p.y < TOP_Y) p.y = BOT_Y - 8;
+      if (p.x < 77) p.x = 82;
+      if (p.x > 233) p.x = 228;
     }
     ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-    ctx.fillStyle = simRatio < 0.95 ? '#2563eb' : (simRatio <= 1.10 ? '#16a34a' : (simRatio <= 2.05 ? '#e11d48' : '#f59e0b'));
-    ctx.fill();
+    ctx.fillStyle = pCol; ctx.fill();
   });
 
+  // Gas bubbles / Slugs
   if (simRatio > 1.10 && simRatio <= 2.05) {
     bubbles.forEach(b => {
-      b.y -= (simRatio > 1.65 ? 1.9 : 1.15);
-      if (b.y < bedTop + 14) b.y = 315;
-      const rad = simRatio > 1.65 ? b.r * 2.2 : b.r;
+      b.y -= (simRatio > 1.65 ? 2.0 : 1.2);
+      if (b.y < bedTop + 16) b.y = BOT_Y - 16;
+      const rad = simRatio > 1.65 ? Math.min(34, b.r * 2.3) : b.r;
       ctx.beginPath(); ctx.arc(b.x, b.y, rad, 0, Math.PI * 2);
-      ctx.fillStyle = isDark ? 'rgba(226,232,240,0.8)' : 'rgba(255,255,255,0.88)'; ctx.fill();
-      ctx.strokeStyle = '#64748b'; ctx.lineWidth = 1; ctx.stroke();
+      ctx.fillStyle = isDark ? 'rgba(204, 251, 241, 0.72)' : 'rgba(255, 255, 255, 0.88)';
+      ctx.fill();
+      ctx.strokeStyle = isDark ? '#5eead4' : '#0f766e'; ctx.lineWidth = 1.2; ctx.stroke();
     });
   }
 
+  // Upward fluid arrows
   const arrLen = 14 + simRatio * 10;
-  ctx.strokeStyle = '#2563eb'; ctx.fillStyle = '#2563eb'; ctx.lineWidth = 2.2;
-  [112, 150, 188].forEach(ax => {
-    ctx.beginPath(); ctx.moveTo(ax, 378); ctx.lineTo(ax, 378 - arrLen); ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(ax, 374 - arrLen); ctx.lineTo(ax - 4, 381 - arrLen); ctx.lineTo(ax + 4, 381 - arrLen); ctx.fill();
+  const flCol = isDark ? '#2dd4bf' : '#0f766e';
+  ctx.strokeStyle = flCol; ctx.fillStyle = flCol; ctx.lineWidth = 2.2;
+  [115, 155, 195].forEach(ax => {
+    ctx.beginPath(); ctx.moveTo(ax, 412); ctx.lineTo(ax, 412 - arrLen); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(ax, 408 - arrLen); ctx.lineTo(ax - 4, 415 - arrLen); ctx.lineTo(ax + 4, 415 - arrLen); ctx.fill();
   });
-  ctx.font = 'bold 11px system-ui'; ctx.fillText('Gas or Liquid Flow', 100, 388);
+  ctx.font = 'bold 11px system-ui';
+  ctx.fillText('Gas or Liquid Flow', 104, 425);
   requestAnimationFrame(animateBed);
 }
 
-const behList = [
-  { cap: '1. Light objects float on top of the bed (objects less dense than the bulk density of the fluidized bed).', svg: `<defs><linearGradient id="cG1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fcd34d"/><stop offset="50%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient></defs><rect x="105" y="45" width="130" height="150" fill="url(#cG1)" stroke="#0b2545" stroke-width="2.2"/><ellipse cx="170" cy="45" rx="65" ry="12" fill="#e2e8f0" stroke="#0b2545" stroke-width="2.2"/><ellipse cx="170" cy="195" rx="65" ry="12" fill="#cbd5e1" stroke="#0b2545" stroke-width="2" stroke-dasharray="4,3"/><rect x="142" y="64" width="56" height="32" rx="4" fill="#38bdf8" stroke="#0b2545" stroke-width="2"/><text x="170" y="84" font-size="10.5" text-anchor="middle" fill="#0b2545" font-weight="bold">Floats</text><text x="170" y="145" font-size="11.5" text-anchor="middle" fill="#78350f" font-weight="bold">Fluidized Bed</text>` },
-  { cap: '2. The free surface stays horizontal even when the cylindrical vessel is tilted.', svg: `<g transform="rotate(-22 170 125)"><rect x="120" y="38" width="100" height="155" fill="none" stroke="#0b2545" stroke-width="2.4"/><ellipse cx="170" cy="38" rx="50" ry="10" fill="#e2e8f0" stroke="#0b2545" stroke-width="2"/></g><polygon points="104,108 197,108 214,154 123,189" fill="#fde68a" stroke="#0b2545" stroke-width="1.5"/><line x1="82" y1="108" x2="232" y2="108" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5,3"/><text x="170" y="24" font-size="11.5" text-anchor="middle" fill="#dc2626" font-weight="bold">Surface remains horizontal</text>` },
-  { cap: '3. Solids can flow / gush out through an opening in the vessel wall just like a liquid.', svg: `<rect x="78" y="42" width="110" height="155" fill="#fde68a" stroke="#0b2545" stroke-width="2.2"/><ellipse cx="133" cy="42" rx="55" ry="11" fill="#e2e8f0" stroke="#0b2545" stroke-width="2.2"/><rect x="184" y="120" width="10" height="16" fill="#f8fafc"/><path d="M188,128 Q242,130 264,198" fill="none" stroke="#b45309" stroke-width="7" stroke-dasharray="4,4"/><text x="255" y="114" font-size="11" text-anchor="middle" fill="#b45309" font-weight="bold">Solids gush out</text>` },
-  { cap: '4. Levels between two connected similar fluidized beds equalize their static pressure heads.', svg: `<rect x="65" y="55" width="76" height="140" fill="#fde68a" stroke="#0b2545" stroke-width="2.2"/><ellipse cx="103" cy="55" rx="38" ry="8" fill="#e2e8f0" stroke="#0b2545" stroke-width="2"/><rect x="199" y="55" width="76" height="140" fill="#fde68a" stroke="#0b2545" stroke-width="2.2"/><ellipse cx="237" cy="55" rx="38" ry="8" fill="#e2e8f0" stroke="#0b2545" stroke-width="2"/><rect x="141" y="138" width="58" height="24" fill="#fde68a" stroke="#0b2545" stroke-width="2"/><line x1="52" y1="92" x2="288" y2="92" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="5,3"/><text x="170" y="34" font-size="11.5" text-anchor="middle" fill="#2563eb" font-weight="bold">Equalized Levels</text>` },
-  { cap: '5. Due to gravity, fluidized beds have a static pressure head given by Δp = ρgh.', svg: `<rect x="92" y="45" width="100" height="150" fill="#fde68a" stroke="#0b2545" stroke-width="2.2"/><ellipse cx="142" cy="45" rx="50" ry="10" fill="#e2e8f0" stroke="#0b2545" stroke-width="2"/><path d="M192,95 L234,95 L234,182 L192,182" fill="none" stroke="#2563eb" stroke-width="3"/><text x="275" y="142" font-size="12.5" text-anchor="middle" fill="#2563eb" font-weight="bold">Δp = ρgh</text>` }
-];
-function selectBehavior(idx, btn) {
-  btn.parentElement.querySelectorAll('button').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  document.getElementById('beh-caption').textContent = behList[idx].cap;
-  document.getElementById('beh-svg').innerHTML = behList[idx].svg;
+/* ==================== TAB 2: LIQUID-LIKE BEHAVIOR & HEAD (h) ==================== */
+let activeBehIdx = 0;
+
+function renderBehaviorSVG(idx) {
+  const h = parseFloat(document.getElementById('beh-h').value) || 1.0;
+  const rho = parseFloat(document.getElementById('beh-rho').value) || 581;
+  const tilt = parseFloat(document.getElementById('beh-tilt').value) || 22;
+  const dP_kPa = (rho * GG * h) / 1000;
+
+  document.getElementById('beh-h-val').textContent = h.toFixed(2) + ' m';
+  document.getElementById('beh-h-out').innerHTML = '&Delta;p = ' + dP_kPa.toFixed(2) + ' kPa (' + (rho * GG * h).toFixed(0) + ' Pa)';
+  document.getElementById('beh-tilt-val').textContent = tilt + '°';
+
+  const hp = Math.max(26, (h / 3.0) * 155);
+  const yTop = 212 - hp;
+
+  const caps = [
+    '1. Light objects float on top of the bed (objects less dense than the bulk density of the fluidized bed, ρ = ' + rho + ' kg·m⁻³).',
+    '2. Even when the vessel is tilted by ' + tilt + '°, the fluidized bed surface stays strictly horizontal like a liquid.',
+    '3. Solid particles flow / gush out through a side opening under static pressure head (h = ' + h.toFixed(2) + ' m).',
+    '4. Levels between two connected similar fluidized beds automatically equalize to balance their static pressure heads (h = ' + h.toFixed(2) + ' m).',
+    '5. Static pressure head due to gravity: Δp = ρgh = ' + rho + ' × 9.81 × ' + h.toFixed(2) + ' = ' + dP_kPa.toFixed(2) + ' kPa.'
+  ];
+  document.getElementById('beh-caption').textContent = caps[idx];
+
+  const svgs = [
+    // 0: Float
+    `<rect x="115" y="42" width="130" height="170" fill="none" class="svg-wall" stroke-width="2.2"/>
+     <rect x="116" y="${yTop}" width="128" height="${hp}" class="svg-sand" opacity="0.88"/>
+     <ellipse cx="180" cy="42" rx="65" ry="11" class="svg-cap svg-wall" stroke-width="2"/>
+     <ellipse cx="180" cy="212" rx="65" ry="11" class="svg-cap svg-wall" stroke-width="2" stroke-dasharray="4,3"/>
+     <rect x="152" y="${Math.max(48, yTop - 14)}" width="56" height="30" rx="5" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+     <text x="180" y="${Math.max(48, yTop - 14) + 19}" font-size="10.5" text-anchor="middle" fill="#ffffff" font-weight="bold">Floats</text>
+     <text x="180" y="244" font-size="11" text-anchor="middle" class="svg-ink" font-weight="bold">Bed Height h = ${h.toFixed(2)} m</text>`,
+    // 1: Horizontal surface in tilted bed
+    `<g transform="rotate(${-tilt} 180 140)">
+       <rect x="130" y="42" width="100" height="165" fill="none" class="svg-wall" stroke-width="2.4"/>
+       <ellipse cx="180" cy="42" rx="50" ry="10" class="svg-cap svg-wall" stroke-width="2"/>
+       <clipPath id="tiltClip"><rect x="131" y="43" width="98" height="163"/></clipPath>
+       <rect x="40" y="${Math.max(102, 165 - hp * 0.45)}" width="280" height="160" class="svg-sand" opacity="0.88" clip-path="url(#tiltClip)" transform="rotate(${tilt} 180 140)"/>
+     </g>
+     <line x1="72" y1="${Math.max(102, 165 - hp * 0.45)}" x2="288" y2="${Math.max(102, 165 - hp * 0.45)}" stroke="var(--rose)" stroke-width="2.2" stroke-dasharray="6,3"/>
+     <text x="180" y="24" font-size="11.5" text-anchor="middle" fill="var(--rose)" font-weight="bold">Horizontal Surface (Tilt: ${tilt}°)</text>`,
+    // 2: Flow through opening
+    `<rect x="82" y="44" width="110" height="168" fill="none" class="svg-wall" stroke-width="2.2"/>
+     <rect x="83" y="${yTop}" width="108" height="${hp}" class="svg-sand" opacity="0.88"/>
+     <ellipse cx="137" cy="44" rx="55" ry="10" class="svg-cap svg-wall" stroke-width="2"/>
+     <rect x="189" y="168" width="8" height="16" fill="var(--surface-2)"/>
+     <path d="M192,176 Q${232 + h * 12},178 ${256 + h * 15},235" fill="none" stroke="var(--accent)" stroke-width="7" stroke-dasharray="5,4"/>
+     <text x="270" y="158" font-size="11" text-anchor="middle" fill="var(--accent)" font-weight="bold">Solids gush out</text>
+     <text x="137" y="242" font-size="10.5" text-anchor="middle" class="svg-ink" font-weight="bold">h = ${h.toFixed(2)} m</text>`,
+    // 3: Levels equalize
+    `<rect x="64" y="52" width="76" height="158" fill="none" class="svg-wall" stroke-width="2.2"/>
+     <rect x="220" y="52" width="76" height="158" fill="none" class="svg-wall" stroke-width="2.2"/>
+     <rect x="65" y="${yTop}" width="74" height="${hp}" class="svg-sand" opacity="0.88"/>
+     <rect x="221" y="${yTop}" width="74" height="${hp}" class="svg-sand" opacity="0.88"/>
+     <rect x="140" y="164" width="80" height="22" class="svg-sand svg-wall" stroke-width="2"/>
+     <ellipse cx="102" cy="52" rx="38" ry="8" class="svg-cap svg-wall" stroke-width="2"/>
+     <ellipse cx="258" cy="52" rx="38" ry="8" class="svg-cap svg-wall" stroke-width="2"/>
+     <line x1="48" y1="${yTop}" x2="312" y2="${yTop}" stroke="var(--indigo)" stroke-width="2.2" stroke-dasharray="5,3"/>
+     <text x="180" y="30" font-size="11.5" text-anchor="middle" fill="var(--indigo)" font-weight="bold">Equalized Levels (h = ${h.toFixed(2)} m)</text>`,
+    // 4: Static pressure head Δp = ρgh
+    `<rect x="92" y="42" width="102" height="170" fill="none" class="svg-wall" stroke-width="2.2"/>
+     <rect x="93" y="${yTop}" width="100" height="${hp}" class="svg-sand" opacity="0.88"/>
+     <ellipse cx="143" cy="42" rx="51" ry="10" class="svg-cap svg-wall" stroke-width="2"/>
+     <ellipse cx="143" cy="212" rx="51" ry="10" class="svg-cap svg-wall" stroke-width="2" stroke-dasharray="4,3"/>
+     <!-- Left dimension line for h -->
+     <line x1="68" y1="${yTop}" x2="68" y2="212" stroke="var(--rose)" stroke-width="2"/>
+     <line x1="60" y1="${yTop}" x2="76" y2="${yTop}" stroke="var(--rose)" stroke-width="1.8"/>
+     <line x1="60" y1="212" x2="76" y2="212" stroke="var(--rose)" stroke-width="1.8"/>
+     <text x="36" y="${(yTop + 212)/2 + 4}" font-size="11.5" text-anchor="middle" fill="var(--rose)" font-weight="bold">h=${h.toFixed(2)}m</text>
+     <!-- Right manometer -->
+     <path d="M194,${yTop + 4} L232,${yTop + 4} L232,202 L194,202" fill="none" stroke="var(--indigo)" stroke-width="3"/>
+     <line x1="194" y1="${yTop + 4}" x2="255" y2="${yTop + 4}" stroke="var(--indigo)" stroke-width="1.2" stroke-dasharray="3,3"/>
+     <line x1="194" y1="202" x2="255" y2="202" stroke="var(--indigo)" stroke-width="1.2" stroke-dasharray="3,3"/>
+     <text x="295" y="${(yTop + 206)/2 - 4}" font-size="12" text-anchor="middle" fill="var(--indigo)" font-weight="bold">Δp = ρgh</text>
+     <text x="295" y="${(yTop + 206)/2 + 14}" font-size="11.5" text-anchor="middle" fill="var(--primary)" font-weight="bold">${dP_kPa.toFixed(2)} kPa</text>`
+  ];
+  document.getElementById('beh-svg').innerHTML = svgs[idx];
 }
 
+function selectBehavior(idx, btn) {
+  activeBehIdx = idx;
+  document.querySelectorAll('#tab-2 .btn-outline').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  renderBehaviorSVG(idx);
+}
+function onBehHeadInput() {
+  if (activeBehIdx === 1) selectBehavior(4, document.getElementById('beh-b4'));
+  else renderBehaviorSVG(activeBehIdx);
+}
+function onBehTiltInput() {
+  selectBehavior(1, document.getElementById('beh-b1'));
+}
+
+/* ==================== TAB 3: OPERATING CURVE & SOLVER ==================== */
 function updateOpCurve() {
   const pct = parseFloat(document.getElementById('op-slider').value);
-  const x = 52 + (pct / 100) * 278;
+  const l0 = parseFloat(document.getElementById('op-l0').value);
+  document.getElementById('op-l0-out').textContent = l0.toFixed(2) + ' m';
+
+  // Scale vertical positions with L0 (0.5..1.6 m)
+  const scale = (l0 - 0.5) / 1.1; // 0..1
+  const yL_fixed = 148 - scale * 52; // 148 down to 96
+  const yL_B = yL_fixed - 14;
+  const yL_C = Math.max(24, yL_B - 56);
+  const yP_plat = 188 - scale * 62; // 188 down to 126
+  const yP_hump = yP_plat - 9;
+
+  document.getElementById('op-path-l').setAttribute('d', `M54,${yL_fixed} L140,${yL_fixed} Q154,${yL_fixed - 4} 166,${yL_B} L344,${yL_C}`);
+  document.getElementById('op-path-p').setAttribute('d', `M54,234 L142,${yP_hump} L166,${yP_plat} L350,${yP_plat}`);
+  document.getElementById('op-path-pdown').setAttribute('d', `M54,234 L166,${yP_plat}`);
+
+  document.getElementById('op-lbl-a').setAttribute('y', yL_fixed + 16);
+  document.getElementById('op-lbl-b').setAttribute('y', yL_B - 8);
+  document.getElementById('op-lbl-c').setAttribute('y', yL_C + 16);
+  document.getElementById('op-lbl-L').setAttribute('y', (yL_B + yL_C) / 2 - 6);
+  document.getElementById('op-lbl-P').setAttribute('y', yP_plat - 8);
+
+  const x = 54 + (pct / 100) * 290;
   let yL, yP, label, note;
-  if (x < 136) {
-    yL = 115; yP = 230 - ((x - 52) / (138 - 52)) * (230 - 144);
-    label = 'Fixed Bed (V̄₀ < V̄oMF)'; note = 'Fixed bed region: Bed height L stays constant while ΔP rises steeply with velocity V̄₀.';
-  } else if (x < 160) {
-    const t = (x - 136) / (160 - 136); yL = 115 - t * 15; yP = 144 + t * 8;
-    label = 'Transition A → B'; note = 'Point A: ΔP counter-balances gravity. Transitioning toward Point B where particles separate enough to move.';
+  if (x < 140) {
+    yL = yL_fixed;
+    yP = 234 - ((x - 54) / (142 - 54)) * (234 - yP_hump);
+    label = 'Fixed Bed (V̄₀ < V̄oMF)';
+    note = `Fixed bed region (L = ${l0.toFixed(2)} m constant): ΔP rises steeply with superficial velocity V̄₀.`;
+  } else if (x < 166) {
+    const t = (x - 140) / (166 - 140);
+    yL = yL_fixed - t * (yL_fixed - yL_B);
+    yP = yP_hump + t * (yP_plat - yP_hump);
+    label = 'Transition A → B';
+    note = 'Point A: ΔP counter-balances gravity (slight friction hump). Advancing toward Point B where particles separate enough to move.';
   } else {
-    const t = (x - 160) / (330 - 160); yL = 100 - t * 55; yP = 152;
-    label = x < 172 ? 'Point B (V̄₀M ≡ V̄oMF)' : 'Fluidized Bed (B → C)';
-    note = x < 172 ? 'Point B (V̄₀M ≡ V̄oMF): Minimum fluidization velocity — particles become separated enough to move.' : 'Fluidized bed region (B → C): Bed height L increases with V̄₀ while pressure drop ΔP remains constant (Wt. of bed).';
+    const t = (x - 166) / (344 - 166);
+    yL = yL_B - t * (yL_B - yL_C);
+    yP = yP_plat;
+    const estL = l0 * (1.04 + t * 0.72);
+    label = x < 178 ? 'Point B (V̄₀M ≡ V̄oMF)' : `Fluidized Bed (L ≈ ${estL.toFixed(2)} m)`;
+    note = x < 178
+      ? 'Point B (V̄₀M ≡ V̄oMF): Minimum fluidization velocity — particles become separated enough to move.'
+      : `Fluidized bed region (B → C): Bed height expands to L ≈ ${estL.toFixed(2)} m while ΔP remains constant at bed weight per unit area.`;
   }
   document.getElementById('op-vline').setAttribute('x1', x); document.getElementById('op-vline').setAttribute('x2', x);
   document.getElementById('op-dot-l').setAttribute('cx', x); document.getElementById('op-dot-l').setAttribute('cy', yL);
@@ -1092,6 +1608,15 @@ function loadEx1() {
   document.getElementById('c1-rhop').value = 1000; document.getElementById('c1-emf').value = 0.42;
   document.getElementById('c1-rho').value = 2.374; document.getElementById('c1-mu').value = 1.845;
   document.getElementById('c1-ms').value = 300; document.getElementById('c1-ac').value = 0.3;
+  document.getElementById('c1-g').value = '9.80';
+  calcVomf();
+}
+function loadEx2SI() {
+  document.getElementById('c1-dp').value = 1.10; document.getElementById('c1-phi').value = 1.00;
+  document.getElementById('c1-rhop').value = 1240; document.getElementById('c1-emf').value = 0.40;
+  document.getElementById('c1-rho').value = 1000; document.getElementById('c1-mu').value = 100;
+  document.getElementById('c1-ms').value = 300; document.getElementById('c1-ac').value = 0.3;
+  document.getElementById('c1-g').value = '9.81';
   calcVomf();
 }
 
@@ -1104,48 +1629,64 @@ function calcVomf() {
   const mu = parseFloat(document.getElementById('c1-mu').value) * 1e-5;
   const ms = parseFloat(document.getElementById('c1-ms').value);
   const ac = parseFloat(document.getElementById('c1-ac').value);
-  const g = 9.81;
+  const g = parseFloat(document.getElementById('c1-g').value);
   if ([dp, phi, rhop, emf, rho, mu, ms, ac].some(v => isNaN(v) || v <= 0) || emf >= 1 || rhop <= rho) {
-    document.getElementById('c1-out').innerHTML = '<div class="badge b-red">Enter valid positive values (0 &lt; &epsilon;<sub>MF</sub> &lt; 1, &rho;<sub>p</sub> &gt; &rho;).</div>';
+    document.getElementById('c1-out').innerHTML = '<div class="badge b-rose">Enter valid positive values (0 &lt; &epsilon;<sub>MF</sub> &lt; 1, &rho;<sub>p</sub> &gt; &rho;).</div>';
     return;
   }
-  const Vs = ms / rhop, Lmf = Vs / (ac * (1 - emf)), dP = Lmf * (1 - emf) * (rhop - rho) * g;
+  const Vs = ms / rhop;
+  const Lmf = Vs / (ac * (1 - emf));
+  const dP = Lmf * (1 - emf) * (rhop - rho) * g;
   const Ar = (Math.pow(dp, 3) * rho * (rhop - rho) * g) / (mu * mu);
-  const a = 1.75 / (Math.pow(emf, 3) * phi), b = 150 * (1 - emf) / (Math.pow(emf, 3) * phi * phi);
-  const ReErg = (-b + Math.sqrt(b * b + 4 * a * Ar)) / (2 * a), VoErg = ReErg * mu / (dp * rho);
-  const ReWY = 33.7 * (Math.sqrt(1 + 3.59e-5 * Ar) - 1), VoWY = ReWY * mu / (dp * rho);
+  const a = 1.75 / (Math.pow(emf, 3) * phi);
+  const b = 150 * (1 - emf) / (Math.pow(emf, 3) * phi * phi);
+  const ReErg = (-b + Math.sqrt(b * b + 4 * a * Ar)) / (2 * a);
+  const VoErg = ReErg * mu / (dp * rho);
+  const ReWY = 33.7 * (Math.sqrt(1 + 3.59e-5 * Ar) - 1);
+  const VoWY = ReWY * mu / (dp * rho);
   const VoBG = (Math.pow(g, 0.934) * Math.pow(rhop - rho, 0.934) * Math.pow(dp, 1.8)) / (1110 * Math.pow(mu, 0.87) * Math.pow(rho, 0.066));
+  const utStokes = (g * (rhop - rho) * dp * dp) / (18 * mu);
+  const utNewton = 1.75 * Math.sqrt((g * dp * (rhop - rho)) / rho);
+  const isSmall = ReErg < 1;
+  const utEst = isSmall ? utStokes : utNewton;
+
   document.getElementById('c1-out').innerHTML = `
-    <div class="step-box"><div class="st-title">Step 1 &mdash; Bed height &amp; pressure drop</div>${T(R`V_{s}=\frac{m_{s}}{\rho_{P}}=${Vs.toFixed(3)}~\mathrm{m^{3}}\ \rightarrow\ L_{MF}=${Lmf.toFixed(3)}~\mathrm{m}`)}<br>${T(R`\Delta P=${(dP/1e5).toFixed(4)}\times10^{5}~\mathrm{Pa}`)}</div>
-    <div class="step-box"><div class="st-title">Step 2 &mdash; Archimedes number</div>${T(R`\mathrm{Ar}=\frac{D_{p}^{3}\rho(\rho_{P}-\rho)g}{\mu^{2}}=${Ar.toFixed(2)}`)}</div>
-    <div class="step-box" style="border-left-color:var(--blue)"><div class="st-title">Step 3 &mdash; Ergun equation (exact quadratic)</div>${T(R`\mathrm{Re}_{MF}=${ReErg.toFixed(4)}\ \rightarrow\ \bar{V}_{oMF}=${VoErg.toFixed(5)}~\mathrm{m\cdot s^{-1}}`)}</div>
-    <div class="step-box"><div class="st-title">Step 4 &mdash; Approximate correlations</div>Wen &amp; Yu (D<sub>p</sub> &gt; 100 &mu;m): ${T(R`\bar{V}_{oMF}=${VoWY.toFixed(5)}~\mathrm{m\cdot s^{-1}}`)}<br>Baeyens &amp; Geldart (D<sub>p</sub> &lt; 100 &mu;m): ${T(R`\bar{V}_{oMF}=${VoBG.toFixed(5)}~\mathrm{m\cdot s^{-1}}`)}</div>`;
+    <div class="step-box"><div class="st-title">Step 1 &mdash; Bed height &amp; pressure drop (g = ${g.toFixed(2)})</div>${T(R`V_{s}=\frac{m_{s}}{\rho_{p}}=${Vs.toFixed(3)}~\mathrm{m^{3}}\ \rightarrow\ L_{MF}=${Lmf.toFixed(3)}~\mathrm{m}`)}<br>${T(R`\Delta P=${(dP/1e5).toFixed(4)}\times 10^{5}~\mathrm{Pa}`)} (${(dP/1000).toFixed(2)} kPa)</div>
+    <div class="step-box"><div class="st-title">Step 2 &mdash; Archimedes number</div>${T(R`\mathrm{Ar}=\frac{D_{p}^{3}\rho(\rho_{p}-\rho)g}{\mu^{2}}=${Ar.toFixed(2)}`)}</div>
+    <div class="step-box step-indigo"><div class="st-title">Step 3 &mdash; Ergun equation (exact quadratic)</div>${T(R`\mathrm{Re}_{MF}=${ReErg.toFixed(4)}\ \rightarrow\ \bar{V}_{oMF}=${VoErg.toFixed(5)}~\mathrm{m\cdot s^{-1}}`)} (${(VoErg*100).toFixed(3)} cm&middot;s<sup>&minus;1</sup>)</div>
+    <div class="step-box step-amber"><div class="st-title">Step 4 &mdash; Approximate correlations</div>Wen &amp; Yu (D<sub>p</sub> &gt; 100 &mu;m): ${T(R`\bar{V}_{oMF}=${VoWY.toFixed(5)}~\mathrm{m\cdot s^{-1}}`)}<br>Baeyens &amp; Geldart (D<sub>p</sub> &lt; 100 &mu;m): ${T(R`\bar{V}_{oMF}=${VoBG.toFixed(5)}~\mathrm{m\cdot s^{-1}}`)}</div>
+    <div class="step-box"><div class="st-title">Step 5 &mdash; Operating Velocity Window (${isSmall ? 'Stokes limit' : 'Newton limit'})</div>${T(R`u_{t}\approx ${utEst.toFixed(4)}~\mathrm{m\cdot s^{-1}},\quad\frac{u_{t}}{\bar{V}_{oMF}}\approx ${(utEst/VoErg).toFixed(1)}`)}</div>`;
 }
 
+/* ==================== TAB 4: EXPANDED BEDS ==================== */
 function mFromRe(re) {
   const P=[[0.1,4.52],[0.2,4.46],[0.5,4.32],[1,4.2],[2,4.0],[5,3.75],[10,3.5],[20,3.28],[50,3.03],[100,2.86],[200,2.7],[500,2.56],[1000,2.48]];
   const x=Math.log10(Math.min(1000,Math.max(0.1,re)));
-  for (let k=1;k<P.length;k++){ const a=Math.log10(P[k-1][0]), b=Math.log10(P[k][0]); if (x<=b) return P[k-1][1]+(P[k][1]-P[k-1][1])*(x-a)/(b-a); }
+  for (let k=1;k<P.length;k++){
+    const a=Math.log10(P[k-1][0]), b=Math.log10(P[k][0]);
+    if (x<=b) return P[k-1][1]+(P[k][1]-P[k-1][1])*(x-a)/(b-a);
+  }
   return P[P.length-1][1];
 }
 
 function updateFig711() {
   const vo = parseFloat(document.getElementById('fig711-vo').value);
-  const px = 48 + (vo / 18) * 294;
-  const L = vo <= 1.7 ? 0.145 : 0.145 + (vo - 1.7) * (0.267 - 0.145) / (16 - 1.7);
-  const epsTerm = (vo / 16) * 0.67;
-  const pyL = 155 - (L / 0.30) * 139, pyE = 155 - (epsTerm / 1.0) * 139;
+  const px = 50 + (vo / 18) * 294;
+  const L = vo <= 1.7 ? 0.145 : 0.145 + (vo - 1.7) * (0.265 - 0.145) / (16 - 1.7);
+  const epsTerm = (vo / 16) * 0.825;
+  const pyL = 160 - (L / 0.30) * 144;
+  const pyE = 160 - (epsTerm / 1.50) * 144; // 0.6 aligns with 0.12 m -> 1.50 aligns with 0.30 m
   document.getElementById('fig711-line').setAttribute('x1', px); document.getElementById('fig711-line').setAttribute('x2', px);
   document.getElementById('fig711-dotL').setAttribute('cx', px); document.getElementById('fig711-dotL').setAttribute('cy', pyL);
   document.getElementById('fig711-dotE').setAttribute('cx', px); document.getElementById('fig711-dotE').setAttribute('cy', pyE);
-  document.getElementById('fig711-readout').innerHTML = `V̄<sub>0</sub> = ${vo.toFixed(1)} mm&middot;s<sup>&minus;1</sup> &rarr; <em>L</em> = ${L.toFixed(3)} m`;
+  document.getElementById('fig711-readout').innerHTML = `V̄<sub>0</sub> = ${vo.toFixed(1)} mm&middot;s<sup>&minus;1</sup> &rarr; <em>L</em> = ${L.toFixed(3)} m | &epsilon;<sup>3</sup>/(1&minus;&epsilon;) = ${epsTerm.toFixed(2)}`;
 }
 
 function drawFig715Curve() {
   let d = '';
   for (let i = 0; i <= 80; i++) {
     const logRe = -1 + (i / 80) * 4, m = mFromRe(Math.pow(10, logRe));
-    const px = 45 + ((logRe + 1) / 4) * 315, py = 145 - ((m - 2) / 3) * 130;
+    const px = 45 + ((logRe + 1) / 4) * 317, py = 145 - ((m - 2) / 3) * 130;
     d += (i === 0 ? 'M' : 'L') + px.toFixed(1) + ',' + py.toFixed(1) + ' ';
   }
   document.getElementById('fig715-curve').setAttribute('d', d);
@@ -1155,7 +1696,7 @@ let currentChartM = 3.90;
 function updateFig715() {
   const logRe = parseFloat(document.getElementById('fig715-log').value), re = Math.pow(10, logRe), m = mFromRe(re);
   currentChartM = m;
-  document.getElementById('fig715-dot').setAttribute('cx', 45 + ((logRe + 1) / 4) * 315);
+  document.getElementById('fig715-dot').setAttribute('cx', 45 + ((logRe + 1) / 4) * 317);
   document.getElementById('fig715-dot').setAttribute('cy', 145 - ((m - 2) / 3) * 130);
   document.getElementById('fig715-readout').innerHTML = `Re<sub>MF</sub> = ${re < 10 ? re.toFixed(2) : re.toFixed(0)} &rarr; <span class="v">m</span> &approx; ${m.toFixed(2)}`;
 }
@@ -1164,6 +1705,7 @@ function syncMFromChart() { document.getElementById('c2-m').value = currentChart
 function loadEx2() {
   document.getElementById('c2-vomf').value = 0.194; document.getElementById('c2-emf').value = 0.40;
   document.getElementById('c2-exp').value = 25; document.getElementById('c2-m').value = 3.9;
+  document.getElementById('c2-lmf').value = 1.00;
   document.getElementById('fig715-log').value = Math.log10(2.65).toFixed(3);
   updateFig715(); calcLewis();
 }
@@ -1171,28 +1713,35 @@ function loadEx2() {
 function calcLewis() {
   const vomf=parseFloat(document.getElementById('c2-vomf').value), emf=parseFloat(document.getElementById('c2-emf').value);
   const expPct=parseFloat(document.getElementById('c2-exp').value), m=parseFloat(document.getElementById('c2-m').value);
-  if ([vomf,emf,m].some(v=>isNaN(v)||v<=0)||isNaN(expPct)||expPct<0||emf>=1) {
-    document.getElementById('c2-out').innerHTML='<div class="badge b-red">Enter positive values with 0 &lt; &epsilon;<sub>MF</sub> &lt; 1.</div>'; return;
+  const lmf=parseFloat(document.getElementById('c2-lmf').value);
+  if ([vomf,emf,m,lmf].some(v=>isNaN(v)||v<=0)||isNaN(expPct)||expPct<0||emf>=1) {
+    document.getElementById('c2-out').innerHTML='<div class="badge b-rose">Enter positive values with 0 &lt; &epsilon;<sub>MF</sub> &lt; 1.</div>'; return;
   }
-  const Lr=1+expPct/100, eps=1-(1-emf)/Lr, vo=vomf*Math.pow(eps/emf,m);
+  const Lr=1+expPct/100, Lexp=lmf*Lr, eps=1-(1-emf)/Lr, vo=vomf*Math.pow(eps/emf,m);
   document.getElementById('c2-out').innerHTML=`
-    <div class="step-box"><div class="st-title">Step 1 &mdash; Expanded voidage</div>${T(R`\frac{L}{L_{MF}}=${Lr.toFixed(2)}=\frac{1-${emf}}{1-\varepsilon}\ \rightarrow\ \varepsilon=${eps.toFixed(4)}`)}</div>
-    <div class="step-box" style="border-left-color:var(--blue)"><div class="st-title">Step 2 &mdash; Lewis correlation</div>${T(R`\frac{\bar{V}_{o}}{${vomf}}=\lp\frac{${eps.toFixed(3)}}{${emf}}\rp^{${m}}\ \rightarrow\ \bar{V}_{o}=${vo.toFixed(4)}~\mathrm{cm\cdot s^{-1}}`)}</div>`;
+    <div class="step-box"><div class="st-title">Step 1 &mdash; Expanded bed height &amp; voidage</div>${T(R`L=${Lr.toFixed(2)}L_{MF}=${Lexp.toFixed(3)}~\mathrm{m}\quad|\quad\frac{1-${emf}}{1-\varepsilon}=${Lr.toFixed(2)}\ \rightarrow\ \varepsilon=${eps.toFixed(4)}`)}</div>
+    <div class="step-box step-indigo"><div class="st-title">Step 2 &mdash; Lewis correlation</div>${T(R`\frac{\bar{V}_{o}}{${vomf}}=\lp\frac{${eps.toFixed(3)}}{${emf}}\rp^{${m}}\ \rightarrow\ \bar{V}_{o}=${vo.toFixed(4)}~\mathrm{cm\cdot s^{-1}}`)}</div>`;
 }
 
 function calcBubbling() {
   const vo=parseFloat(document.getElementById('c3-vo').value), vomf=parseFloat(document.getElementById('c3-vomf').value);
-  const z=parseFloat(document.getElementById('c3-z').value), N=parseFloat(document.getElementById('c3-n').value), g=9.81;
+  const z=parseFloat(document.getElementById('c3-z').value), N=parseFloat(document.getElementById('c3-n').value);
+  const lmf=parseFloat(document.getElementById('c3-lmf').value), g=9.81;
   const out=document.getElementById('c3-out');
-  if ([vo,vomf,z,N].some(v=>isNaN(v)||v<=0)||vo<=vomf) { out.innerHTML='<div class="badge b-red">Ensure '+T(R`\bar{V}_{o}>\bar{V}_{oMF}>0`)+'</div>'; return; }
-  const Db=(0.54/Math.pow(g,0.2))*Math.pow(vo-vomf,0.4)*Math.pow(z+4*Math.pow(N,-0.5),0.8), ub=0.71*Math.sqrt(g*Db);
-  if (ub<=vo) { out.innerHTML='<div class="badge b-red">Result invalid: reduce V̄<sub>o</sub> or increase z.</div>'; return; }
-  const Lr=(ub-vomf)/(ub-vo), fb=1-1/Lr;
+  if ([vo,vomf,z,N,lmf].some(v=>isNaN(v)||v<=0)||vo<=vomf) {
+    out.innerHTML='<div class="badge b-rose">Ensure '+T(R`\bar{V}_{o}>\bar{V}_{oMF}>0`)+' and positive inputs.</div>'; return;
+  }
+  const Db=(0.54/Math.pow(g,0.2))*Math.pow(vo-vomf,0.4)*Math.pow(z+4*Math.pow(N,-0.5),0.8);
+  const ub=0.71*Math.sqrt(g*Db);
+  if (ub<=vo) { out.innerHTML='<div class="badge b-rose">Result invalid (u<sub>b</sub> &le; V̄<sub>o</sub>): reduce V̄<sub>o</sub> or increase level z.</div>'; return; }
+  const Lr=(ub-vomf)/(ub-vo), Lexp=lmf*Lr, fb=1-1/Lr;
+  bubState = { Lr: Math.min(2.4, Math.max(1.05, Lr)), fb: Math.min(0.75, Math.max(0.05, fb)), ub, Db, Lmf: lmf, Lexp, vo, vomf };
   out.innerHTML=`
-    <div class="step-box"><div class="st-title">Step 1 &mdash; Bubble diameter &amp; velocity</div>${T(R`D_{b}=${Db.toFixed(4)}~\mathrm{m}`)}, ${T(R`u_{b}\cong0.71\sqrt{gD_{b}}=${ub.toFixed(3)}~\mathrm{m\cdot s^{-1}}`)}</div>
-    <div class="step-box" style="border-left-color:var(--blue)"><div class="st-title">Step 2 &mdash; Expansion ratio &amp; bubble fraction</div>${T(R`\frac{L}{L_{MF}}=\frac{\bar{u}_{b}-\bar{V}_{oMF}}{\bar{u}_{b}-\bar{V}_{o}}=${Lr.toFixed(3)}`)}, ${T(R`f_{b}=${(fb*100).toFixed(1)}\%`)} (dense phase ${((1-fb)*100).toFixed(1)}%)</div>`;
+    <div class="step-box"><div class="st-title">Step 1 &mdash; Bubble diameter &amp; velocity</div>${T(R`D_{b}=${Db.toFixed(4)}~\mathrm{m},\quad u_{b}\cong 0.71\sqrt{gD_{b}}=${ub.toFixed(3)}~\mathrm{m\cdot s^{-1}}`)}</div>
+    <div class="step-box step-indigo"><div class="st-title">Step 2 &mdash; Expanded bed height &amp; bubble fraction</div>${T(R`\frac{L}{L_{MF}}=\frac{\bar{u}_{b}-\bar{V}_{oMF}}{\bar{u}_{b}-\bar{V}_{o}}=${Lr.toFixed(3)}\ \rightarrow\ L=${Lexp.toFixed(3)}~\mathrm{m}`)}<br>${T(R`f_{b}=${(fb*100).toFixed(1)}\%`)} (dense phase: ${((1-fb)*100).toFixed(1)}%)</div>`;
 }
 
+/* ==================== TAB 5: 15-QUESTION QUIZ ==================== */
 const TF=['True','False'];
 const quizData=[
  {topic:'Intro',q:'In practical fluidization applications, the typical particle size range is:',o:['10 μm – 6 mm','1 mm – 50 mm','0.1 μm – 10 μm'],c:0,e:'Practical particle size range is 10 μm – 6 mm.'},
@@ -1200,28 +1749,36 @@ const quizData=[
  {topic:'Behavior',q:'True or false: the surface of a fluidized bed stays horizontal even when the vessel is tilted.',o:TF,c:0,fix:1,e:'Liquid-like behavior: the surface stays horizontal even in tilted beds.'},
  {topic:'Trade-offs',q:'Which is a disadvantage of fluidization?',o:['Particle breakup and wall erosion','Uniform temperature in the bed','High heat and mass transfer rates'],c:0,e:'Disadvantages: bubbling beds are hard to predict, particle breakup, and erosion of walls.'},
  {topic:'Operating Curve',q:'On the pressure-drop diagram, what happens at point A?',o:[R`$\Delta P$ counter-balances the force of gravity`,'Particles are swept out of the vessel','The bed height doubles'],c:0,e:'A: ΔP counter-balances gravity. B: particles become separated enough to move.'},
- {topic:'Force Balance',q:'At minimum fluidization the force balance gives:',o:[R`$\frac{\Delta P}{L_{MF}}=(1-\varepsilon_{MF})(\rho_{P}-\rho)g$`,R`$\frac{\Delta P}{L_{MF}}=\varepsilon_{MF}(\rho_{P}-\rho)g$`,R`$\frac{\Delta P}{L_{MF}}=(1-\varepsilon_{MF})\rho_{P}g$`],c:0,e:R`$F_{D}=F_{g}-F_{B}$ with $F_{D}=\Delta P A_{c}$ gives the first expression.`},
+ {topic:'Force Balance',q:'At minimum fluidization the force balance gives:',o:[R`$\frac{\Delta P}{L_{MF}}=(1-\varepsilon_{MF})(\rho_{p}-\rho)g$`,R`$\frac{\Delta P}{L_{MF}}=\varepsilon_{MF}(\rho_{p}-\rho)g$`,R`$\frac{\Delta P}{L_{MF}}=(1-\varepsilon_{MF})\rho_{p}g$`],c:0,e:R`$F_{D}=F_{g}-F_{B}$ with $F_{D}=\Delta P A_{c}$ gives the first expression.`},
  {topic:'Operating Curve',q:'True or false: once fluidized, ΔP stays constant at the weight of the bed per unit area while bed height increases.',o:TF,c:0,fix:1,e:'Beyond Point B, Δp stays constant (Wt. of bed) while L rises.'},
  {topic:'Ergun',q:R`Which term of the Ergun equation is negligible when $\mathrm{Re}_{MF}>1000$?`,o:['Viscous term','Inertia term','Archimedes number'],c:0,e:R`$\mathrm{Re}_{MF}<1$: inertia negligible. $\mathrm{Re}_{MF}>1000$: viscous negligible.`},
  {topic:'Correlations',q:R`For $D_{p}<100$ μm the correlation used for $\bar{V}_{oMF}$ is:`,o:['Baeyens and Geldart','Wen and Yu','Lewis'],c:0,e:'Wen and Yu: Dp > 100 μm. Baeyens and Geldart: Dp < 100 μm.'},
- {topic:'Operating Window',type:'num',q:R`For $\mathrm{Re}_{p}>1000$ and $\varepsilon_{MF}=0.40$, compute $\frac{u_{t}}{\bar{V}_{oMF}}=\frac{2.32}{\varepsilon_{MF}^{3/2}}$.`,a:9.17,tol:0.1,u:'',e:R`$2.32/0.40^{1.5}=9.17$.`},
- {topic:'Example 1',type:'num',q:R`300 kg of solids with $\rho_{P}=1000$ kg·m⁻³ in $A_{c}=0.3$ m², $\varepsilon_{MF}=0.42$. Find $L_{MF}$ (m).`,a:1.724,tol:0.01,u:'m',e:R`$V_{s}=0.3$ m³ $=L_{MF}A_{c}(1-\varepsilon_{MF})$ → $L_{MF}=1.724$ m.`},
- {topic:'Types',q:'Smooth (particulate) fluidization is characterized by:',o:['Mainly liquid, small (ρP − ρ), small Dp','Mainly gas, large (ρP − ρ), large Dp','Mainly gas, small Dp'],c:0,e:'Smooth: liquid, small density difference, small Dp.'},
- {topic:'Example 2',type:'num',q:R`A bed with $\varepsilon_{MF}=0.40$ expands by 25%. Find the voidage $\varepsilon$ from $\frac{L}{L_{MF}}=\frac{1-\varepsilon_{MF}}{1-\varepsilon}$.`,a:0.52,tol:0.005,u:'',e:R`$1.25=0.6/(1-\varepsilon)$ → $\varepsilon=0.52$.`},
- {topic:'Example 2',type:'num',q:R`With $\bar{V}_{oMF}=0.194$ cm·s⁻¹, $\varepsilon=0.52$, $\varepsilon_{MF}=0.4$, $m=3.9$, find $\bar{V}_{o}$ (cm·s⁻¹).`,a:0.54,tol:0.02,u:'cm·s⁻¹',e:R`$0.194\,(0.52/0.4)^{3.9}=0.54$ cm·s⁻¹.`},
+ {topic:'Operating Window',type:'num',q:R`For $\mathrm{Re}_{p}>1000$ and $\varepsilon_{MF}=0.40$, compute $\frac{u_{t}}{\bar{V}_{oMF}}=\frac{2.32}{\varepsilon_{MF}^{\frac{3}{2}}}$.`,a:9.17,tol:0.1,u:'',e:R`$\frac{2.32}{0.40^{1.5}}=9.17$.`},
+ {topic:'Example 1',type:'num',q:R`300 kg of solids with $\rho_{p}=1000$ kg·m⁻³ in $A_{c}=0.3$ m², $\varepsilon_{MF}=0.42$. Find $L_{MF}$ (m).`,a:1.724,tol:0.01,u:'m',e:R`$V_{s}=0.3$ m³ $=L_{MF}A_{c}(1-\varepsilon_{MF})$ → $L_{MF}=1.724$ m.`},
+ {topic:'Types',q:'Smooth (particulate) fluidization is characterized by:',o:['Mainly liquid, small (ρp − ρ), small Dp','Mainly gas, large (ρp − ρ), large Dp','Mainly gas, small Dp'],c:0,e:'Smooth: liquid, small density difference, small Dp.'},
+ {topic:'Example 2',type:'num',q:R`A bed with $\varepsilon_{MF}=0.40$ expands by 25%. Find the voidage $\varepsilon$ from $\frac{L}{L_{MF}}=\frac{1-\varepsilon_{MF}}{1-\varepsilon}$.`,a:0.52,tol:0.005,u:'',e:R`$1.25=\frac{0.6}{1-\varepsilon}$ → $\varepsilon=0.52$.`},
+ {topic:'Example 2',type:'num',q:R`With $\bar{V}_{oMF}=0.194$ cm·s⁻¹, $\varepsilon=0.52$, $\varepsilon_{MF}=0.4$, $m=3.9$, find $\bar{V}_{o}$ (cm·s⁻¹).`,a:0.54,tol:0.02,u:'cm·s⁻¹',e:R`$0.194\lp\frac{0.52}{0.4}\rp^{3.9}=0.54$ cm·s⁻¹.`},
  {topic:'Bubbling',q:R`In bubbling fluidization, combining the gas and particle balances gives $\frac{L}{L_{MF}}=$`,o:[R`$\frac{\bar{u}_{b}-\bar{V}_{oMF}}{\bar{u}_{b}-\bar{V}_{o}}$`,R`$\lp\frac{\varepsilon}{\varepsilon_{MF}}\rp^{m}$`,R`$\frac{1-\varepsilon_{MF}}{1-\varepsilon}$`],c:0,e:R`From $A_{c}\bar{V}_{o}=f_{b}\bar{u}_{b}A_{c}+(1-f_{b})\bar{V}_{oMF}A_{c}$ and $L_{MF}=L(1-f_{b})$.`}
 ];
+
 let qScore=0, qDone=new Set();
 function shuffled(n){ const a=[...Array(n).keys()]; for(let i=n-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+
 function renderQuiz(){
-  const c=document.getElementById('quiz-container'); c.innerHTML='<div class="qbar"><div id="quiz-bar"></div></div>';
+  const c=document.getElementById('quiz-container');
+  c.innerHTML='<div class="qbar"><div id="quiz-bar"></div></div>';
   quizData.forEach((it,qi)=>{
     const card=document.createElement('div'); card.className='quiz-card';
-    card.innerHTML='<div class="quiz-head"><strong>'+(qi+1)+'. '+Q(it.q)+'</strong><span class="badge b-gold">'+it.topic+'</span></div>';
+    card.innerHTML='<div class="quiz-head"><strong>'+(qi+1)+'. '+Q(it.q)+'</strong><span class="badge b-amber">'+it.topic+'</span></div>';
     if(it.type==='num'){
       const w=document.createElement('div'); w.className='qnum';
       w.innerHTML='<input type="number" step="any" placeholder="Your answer'+(it.u?' ('+it.u+')':'')+'"><button class="btn">Check</button>';
-      w.querySelector('button').onclick=()=>{ const v=parseFloat(w.querySelector('input').value); if(isNaN(v)) return; w.querySelectorAll('input,button').forEach(x=>x.disabled=true); gradeQuiz(qi,Math.abs(v-it.a)<=it.tol,card,null); };
+      w.querySelector('button').onclick=()=>{
+        const v=parseFloat(w.querySelector('input').value);
+        if(isNaN(v)) return;
+        w.querySelectorAll('input,button').forEach(x=>x.disabled=true);
+        gradeQuiz(qi,Math.abs(v-it.a)<=it.tol,card,null);
+      };
       card.appendChild(w);
     } else {
       (it.fix?[...it.o.keys()]:shuffled(it.o.length)).forEach(oi=>{
@@ -1233,6 +1790,7 @@ function renderQuiz(){
   });
   const fin=document.createElement('div'); fin.id='quiz-final'; fin.className='note'; fin.style.display='none'; c.appendChild(fin);
 }
+
 function gradeQuiz(qi,ok,card,btn){
   if(qDone.has(qi)) return; qDone.add(qi); const it=quizData[qi];
   card.querySelectorAll('.quiz-opt').forEach(b=>{ b.disabled=true; if(b.dataset.ok==='1') b.classList.add('correct'); });
@@ -1241,18 +1799,465 @@ function gradeQuiz(qi,ok,card,btn){
   fb.innerHTML=(ok?'Correct: ':'Incorrect: ')+Q(it.e)+(it.type==='num'&&!ok?' Expected ≈ '+it.a+' '+it.u:'');
   document.getElementById('quiz-score').textContent='Score: '+qScore+' / '+quizData.length;
   document.getElementById('quiz-bar').style.width=(qDone.size/quizData.length*100)+'%';
-  if(qDone.size===quizData.length){ const p=Math.round(qScore/quizData.length*100), f=document.getElementById('quiz-final'); f.style.display='block';
-    f.innerHTML='<strong>Final Score: '+qScore+' / '+quizData.length+' ('+p+'%)</strong>'; }
+  if(qDone.size===quizData.length){
+    const p=Math.round(qScore/quizData.length*100), f=document.getElementById('quiz-final');
+    f.style.display='block';
+    f.innerHTML='<strong>Final Score: '+qScore+' / '+quizData.length+' ('+p+'%)</strong>';
+  }
 }
 function resetQuiz(){ qScore=0; qDone.clear(); document.getElementById('quiz-score').textContent='Score: 0 / '+quizData.length; renderQuiz(); }
 
+if (window.CanvasRenderingContext2D && !CanvasRenderingContext2D.prototype.roundRect) {
+  CanvasRenderingContext2D.prototype.roundRect = function(x, y, w, h, r) {
+    r = Math.min(r, w / 2, h / 2);
+    this.moveTo(x + r, y); this.arcTo(x + w, y, x + w, y + h, r);
+    this.arcTo(x + w, y + h, x, y + h, r); this.arcTo(x, y + h, x, y, r);
+    this.arcTo(x, y, x + w, y, r); this.closePath(); return this;
+  };
+}
+
+/* ==================== EXTRA LIVE ANIMATIONS (COOLING, BUBBLING, EX 1, EX 2) ==================== */
+let bubState = { Lr: 1.38, fb: 0.28, ub: 0.72, Db: 0.105, Lmf: 1.20, Lexp: 1.66, vo: 0.25, vomf: 0.05 };
+
+function drawSubText(c, pre, sub, post, x, y, col, align) {
+  c.fillStyle = col; c.textAlign = 'left';
+  c.font = 'bold 11.5px system-ui'; const wPre = c.measureText(pre).width;
+  c.font = 'bold 8.5px system-ui'; const wSub = c.measureText(sub).width;
+  c.font = 'bold 11.5px system-ui'; const wPost = c.measureText(post).width;
+  const tot = wPre + wSub + wPost;
+  let sx = align === 'right' ? x - tot : (align === 'center' ? x - tot / 2 : x);
+  c.font = 'bold 11.5px system-ui'; c.fillText(pre, sx, y);
+  c.font = 'bold 8.5px system-ui'; c.fillText(sub, sx + wPre, y + 3);
+  c.font = 'bold 11.5px system-ui'; c.fillText(post, sx + wPre + wSub, y);
+}
+function drawSubPair(c, a, sa, b, sb, d, sd, cx, y, col) {
+  const segs = [[a, sa], [b, sb], [d, sd]];
+  let tot = 0;
+  segs.forEach(([m, s]) => {
+    c.font = 'bold 10.5px system-ui'; tot += c.measureText(m).width;
+    c.font = 'bold 7.5px system-ui'; tot += c.measureText(s).width;
+  });
+  let sx = cx - tot / 2;
+  c.fillStyle = col; c.textAlign = 'left';
+  segs.forEach(([m, s]) => {
+    c.font = 'bold 10.5px system-ui'; c.fillText(m, sx, y); sx += c.measureText(m).width;
+    c.font = 'bold 7.5px system-ui'; c.fillText(s, sx, y + 2.5); sx += c.measureText(s).width;
+  });
+}
+function drawCol2D(c, x, yBot, w, h, wallCol, capFill) {
+  c.strokeStyle = wallCol;
+  c.lineWidth = 2.1;
+  c.beginPath();
+  c.moveTo(x, yBot - h); c.lineTo(x, yBot); c.lineTo(x + w * 0.22, yBot + 16);
+  c.moveTo(x + w, yBot - h); c.lineTo(x + w, yBot); c.lineTo(x + w * 0.78, yBot + 16);
+  c.stroke();
+  c.fillStyle = capFill;
+  c.fillRect(x + 1, yBot - 3, w - 2, 4);
+  c.setLineDash([5, 4]);
+  c.beginPath(); c.moveTo(x, yBot - 1); c.lineTo(x + w, yBot - 1); c.stroke();
+  c.setLineDash([]);
+}
+
+function drawArrow2D(c, x1, y1, x2, y2, col, lw, head) {
+  const ang = Math.atan2(y2 - y1, x2 - x1);
+  c.strokeStyle = col; c.fillStyle = col; c.lineWidth = lw;
+  c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke();
+  c.beginPath();
+  c.moveTo(x2, y2);
+  c.lineTo(x2 - head * Math.cos(ang - 0.45), y2 - head * Math.sin(ang - 0.45));
+  c.lineTo(x2 - head * Math.cos(ang + 0.45), y2 - head * Math.sin(ang + 0.45));
+  c.closePath(); c.fill();
+}
+
+// 1) Cooling of Solids by Fluidization (Tab 2)
+const coolPts = Array.from({length: 105}, () => ({
+  u: Math.random(),
+  v: Math.random(),
+  ph: Math.random() * Math.PI * 2,
+  r: 2.3 + Math.random() * 1.1
+}));
+
+function renderCooling(ts) {
+  const cv = document.getElementById('coolCanvas');
+  if (!cv || !cv.offsetParent) return;
+  const c = cv.getContext('2d');
+  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+  const t = ts * 0.001;
+  c.clearRect(0, 0, cv.width, cv.height);
+
+  const wallCol = isDark ? '#5eead4' : '#0f292f';
+  const inkCol  = isDark ? '#e8f5f3' : '#0f292f';
+  const tealCol = isDark ? '#2dd4bf' : '#0f766e';
+  const indCol  = isDark ? '#818cf8' : '#4338ca';
+  const roseCol = isDark ? '#fb7185' : '#be123c';
+
+  // Vessel chamber (x: 78..354, y: 66..196)
+  const bx = 78, by = 66, bw = 276, bh = 130, distY = 176;
+  const gBed = c.createLinearGradient(bx, 0, bx + bw, 0);
+  if (isDark) {
+    gBed.addColorStop(0, 'rgba(190, 18, 60, 0.16)');
+    gBed.addColorStop(0.5, 'rgba(217, 119, 6, 0.15)');
+    gBed.addColorStop(1, 'rgba(15, 118, 110, 0.18)');
+  } else {
+    gBed.addColorStop(0, '#fff1f2');
+    gBed.addColorStop(0.5, '#fffbeb');
+    gBed.addColorStop(1, '#f0fdfa');
+  }
+  c.fillStyle = gBed;
+  c.beginPath(); c.roundRect(bx, by, bw, bh, 7); c.fill();
+  c.strokeStyle = wallCol; c.lineWidth = 2.2; c.stroke();
+
+  // Distributor plate
+  c.setLineDash([6, 4]);
+  c.beginPath(); c.moveTo(bx, distY); c.lineTo(bx + bw, distY); c.stroke();
+  c.setLineDash([]);
+  c.fillStyle = inkCol; c.font = 'bold 10.5px system-ui'; c.textAlign = 'center';
+  c.fillText('Distributor Plate', bx + bw / 2, distY + 14);
+
+  // Moving solid particles transitioning Hot (Red) -> Warm (Amber) -> Cool (Teal)
+  coolPts.forEach(p => {
+    const frac = (p.u + t * 0.085) % 1.0;
+    const px = bx + 10 + frac * (bw - 20);
+    const py = by + 12 + p.v * (distY - by - 22) + Math.sin(t * 4.5 + p.ph) * 5.5;
+    let col;
+    if (frac < 0.34) col = roseCol;
+    else if (frac < 0.67) col = '#d97706';
+    else col = tealCol;
+    c.beginPath(); c.arc(px, Math.max(by + 8, Math.min(distY - 6, py)), p.r, 0, Math.PI * 2);
+    c.fillStyle = col; c.fill();
+  });
+
+  // Serpentine cooling water coils
+  const coilPts = [
+    [108, 52], [108, 152], [140, 152], [140, 92], [172, 92], [172, 152],
+    [204, 152], [204, 92], [236, 92], [236, 152], [268, 152], [268, 92],
+    [300, 92], [300, 152], [326, 152], [326, 52]
+  ];
+  c.strokeStyle = indCol; c.lineWidth = 4.2; c.lineJoin = 'round'; c.lineCap = 'round';
+  c.beginPath();
+  coilPts.forEach((pt, idx) => idx === 0 ? c.moveTo(pt[0], pt[1]) : c.lineTo(pt[0], pt[1]));
+  c.stroke();
+
+  // Animated coolant pulses moving along the coil
+  c.strokeStyle = isDark ? '#e0e7ff' : '#c7d2fe';
+  c.lineWidth = 2.0; c.setLineDash([5, 16]); c.lineDashOffset = -t * 36;
+  c.beginPath();
+  coilPts.forEach((pt, idx) => idx === 0 ? c.moveTo(pt[0], pt[1]) : c.lineTo(pt[0], pt[1]));
+  c.stroke();
+  c.setLineDash([]); c.lineDashOffset = 0;
+
+  c.fillStyle = indCol; c.font = 'bold 11px system-ui';
+  c.fillText('Cooling Water Coils', bx + bw / 2 - 4, 42);
+
+  // Label pill in center
+  c.fillStyle = isDark ? 'rgba(15, 31, 36, 0.88)' : 'rgba(255, 255, 255, 0.90)';
+  c.strokeStyle = '#f59e0b'; c.lineWidth = 1.4;
+  c.beginPath(); c.roundRect(172, 111, 88, 24, 6); c.fill(); c.stroke();
+  c.fillStyle = isDark ? '#fbbf24' : '#92400e'; c.font = 'bold 11px system-ui';
+  c.fillText('Fluidized Bed', 216, 127);
+
+  // Animated Hot solid feed (top-left)
+  drawArrow2D(c, 44, 28, 44, 92, roseCol, 4.5, 10);
+  for (let k = 0; k < 3; k++) {
+    const fy = 40 + ((t * 55 + k * 24) % 52);
+    c.beginPath(); c.arc(44, fy, 3.3, 0, Math.PI * 2); c.fillStyle = roseCol; c.fill();
+  }
+  c.fillStyle = roseCol; c.font = 'bold 11px system-ui'; c.fillText('Hot solid in', 48, 19);
+
+  // Animated Air in arrows (bottom)
+  const airOff = (t * 18) % 12;
+  [145, 285].forEach(ax => {
+    drawArrow2D(c, ax, 240, ax, 184 + (12 - airOff) * 0.4, tealCol, 3.0, 8);
+    c.fillStyle = tealCol; c.font = 'bold 11px system-ui'; c.fillText('Air in', ax, 256);
+  });
+
+  // Animated Air out (top-right)
+  drawArrow2D(c, 336, 66, 336, 22, tealCol, 3.0, 8);
+  c.fillStyle = tealCol; c.font = 'bold 11px system-ui'; c.fillText('Air out', 336, 15);
+
+  // Animated Cool solids out (bottom-right)
+  drawArrow2D(c, 396, 164, 396, 228, tealCol, 4.5, 10);
+  for (let k = 0; k < 3; k++) {
+    const cy = 172 + ((t * 55 + k * 22) % 50);
+    c.beginPath(); c.arc(396, cy, 3.3, 0, Math.PI * 2); c.fillStyle = tealCol; c.fill();
+  }
+  c.fillStyle = inkCol; c.font = 'bold 11px system-ui'; c.fillText('Cool solids', 398, 247);
+}
+
+// 2) Bubbling Fluidization Two-Phase Model (Tab 4 — synced live with calcBubbling!)
+const bubP1 = Array.from({length: 85}, () => ({ u: Math.random(), v: Math.random(), ph: Math.random() * 6.28 }));
+const bubP2 = Array.from({length: 110}, () => ({ u: Math.random(), v: Math.random(), ph: Math.random() * 6.28 }));
+
+function renderBubbling(ts) {
+  const cv = document.getElementById('bubCanvas');
+  if (!cv || !cv.offsetParent) return;
+  const c = cv.getContext('2d');
+  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+  const t = ts * 0.001;
+  c.clearRect(0, 0, cv.width, cv.height);
+
+  const wallCol = isDark ? '#5eead4' : '#0f292f';
+  const inkCol  = isDark ? '#e8f5f3' : '#0f292f';
+  const tealCol = isDark ? '#2dd4bf' : '#0f766e';
+  const ambCol  = isDark ? '#fbbf24' : '#d97706';
+  const indCol  = isDark ? '#818cf8' : '#4338ca';
+  const roseCol = isDark ? '#fb7185' : '#be123c';
+  const capFill = isDark ? '#1e3a40' : '#d5e2e0';
+
+  const botY = 208, colH = 162;
+  // Left Column: Minimum Fluidization
+  const x1 = 68, w1 = 92, hMF = 78;
+  drawCol2D(c, x1, botY, w1, colH, wallCol, capFill);
+  c.fillStyle = inkCol; c.font = 'bold 11px system-ui'; c.textAlign = 'center';
+  c.fillText('Minimum Fluidization', x1 + w1 / 2, 22);
+  c.fillStyle = tealCol; c.font = 'bold 10px system-ui';
+  c.fillText('Min. height: ' + bubState.Lmf.toFixed(2) + ' m', x1 + w1 / 2, 36);
+
+  bubP1.forEach(p => {
+    const px = x1 + 6 + p.u * (w1 - 12) + Math.sin(t * 4 + p.ph) * 1.4;
+    const py = botY - 6 - p.v * (hMF - 10) + Math.cos(t * 4 + p.ph) * 1.4;
+    c.beginPath(); c.arc(px, py, 2.2, 0, Math.PI * 2); c.fillStyle = tealCol; c.fill();
+  });
+  c.setLineDash([4, 3]); c.strokeStyle = roseCol; c.lineWidth = 1.3;
+  c.beginPath(); c.moveTo(x1, botY - hMF); c.lineTo(x1 + w1, botY - hMF); c.stroke(); c.setLineDash([]);
+  // Left dim L_MF
+  drawArrow2D(c, 46, botY, 46, botY - hMF, roseCol, 1.5, 6);
+  drawArrow2D(c, 46, botY - hMF, 46, botY, roseCol, 1.5, 6);
+  c.fillStyle = roseCol; c.font = 'italic bold 11.5px Georgia, serif'; c.textAlign = 'right';
+  c.fillText('L', 35, botY - hMF / 2 + 3);
+  c.font = 'bold 8px system-ui'; c.fillText('MF', 44, botY - hMF / 2 + 6);
+  // Inlet arrow
+  drawArrow2D(c, x1 + w1 / 2, 245, x1 + w1 / 2, 214, tealCol, 2.2, 7);
+  c.fillStyle = inkCol; c.font = 'bold 10px system-ui'; c.textAlign = 'center';
+  drawSubPair(c, 'Q', 'MF', ' = V̄', 'oMF', ' · A', 'c', x1 + w1 / 2, 258, inkCol);
+
+  // Right Column: Bubbling Bed (height scales live with bubState.Lr!)
+  const x2 = 278, w2 = 108;
+  const hExp = Math.min(colH - 12, Math.max(hMF + 12, hMF * bubState.Lr));
+  drawCol2D(c, x2, botY, w2, colH, wallCol, capFill);
+  c.fillStyle = inkCol; c.font = 'bold 11px system-ui'; c.textAlign = 'center';
+  c.fillText('Bubbling Bed (Live)', x2 + w2 / 2, 22);
+  c.fillStyle = ambCol; c.font = 'bold 10px system-ui';
+  c.fillText('L = ' + bubState.Lexp.toFixed(2) + ' m  |  Bubbles: ' + (bubState.fb * 100).toFixed(1) + '%', x2 + w2 / 2, 36);
+
+  bubP2.forEach(p => {
+    const px = x2 + 6 + p.u * (w2 - 12) + Math.sin(t * 5.2 + p.ph) * 3.0;
+    const py = botY - 6 - p.v * (hExp - 10) + Math.cos(t * 5.2 + p.ph) * 4.0;
+    c.beginPath(); c.arc(Math.max(x2 + 4, Math.min(x2 + w2 - 4, px)), Math.max(botY - hExp + 4, Math.min(botY - 5, py)), 2.2, 0, Math.PI * 2);
+    c.fillStyle = ambCol; c.fill();
+  });
+
+  // Rising gas bubbles that grow larger with vertical height z!
+  const bSpeed = Math.min(1.1, Math.max(0.28, bubState.ub * 0.55));
+  const bScale = Math.min(1.5, Math.max(0.75, 0.75 + bubState.fb * 1.4));
+  [[0.30, 0.0], [0.68, 0.34], [0.48, 0.67]].forEach(([xf, ph]) => {
+    const u = (t * bSpeed + ph) % 1.0;
+    const by = botY - 14 - u * (hExp - 24);
+    const rad = (7 + u * 13) * bScale;
+    c.beginPath(); c.arc(x2 + xf * w2 + Math.sin(u * 6.28) * 3, by, Math.min(23, rad), 0, Math.PI * 2);
+    c.fillStyle = isDark ? 'rgba(15, 31, 36, 0.85)' : 'rgba(255, 255, 255, 0.90)';
+    c.fill();
+    c.strokeStyle = wallCol; c.lineWidth = 1.4; c.stroke();
+  });
+
+  // Bubble velocity arrow at top
+  drawArrow2D(c, x2 + w2 / 2, botY - hExp + 4, x2 + w2 / 2, Math.max(46, botY - hExp - 18), indCol, 2.2, 7);
+  c.fillStyle = indCol; c.font = 'bold 10px system-ui'; c.textAlign = 'left';
+  drawSubText(c, 'ū', 'b', ' = ' + bubState.ub.toFixed(2) + ' m·s⁻¹', x2 + w2 / 2 + 8, Math.max(54, botY - hExp - 6), indCol, 'left');
+
+  // Level z arrow between columns
+  drawArrow2D(c, x2 - 26, botY, x2 - 26, botY - 72, inkCol, 1.6, 6);
+  c.fillStyle = inkCol; c.font = 'italic bold 12px Georgia, serif'; c.textAlign = 'right';
+  c.fillText('z', x2 - 33, botY - 64);
+
+  // Right dim L
+  c.setLineDash([4, 3]); c.strokeStyle = roseCol; c.lineWidth = 1.3;
+  c.beginPath(); c.moveTo(x2, botY - hExp); c.lineTo(x2 + w2, botY - hExp); c.stroke(); c.setLineDash([]);
+  drawArrow2D(c, x2 + w2 + 18, botY, x2 + w2 + 18, botY - hExp, roseCol, 1.5, 6);
+  drawArrow2D(c, x2 + w2 + 18, botY - hExp, x2 + w2 + 18, botY, roseCol, 1.5, 6);
+  c.fillStyle = roseCol; c.font = 'italic bold 13px Georgia, serif'; c.textAlign = 'left';
+  c.fillText('L', x2 + w2 + 25, botY - hExp / 2 + 4);
+
+  // Inlet arrow
+  drawArrow2D(c, x2 + w2 / 2, 245, x2 + w2 / 2, 214, ambCol, 2.5, 7);
+  c.fillStyle = inkCol; c.font = 'bold 10px system-ui'; c.textAlign = 'center';
+  drawSubPair(c, 'Q = Q', 'MF', ' + Q', 'B', '', '', x2 + w2 / 2, 258, inkCol);
+}
+
+// 3) Solved Example 1 Live Animation (Air @ 2 atm, 25 °C + U-Tube Manometer)
+const ex1Pts = Array.from({length: 135}, () => ({ u: Math.random(), v: Math.random(), ph: Math.random() * 6.28 }));
+
+function renderEx1(ts) {
+  const cv = document.getElementById('ex1Canvas');
+  if (!cv || !cv.offsetParent) return;
+  const c = cv.getContext('2d');
+  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+  const t = ts * 0.001;
+  c.clearRect(0, 0, cv.width, cv.height);
+
+  const wallCol = isDark ? '#5eead4' : '#0f292f';
+  const inkCol  = isDark ? '#e8f5f3' : '#0f292f';
+  const tealCol = isDark ? '#2dd4bf' : '#0f766e';
+  const indCol  = isDark ? '#818cf8' : '#4338ca';
+  const roseCol = isDark ? '#fb7185' : '#be123c';
+  const capFill = isDark ? '#1e3a40' : '#d5e2e0';
+
+  const x0 = 96, botY = 194, w = 104, colH = 156, bedH = 108;
+  drawCol2D(c, x0, botY, w, colH, wallCol, capFill);
+  c.fillStyle = inkCol; c.font = 'bold 11.5px system-ui'; c.textAlign = 'center';
+  c.fillText('Minimum Fluidization (Ex. 1)', x0 + w / 2, 22);
+
+  // Gently hovering catalyst particles at L_MF
+  ex1Pts.forEach(p => {
+    const px = x0 + 6 + p.u * (w - 12) + Math.sin(t * 4.2 + p.ph) * 2.0;
+    const py = botY - 6 - p.v * (bedH - 10) + Math.cos(t * 4.2 + p.ph) * 2.3;
+    c.beginPath(); c.arc(px, py, 2.3, 0, Math.PI * 2); c.fillStyle = tealCol; c.fill();
+  });
+
+  // L_MF level line + dimension bracket
+  c.setLineDash([4, 3]); c.strokeStyle = roseCol; c.lineWidth = 1.4;
+  c.beginPath(); c.moveTo(x0, botY - bedH); c.lineTo(x0 + w, botY - bedH); c.stroke(); c.setLineDash([]);
+  drawArrow2D(c, 74, botY, 74, botY - bedH, roseCol, 1.6, 6);
+  drawArrow2D(c, 74, botY - bedH, 74, botY, roseCol, 1.6, 6);
+  c.fillStyle = roseCol; c.font = 'bold 11px system-ui'; c.textAlign = 'right';
+  drawSubText(c, 'L', 'MF', '', 66, botY - bedH / 2 - 4, roseCol, 'right');
+  c.fillText('1.724 m', 66, botY - bedH / 2 + 11);
+
+  // U-Tube Manometer on right
+  const mx1 = 236, mx2 = 270, mBot = 192;
+  c.strokeStyle = wallCol; c.lineWidth = 2.0;
+  c.beginPath();
+  c.moveTo(x0 + w, 174); c.lineTo(mx1, 174); c.lineTo(mx1, mBot);
+  c.lineTo(mx2, mBot); c.lineTo(mx2, 72);
+  c.stroke();
+
+  const osc = Math.sin(t * 3.2) * 2.5;
+  c.strokeStyle = indCol; c.lineWidth = 5.0; c.lineCap = 'round'; c.lineJoin = 'round';
+  c.beginPath();
+  c.moveTo(mx1, 166 - osc); c.lineTo(mx1, mBot); c.lineTo(mx2, mBot); c.lineTo(mx2, 100 + osc);
+  c.stroke();
+  drawArrow2D(c, 286, 166 - osc, 286, 100 + osc, indCol, 1.5, 6);
+  drawArrow2D(c, 286, 100 + osc, 286, 166 - osc, indCol, 1.5, 6);
+
+  // Live telemetry card on right side
+  c.fillStyle = isDark ? '#162b31' : '#ffffff';
+  c.strokeStyle = isDark ? '#244047' : '#d5e2e0';
+  c.lineWidth = 1.2;
+  c.beginPath(); c.roundRect(304, 58, 144, 134, 10); c.fill(); c.stroke();
+  c.textAlign = 'left';
+  c.fillStyle = indCol; c.font = 'bold 10.5px system-ui'; c.fillText('PRESSURE DROP', 316, 78);
+  c.fillStyle = inkCol; c.font = 'bold 12px system-ui'; c.fillText('ΔP = 9.78 kPa', 316, 96);
+  c.fillStyle = tealCol; c.font = 'bold 10.5px system-ui'; c.fillText('MIN. VELOCITY', 316, 122);
+  c.fillStyle = inkCol; c.font = 'bold 12px system-ui'; c.fillText('0.00503 m·s⁻¹', 316, 140);
+  c.fillStyle = roseCol; c.font = 'bold 10.5px system-ui'; c.fillText('BED VOIDAGE', 316, 166);
+  c.fillStyle = inkCol; c.font = 'bold 12px system-ui'; drawSubText(c, 'ε', 'MF', ' = 0.42', 316, 184, inkCol, 'left');
+
+  // Animated Air inlet arrows
+  const dA = (t * 22) % 12;
+  [x0 + 26, x0 + 52, x0 + 78].forEach(ax => {
+    drawArrow2D(c, ax, 232, ax, 200 + (12 - dA) * 0.4, indCol, 2.2, 7);
+  });
+  c.fillStyle = indCol; c.font = 'bold 10.5px system-ui'; c.textAlign = 'center';
+  c.fillText('Air @ 2 atm, 25 °C', x0 + w / 2, 241);
+}
+
+// 4) Solved Example 2 Live Animation (Glass Spheres in Water — Smooth +25% Expansion)
+const ex2Pts = Array.from({length: 120}, () => ({ u: Math.random(), v: Math.random(), ph: Math.random() * 6.28 }));
+
+function renderEx2(ts) {
+  const cv = document.getElementById('ex2Canvas');
+  if (!cv || !cv.offsetParent) return;
+  const c = cv.getContext('2d');
+  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+  const t = ts * 0.001;
+  c.clearRect(0, 0, cv.width, cv.height);
+
+  const wallCol = isDark ? '#5eead4' : '#0f292f';
+  const inkCol  = isDark ? '#e8f5f3' : '#0f292f';
+  const tealCol = isDark ? '#2dd4bf' : '#0f766e';
+  const indCol  = isDark ? '#818cf8' : '#4338ca';
+  const roseCol = isDark ? '#fb7185' : '#be123c';
+  const capFill = isDark ? '#1e3a40' : '#d5e2e0';
+
+  // Smooth periodic expansion s in [0, 1] with gentle pauses at 0% and +25%
+  const raw = 0.5 - 0.5 * Math.cos(t * 1.15);
+  const s = Math.max(0, Math.min(1, (raw - 0.08) / 0.84));
+  const expPct = 25 * s;
+  const Lr = 1 + 0.25 * s;
+  const eps = 1 - 0.60 / Lr;
+  const Vo = 0.194 * Math.pow(eps / 0.40, 3.9);
+
+  const x0 = 86, botY = 194, w = 108, colH = 156;
+  const hMF = 100, hCur = hMF * Lr; // 100 px -> 125 px
+
+  // Water tint inside column
+  c.fillStyle = isDark ? 'rgba(56, 189, 248, 0.10)' : 'rgba(224, 242, 254, 0.65)';
+  c.fillRect(x0 + 1, botY - colH + 4, w - 2, colH - 6);
+  drawCol2D(c, x0, botY, w, colH, wallCol, capFill);
+
+  c.fillStyle = inkCol; c.font = 'bold 11.5px system-ui'; c.textAlign = 'center';
+  c.fillText('Glass Spheres in Water (Ex. 2)', x0 + w / 2, 22);
+
+  // Reference dotted line for L_MF
+  c.setLineDash([3, 3]); c.strokeStyle = isDark ? '#94a3b8' : '#64748b'; c.lineWidth = 1.3;
+  c.beginPath(); c.moveTo(x0, botY - hMF); c.lineTo(x0 + w + 28, botY - hMF); c.stroke(); c.setLineDash([]);
+  c.fillStyle = isDark ? '#94a3b8' : '#64748b'; c.font = 'bold 9.5px system-ui'; c.textAlign = 'left';
+  drawSubText(c, 'L', 'MF', '', x0 + w + 4, botY - hMF - 3, isDark ? '#94a3b8' : '#64748b', 'left');
+
+  // Uniformly expanding glass spheres
+  ex2Pts.forEach(p => {
+    const px = x0 + 6 + p.u * (w - 12) + Math.sin(t * 3.5 + p.ph) * (1.2 + s * 2.2);
+    const py = botY - 6 - p.v * (hCur - 10) + Math.cos(t * 3.5 + p.ph) * (1.2 + s * 2.2);
+    c.beginPath(); c.arc(px, Math.max(botY - hCur + 4, Math.min(botY - 5, py)), 2.5, 0, Math.PI * 2);
+    c.fillStyle = tealCol; c.fill();
+  });
+
+  // Live expanded top marker + left bracket
+  c.setLineDash([4, 3]); c.strokeStyle = roseCol; c.lineWidth = 1.5;
+  c.beginPath(); c.moveTo(x0, botY - hCur); c.lineTo(x0 + w, botY - hCur); c.stroke(); c.setLineDash([]);
+  drawArrow2D(c, 64, botY, 64, botY - hCur, roseCol, 1.6, 6);
+  drawArrow2D(c, 64, botY - hCur, 64, botY, roseCol, 1.6, 6);
+  c.fillStyle = roseCol; c.font = 'bold 11.5px system-ui'; c.textAlign = 'right';
+  c.fillText('+' + expPct.toFixed(0) + '%', 56, botY - hCur / 2 + 4);
+
+  // Live telemetry card on right
+  c.fillStyle = isDark ? '#162b31' : '#ffffff';
+  c.strokeStyle = isDark ? '#244047' : '#d5e2e0';
+  c.lineWidth = 1.2;
+  c.beginPath(); c.roundRect(244, 52, 204, 144, 10); c.fill(); c.stroke();
+  c.textAlign = 'left';
+  c.fillStyle = roseCol; c.font = 'bold 10.5px system-ui'; c.fillText('BED EXPANSION RATIO', 258, 72);
+  c.fillStyle = inkCol; c.font = 'bold 12.5px system-ui'; drawSubText(c, 'L = ' + Lr.toFixed(2) + ' L', 'MF', '  (+' + expPct.toFixed(1) + '%)', 258, 90, inkCol, 'left');
+  c.fillStyle = tealCol; c.font = 'bold 10.5px system-ui'; c.fillText('EXPANDED VOIDAGE (ε)', 258, 118);
+  c.fillStyle = inkCol; c.font = 'bold 12.5px system-ui'; drawSubText(c, 'ε = ' + eps.toFixed(3) + '  (ε', 'MF', ' = 0.40)', 258, 136, inkCol, 'left');
+  c.fillStyle = indCol; c.font = 'bold 10.5px system-ui'; c.fillText('LEWIS VELOCITY (m ≈ 3.9)', 258, 164);
+  c.fillStyle = inkCol; c.font = 'bold 12.5px system-ui'; drawSubText(c, 'V̄', 'o', ' = ' + Vo.toFixed(3) + ' cm·s⁻¹', 258, 182, inkCol, 'left');
+
+  // Animated upward water inlet arrows (speed & thickness increase with Vo!)
+  const wSpd = 14 + s * 32;
+  const dW = (t * wSpd) % 12;
+  [x0 + 26, x0 + 54, x0 + 82].forEach(ax => {
+    drawArrow2D(c, ax, 232, ax, 200 + (12 - dW) * 0.4, indCol, 2.0 + s * 1.6, 7);
+  });
+  c.fillStyle = indCol; c.font = 'bold 10.5px system-ui'; c.textAlign = 'center';
+  c.fillText('Water @ 20 °C', x0 + w / 2, 241);
+}
+
+function animateExtras(ts) {
+  renderCooling(ts);
+  renderBubbling(ts);
+  renderEx1(ts);
+  renderEx2(ts);
+  requestAnimationFrame(animateExtras);
+}
+
 window.onload = function() {
   document.querySelectorAll(".tex").forEach(e => { e.innerHTML = M(e.textContent); });
-  document.querySelectorAll('.ctrl label').forEach(l => { if (!l.querySelector('.badge')) l.innerHTML = '<span>' + l.innerHTML + '</span>'; });
-  try { if (localStorage.getItem('che303_theme') === 'dark') toggleTheme(); } catch (e) {}
+  try { if (localStorage.getItem('che303_theme_v2') === 'dark') toggleTheme(); } catch (e) {}
   updateBedSim(); animateBed();
-  selectBehavior(0, document.querySelector('#tab-2 .btn-outline'));
+  selectBehavior(0, document.getElementById('beh-b0'));
   updateOpCurve(); calcVomf(); updateFig711(); drawFig715Curve(); updateFig715(); calcLewis(); calcBubbling(); renderQuiz();
+  requestAnimationFrame(animateExtras);
 };
 </script>
 </body>
